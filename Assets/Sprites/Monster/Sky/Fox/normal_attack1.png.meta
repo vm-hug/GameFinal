@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: dde264b855b114d06a2a8ed2f3e8179f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2119987889529070691
+    second: normal_attack1_0
+  - first:
+      213: -7009689010076840863
+    second: normal_attack1_1
+  - first:
+      213: 5608053384255610136
+    second: normal_attack1_2
+  - first:
+      213: -6498527381251958424
+    second: normal_attack1_3
+  - first:
+      213: -8772819851386372799
+    second: normal_attack1_4
+  - first:
+      213: 6104711270424468866
+    second: normal_attack1_5
+  - first:
+      213: 7620693465979419425
+    second: normal_attack1_6
+  - first:
+      213: -1193214808435962045
+    second: normal_attack1_7
+  - first:
+      213: -5715463900737079380
+    second: normal_attack1_8
+  - first:
+      213: -5520132318153066451
+    second: normal_attack1_9
+  - first:
+      213: 7234354035146536655
+    second: normal_attack1_10
+  - first:
+      213: 20643712444353466
+    second: normal_attack1_11
+  - first:
+      213: -100198051215886576
+    second: normal_attack1_12
+  - first:
+      213: -4014688773665061365
+    second: normal_attack1_13
+  - first:
+      213: 2367745014381876208
+    second: normal_attack1_14
+  - first:
+      213: 1581380027786980850
+    second: normal_attack1_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: normal_attack1_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 868
+        width: 301
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b5d742f3a4492e0800000000000000
+      internalID: -2119987889529070691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_1
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 868
+        width: 303
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c0968fbf498be90800000000000000
+      internalID: -7009689010076840863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 867
+        width: 306
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d9bf917dec3dd40800000000000000
+      internalID: 5608053384255610136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_3
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 866
+        width: 305
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869d35507c790d5a0800000000000000
+      internalID: -6498527381251958424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 584
+        width: 309
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14dbe9753dea04680800000000000000
+      internalID: -8772819851386372799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_5
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 584
+        width: 315
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d59f96e8a48b450800000000000000
+      internalID: 6104711270424468866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_6
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 584
+        width: 324
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bf7d5c45422c960800000000000000
+      internalID: 7620693465979419425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_7
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 583
+        width: 313
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f40722479d07fe0800000000000000
+      internalID: -1193214808435962045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_8
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 301
+        width: 311
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca77ff53dd79ea0b0800000000000000
+      internalID: -5715463900737079380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_9
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 301
+        width: 310
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28355f47ec8463b0800000000000000
+      internalID: -5520132318153066451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_10
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 301
+        width: 304
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6b25c6aa6956460800000000000000
+      internalID: 7234354035146536655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_11
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 301
+        width: 297
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb471bd857594000800000000000000
+      internalID: 20643712444353466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_12
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 15
+        width: 294
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017371e37660c9ef0800000000000000
+      internalID: -100198051215886576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_13
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 14
+        width: 294
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0602f1c4d5f848c0800000000000000
+      internalID: -4014688773665061365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_14
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 15
+        width: 296
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f31fe4bb8bebd020800000000000000
+      internalID: 2367745014381876208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack1_15
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 14
+        width: 295
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fde32bb1c032f510800000000000000
+      internalID: 1581380027786980850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      normal_attack1_0: -2119987889529070691
+      normal_attack1_1: -7009689010076840863
+      normal_attack1_10: 7234354035146536655
+      normal_attack1_11: 20643712444353466
+      normal_attack1_12: -100198051215886576
+      normal_attack1_13: -4014688773665061365
+      normal_attack1_14: 2367745014381876208
+      normal_attack1_15: 1581380027786980850
+      normal_attack1_2: 5608053384255610136
+      normal_attack1_3: -6498527381251958424
+      normal_attack1_4: -8772819851386372799
+      normal_attack1_5: 6104711270424468866
+      normal_attack1_6: 7620693465979419425
+      normal_attack1_7: -1193214808435962045
+      normal_attack1_8: -5715463900737079380
+      normal_attack1_9: -5520132318153066451
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

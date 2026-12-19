@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 5d1d2ad76545e41e3ab86507aa8300fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2689126440475326344
+    second: 02_celestial_palace_hazard_sprite_atlas_0
+  - first:
+      213: 191322008842748890
+    second: 02_celestial_palace_hazard_sprite_atlas_1
+  - first:
+      213: -3136768677826110117
+    second: 02_celestial_palace_hazard_sprite_atlas_2
+  - first:
+      213: -7100089527593696366
+    second: 02_celestial_palace_hazard_sprite_atlas_3
+  - first:
+      213: -8638971810988693317
+    second: 02_celestial_palace_hazard_sprite_atlas_4
+  - first:
+      213: -4759307247475085247
+    second: 02_celestial_palace_hazard_sprite_atlas_5
+  - first:
+      213: -6296145536806324042
+    second: 02_celestial_palace_hazard_sprite_atlas_6
+  - first:
+      213: 3725169419873499102
+    second: 02_celestial_palace_hazard_sprite_atlas_7
+  - first:
+      213: -1502286817680063256
+    second: 02_celestial_palace_hazard_sprite_atlas_8
+  - first:
+      213: -1929885625937969562
+    second: 02_celestial_palace_hazard_sprite_atlas_9
+  - first:
+      213: -4702062679781099218
+    second: 02_celestial_palace_hazard_sprite_atlas_10
+  - first:
+      213: -1963711071848640348
+    second: 02_celestial_palace_hazard_sprite_atlas_11
+  - first:
+      213: -4852355946868063789
+    second: 02_celestial_palace_hazard_sprite_atlas_12
+  - first:
+      213: -5791027991607085187
+    second: 02_celestial_palace_hazard_sprite_atlas_13
+  - first:
+      213: -2391131191988642101
+    second: 02_celestial_palace_hazard_sprite_atlas_14
+  - first:
+      213: -5590541356383132616
+    second: 02_celestial_palace_hazard_sprite_atlas_15
+  - first:
+      213: 5844583522159699638
+    second: 02_celestial_palace_hazard_sprite_atlas_16
+  - first:
+      213: 5647774233225286923
+    second: 02_celestial_palace_hazard_sprite_atlas_17
+  - first:
+      213: -5288363764900810007
+    second: 02_celestial_palace_hazard_sprite_atlas_18
+  - first:
+      213: -5606403357240369474
+    second: 02_celestial_palace_hazard_sprite_atlas_19
+  - first:
+      213: 5285291007564707605
+    second: 02_celestial_palace_hazard_sprite_atlas_20
+  - first:
+      213: -521675812516514887
+    second: 02_celestial_palace_hazard_sprite_atlas_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 730
+        width: 535
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8788b5fffbd4eaad0800000000000000
+      internalID: -2689126440475326344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_1
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 766
+        width: 206
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad349c67a56b7a200800000000000000
+      internalID: 191322008842748890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_2
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 793
+        width: 272
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d5a9fb185f774d0800000000000000
+      internalID: -3136768677826110117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_3
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 813
+        width: 361
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2938e4a413a677d90800000000000000
+      internalID: -7100089527593696366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_4
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 873
+        width: 364
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8e76db8e43c1880800000000000000
+      internalID: -8638971810988693317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 397
+        width: 248
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1403e49364b83fdb0800000000000000
+      internalID: -4759307247475085247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_6
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 408
+        width: 362
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b87f702ef89f98a0800000000000000
+      internalID: -6296145536806324042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_7
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 491
+        width: 241
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed735bfb9d572b330800000000000000
+      internalID: 3725169419873499102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_8
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 502
+        width: 270
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e48d69491ec62be0800000000000000
+      internalID: -1502286817680063256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_9
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 506
+        width: 222
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66eb5d88f3ba735e0800000000000000
+      internalID: -1929885625937969562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_10
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 521
+        width: 166
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29b604c7eaeebeb0800000000000000
+      internalID: -4702062679781099218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_11
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 189
+        width: 173
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0d5f03f2f7fb4e0800000000000000
+      internalID: -1963711071848640348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_12
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 192
+        width: 146
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1cc27a9f7f8acb0800000000000000
+      internalID: -4852355946868063789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_13
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 194
+        width: 149
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d777aeb49b222afa0800000000000000
+      internalID: -5791027991607085187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_14
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 194
+        width: 132
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce192289def0ded0800000000000000
+      internalID: -2391131191988642101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_15
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 195
+        width: 148
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83427ae91486a62b0800000000000000
+      internalID: -5590541356383132616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_16
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 204
+        width: 127
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b62e6a5fb12c1150800000000000000
+      internalID: 5844583522159699638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_17
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 210
+        width: 254
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b055ffeedbce06e40800000000000000
+      internalID: 5647774233225286923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_18
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 237
+        width: 234
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e23a0ebc25fb96b0800000000000000
+      internalID: -5288363764900810007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_19
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 350
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe5120c9dd0232b0800000000000000
+      internalID: -5606403357240369474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_20
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 37
+        width: 211
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517f5703b20295940800000000000000
+      internalID: 5285291007564707605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_celestial_palace_hazard_sprite_atlas_21
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 41
+        width: 175
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b33a0bcc92a2c8f0800000000000000
+      internalID: -521675812516514887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      02_celestial_palace_hazard_sprite_atlas_0: -2689126440475326344
+      02_celestial_palace_hazard_sprite_atlas_1: 191322008842748890
+      02_celestial_palace_hazard_sprite_atlas_10: -4702062679781099218
+      02_celestial_palace_hazard_sprite_atlas_11: -1963711071848640348
+      02_celestial_palace_hazard_sprite_atlas_12: -4852355946868063789
+      02_celestial_palace_hazard_sprite_atlas_13: -5791027991607085187
+      02_celestial_palace_hazard_sprite_atlas_14: -2391131191988642101
+      02_celestial_palace_hazard_sprite_atlas_15: -5590541356383132616
+      02_celestial_palace_hazard_sprite_atlas_16: 5844583522159699638
+      02_celestial_palace_hazard_sprite_atlas_17: 5647774233225286923
+      02_celestial_palace_hazard_sprite_atlas_18: -5288363764900810007
+      02_celestial_palace_hazard_sprite_atlas_19: -5606403357240369474
+      02_celestial_palace_hazard_sprite_atlas_2: -3136768677826110117
+      02_celestial_palace_hazard_sprite_atlas_20: 5285291007564707605
+      02_celestial_palace_hazard_sprite_atlas_21: -521675812516514887
+      02_celestial_palace_hazard_sprite_atlas_3: -7100089527593696366
+      02_celestial_palace_hazard_sprite_atlas_4: -8638971810988693317
+      02_celestial_palace_hazard_sprite_atlas_5: -4759307247475085247
+      02_celestial_palace_hazard_sprite_atlas_6: -6296145536806324042
+      02_celestial_palace_hazard_sprite_atlas_7: 3725169419873499102
+      02_celestial_palace_hazard_sprite_atlas_8: -1502286817680063256
+      02_celestial_palace_hazard_sprite_atlas_9: -1929885625937969562
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

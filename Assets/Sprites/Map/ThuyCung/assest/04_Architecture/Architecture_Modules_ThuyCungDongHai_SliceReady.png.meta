@@ -1,0 +1,1560 @@
+fileFormatVersion: 2
+guid: 9a9b31b0f11d7416f8c43dc2d43dd0d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4442429699428017738
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_0
+  - first:
+      213: -4715188282187777703
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_1
+  - first:
+      213: 5538950046919859665
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_2
+  - first:
+      213: 8123017445531036185
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_3
+  - first:
+      213: 835567766789032239
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_4
+  - first:
+      213: 7075415813257875649
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_5
+  - first:
+      213: 1855801762546086644
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_6
+  - first:
+      213: -1427632186098454384
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_7
+  - first:
+      213: -2704260491259132311
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_8
+  - first:
+      213: -7039518191787240875
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_9
+  - first:
+      213: -6480481054785446638
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_10
+  - first:
+      213: -9086626406052397675
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_11
+  - first:
+      213: -6839575554597533520
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_12
+  - first:
+      213: -1173399908068665202
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_13
+  - first:
+      213: 7729397336224856633
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_14
+  - first:
+      213: -6380837588334759574
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_15
+  - first:
+      213: 7212851382336215643
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_16
+  - first:
+      213: 4934369686049392280
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_17
+  - first:
+      213: -8034463307417596630
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_18
+  - first:
+      213: 2300423192663808459
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_19
+  - first:
+      213: -7142095368070004627
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_20
+  - first:
+      213: -6003331016334785164
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_21
+  - first:
+      213: 8065515595566842991
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_22
+  - first:
+      213: 7055179092926595595
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_23
+  - first:
+      213: -8405479804475289092
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_24
+  - first:
+      213: 561412308246878322
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_25
+  - first:
+      213: -1519001182433726017
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_26
+  - first:
+      213: 8299506757042027448
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_27
+  - first:
+      213: -3987045556252464891
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_28
+  - first:
+      213: 8588604774719835426
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_29
+  - first:
+      213: -5514919832654815313
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_30
+  - first:
+      213: 1270908135991113125
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_31
+  - first:
+      213: 309444606616220320
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_32
+  - first:
+      213: 8079210813586000701
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_33
+  - first:
+      213: -8660836400895303612
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_34
+  - first:
+      213: 7055473210647212482
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_35
+  - first:
+      213: 5367190103090128926
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_36
+  - first:
+      213: -8431221535651159744
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_37
+  - first:
+      213: 2908458300509922464
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_38
+  - first:
+      213: 4075288859467269873
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_39
+  - first:
+      213: 3339754661425000188
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_40
+  - first:
+      213: -8670316597545476122
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_41
+  - first:
+      213: 1429502640622139654
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_42
+  - first:
+      213: 470967572567389496
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_43
+  - first:
+      213: -4126678923460532761
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_44
+  - first:
+      213: 5192556594290099711
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_45
+  - first:
+      213: 6569351563729331536
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_46
+  - first:
+      213: -546832244552085084
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_47
+  - first:
+      213: 1144122371858271037
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_48
+  - first:
+      213: -6327558161896634479
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_49
+  - first:
+      213: 8315519444887537397
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_50
+  - first:
+      213: -3487358215677178258
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_51
+  - first:
+      213: 164257202565903105
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_52
+  - first:
+      213: 7535375038228162945
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_53
+  - first:
+      213: 4324220931071931236
+    second: Architecture_Modules_ThuyCungDongHai_SliceReady_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1059
+        width: 774
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b992f1b9b15952c0800000000000000
+      internalID: -4442429699428017738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_1
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1180
+        width: 289
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959fc1f4d39409eb0800000000000000
+      internalID: -4715188282187777703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_2
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 1192
+        width: 362
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd9a4798bd4edc40800000000000000
+      internalID: 5538950046919859665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_3
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1194
+        width: 220
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aad214451cab070800000000000000
+      internalID: 8123017445531036185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_4
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 795
+        width: 385
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f290a35f478889b00800000000000000
+      internalID: 835567766789032239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_5
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 807
+        width: 85
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0da6be13de03260800000000000000
+      internalID: 7075415813257875649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_6
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 807
+        width: 169
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f27a1eded121c910800000000000000
+      internalID: 1855801762546086644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_7
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 807
+        width: 102
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090ffa53718003ce0800000000000000
+      internalID: -1427632186098454384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_8
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 815
+        width: 275
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96640663969887ad0800000000000000
+      internalID: -2704260491259132311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_9
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 839
+        width: 180
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5521f94608b9e4e90800000000000000
+      internalID: -7039518191787240875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_10
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 845
+        width: 235
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d5dd3d0d4b016a0800000000000000
+      internalID: -6480481054785446638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_11
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 587
+        width: 239
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59dff8c3d61d5e180800000000000000
+      internalID: -9086626406052397675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_12
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 588
+        width: 107
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8c4cd4542f411a0800000000000000
+      internalID: -6839575554597533520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_13
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 589
+        width: 172
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e885714200f37bfe0800000000000000
+      internalID: -1173399908068665202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_14
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 589
+        width: 37
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a7889dce5544b60800000000000000
+      internalID: 7729397336224856633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_15
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 593
+        width: 150
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61b8d14506b277a0800000000000000
+      internalID: -6380837588334759574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_16
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 596
+        width: 52
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ad5dded12391460800000000000000
+      internalID: 7212851382336215643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_17
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 597
+        width: 159
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8960e6706176a7440800000000000000
+      internalID: 4934369686049392280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_18
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 604
+        width: 50
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2dc678b03adf7090800000000000000
+      internalID: -8034463307417596630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_19
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 605
+        width: 32
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9dbcf94bebcef10800000000000000
+      internalID: 2300423192663808459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_20
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 605
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60893a6a1e22ec90800000000000000
+      internalID: -7142095368070004627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_21
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 606
+        width: 60
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475c7466f32efaca0800000000000000
+      internalID: -6003331016334785164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_22
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 606
+        width: 43
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64822483b77eef60800000000000000
+      internalID: 8065515595566842991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_23
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 400
+        width: 226
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0207ac410809e160800000000000000
+      internalID: 7055179092926595595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_24
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 401
+        width: 114
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1d787e6acb95b80800000000000000
+      internalID: -8405479804475289092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_25
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 401
+        width: 198
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278569515898ac700800000000000000
+      internalID: 561412308246878322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_26
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 402
+        width: 35
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1b3abf87c6beae0800000000000000
+      internalID: -1519001182433726017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_27
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 404
+        width: 32
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbb1704c65cd2370800000000000000
+      internalID: 8299506757042027448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_28
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 408
+        width: 134
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509a54cd03b2ba8c0800000000000000
+      internalID: -3987045556252464891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_29
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 412
+        width: 37
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d4669c98ad03770800000000000000
+      internalID: 8588604774719835426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_30
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 414
+        width: 102
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf5ad9a1a11773b0800000000000000
+      internalID: -5514919832654815313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_31
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 418
+        width: 107
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a577e3573c23a110800000000000000
+      internalID: 1270908135991113125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_32
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 421
+        width: 110
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2350fea3e5b4400800000000000000
+      internalID: 309444606616220320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_33
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 422
+        width: 113
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bc941fd6f1f1070800000000000000
+      internalID: 8079210813586000701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_34
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 243
+        width: 308
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440ecd23e278ec780800000000000000
+      internalID: -8660836400895303612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_35
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 244
+        width: 254
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c179eae0831ae160800000000000000
+      internalID: 7055473210647212482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_36
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 247
+        width: 105
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18eda056f61c7a40800000000000000
+      internalID: 5367190103090128926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_37
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 261
+        width: 110
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041a3e01fa84efa80800000000000000
+      internalID: -8431221535651159744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_38
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 263
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a42ee52a6bec5820800000000000000
+      internalID: 2908458300509922464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_39
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 263
+        width: 85
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f647a930a55e8830800000000000000
+      internalID: 4075288859467269873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_40
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 264
+        width: 130
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe21377b21395e20800000000000000
+      internalID: 3339754661425000188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_41
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 266
+        width: 127
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efd029edf8dca780800000000000000
+      internalID: -8670316597545476122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_42
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 270
+        width: 110
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609f3cbe31d96d310800000000000000
+      internalID: 1429502640622139654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_43
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 47
+        width: 230
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8357b9f0386398600800000000000000
+      internalID: 470967572567389496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_44
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 115
+        width: 106
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e52b0912671bb6c0800000000000000
+      internalID: -4126678923460532761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_45
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 116
+        width: 84
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff506ce06baaf0840800000000000000
+      internalID: 5192556594290099711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_46
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 117
+        width: 111
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0556eb8f0760b2b50800000000000000
+      internalID: 6569351563729331536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_47
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 119
+        width: 130
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a15eb788f24968f0800000000000000
+      internalID: -546832244552085084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_48
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 124
+        width: 61
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b80324c3db0ef00800000000000000
+      internalID: 1144122371858271037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_49
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 130
+        width: 134
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1970788606fff28a0800000000000000
+      internalID: -6327558161896634479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_50
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 130
+        width: 67
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6006ba0e8a66370800000000000000
+      internalID: 8315519444887537397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_51
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 130
+        width: 58
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e850efd2a6a9fc0800000000000000
+      internalID: -3487358215677178258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_52
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 137
+        width: 84
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1037db23e0f874200800000000000000
+      internalID: 164257202565903105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_53
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 143
+        width: 81
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1896fe25ca7039860800000000000000
+      internalID: 7535375038228162945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Architecture_Modules_ThuyCungDongHai_SliceReady_54
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 144
+        width: 68
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463f9dea608b20c30800000000000000
+      internalID: 4324220931071931236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Architecture_Modules_ThuyCungDongHai_SliceReady_0: -4442429699428017738
+      Architecture_Modules_ThuyCungDongHai_SliceReady_1: -4715188282187777703
+      Architecture_Modules_ThuyCungDongHai_SliceReady_10: -6480481054785446638
+      Architecture_Modules_ThuyCungDongHai_SliceReady_11: -9086626406052397675
+      Architecture_Modules_ThuyCungDongHai_SliceReady_12: -6839575554597533520
+      Architecture_Modules_ThuyCungDongHai_SliceReady_13: -1173399908068665202
+      Architecture_Modules_ThuyCungDongHai_SliceReady_14: 7729397336224856633
+      Architecture_Modules_ThuyCungDongHai_SliceReady_15: -6380837588334759574
+      Architecture_Modules_ThuyCungDongHai_SliceReady_16: 7212851382336215643
+      Architecture_Modules_ThuyCungDongHai_SliceReady_17: 4934369686049392280
+      Architecture_Modules_ThuyCungDongHai_SliceReady_18: -8034463307417596630
+      Architecture_Modules_ThuyCungDongHai_SliceReady_19: 2300423192663808459
+      Architecture_Modules_ThuyCungDongHai_SliceReady_2: 5538950046919859665
+      Architecture_Modules_ThuyCungDongHai_SliceReady_20: -7142095368070004627
+      Architecture_Modules_ThuyCungDongHai_SliceReady_21: -6003331016334785164
+      Architecture_Modules_ThuyCungDongHai_SliceReady_22: 8065515595566842991
+      Architecture_Modules_ThuyCungDongHai_SliceReady_23: 7055179092926595595
+      Architecture_Modules_ThuyCungDongHai_SliceReady_24: -8405479804475289092
+      Architecture_Modules_ThuyCungDongHai_SliceReady_25: 561412308246878322
+      Architecture_Modules_ThuyCungDongHai_SliceReady_26: -1519001182433726017
+      Architecture_Modules_ThuyCungDongHai_SliceReady_27: 8299506757042027448
+      Architecture_Modules_ThuyCungDongHai_SliceReady_28: -3987045556252464891
+      Architecture_Modules_ThuyCungDongHai_SliceReady_29: 8588604774719835426
+      Architecture_Modules_ThuyCungDongHai_SliceReady_3: 8123017445531036185
+      Architecture_Modules_ThuyCungDongHai_SliceReady_30: -5514919832654815313
+      Architecture_Modules_ThuyCungDongHai_SliceReady_31: 1270908135991113125
+      Architecture_Modules_ThuyCungDongHai_SliceReady_32: 309444606616220320
+      Architecture_Modules_ThuyCungDongHai_SliceReady_33: 8079210813586000701
+      Architecture_Modules_ThuyCungDongHai_SliceReady_34: -8660836400895303612
+      Architecture_Modules_ThuyCungDongHai_SliceReady_35: 7055473210647212482
+      Architecture_Modules_ThuyCungDongHai_SliceReady_36: 5367190103090128926
+      Architecture_Modules_ThuyCungDongHai_SliceReady_37: -8431221535651159744
+      Architecture_Modules_ThuyCungDongHai_SliceReady_38: 2908458300509922464
+      Architecture_Modules_ThuyCungDongHai_SliceReady_39: 4075288859467269873
+      Architecture_Modules_ThuyCungDongHai_SliceReady_4: 835567766789032239
+      Architecture_Modules_ThuyCungDongHai_SliceReady_40: 3339754661425000188
+      Architecture_Modules_ThuyCungDongHai_SliceReady_41: -8670316597545476122
+      Architecture_Modules_ThuyCungDongHai_SliceReady_42: 1429502640622139654
+      Architecture_Modules_ThuyCungDongHai_SliceReady_43: 470967572567389496
+      Architecture_Modules_ThuyCungDongHai_SliceReady_44: -4126678923460532761
+      Architecture_Modules_ThuyCungDongHai_SliceReady_45: 5192556594290099711
+      Architecture_Modules_ThuyCungDongHai_SliceReady_46: 6569351563729331536
+      Architecture_Modules_ThuyCungDongHai_SliceReady_47: -546832244552085084
+      Architecture_Modules_ThuyCungDongHai_SliceReady_48: 1144122371858271037
+      Architecture_Modules_ThuyCungDongHai_SliceReady_49: -6327558161896634479
+      Architecture_Modules_ThuyCungDongHai_SliceReady_5: 7075415813257875649
+      Architecture_Modules_ThuyCungDongHai_SliceReady_50: 8315519444887537397
+      Architecture_Modules_ThuyCungDongHai_SliceReady_51: -3487358215677178258
+      Architecture_Modules_ThuyCungDongHai_SliceReady_52: 164257202565903105
+      Architecture_Modules_ThuyCungDongHai_SliceReady_53: 7535375038228162945
+      Architecture_Modules_ThuyCungDongHai_SliceReady_54: 4324220931071931236
+      Architecture_Modules_ThuyCungDongHai_SliceReady_6: 1855801762546086644
+      Architecture_Modules_ThuyCungDongHai_SliceReady_7: -1427632186098454384
+      Architecture_Modules_ThuyCungDongHai_SliceReady_8: -2704260491259132311
+      Architecture_Modules_ThuyCungDongHai_SliceReady_9: -7039518191787240875
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,726 @@
+fileFormatVersion: 2
+guid: 04e0079e89dad49a28ef4c757cd376f4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4216578142879587752
+    second: skill_deero_0
+  - first:
+      213: -5970075651007259813
+    second: skill_deero_1
+  - first:
+      213: 1777581148340733980
+    second: skill_deero_2
+  - first:
+      213: -4107182571218036215
+    second: skill_deero_3
+  - first:
+      213: 5211729400627006792
+    second: skill_deero_4
+  - first:
+      213: 7411785698916433380
+    second: skill_deero_5
+  - first:
+      213: -2883129106111125102
+    second: skill_deero_6
+  - first:
+      213: 7721470199052566804
+    second: skill_deero_7
+  - first:
+      213: 3943578469980757376
+    second: skill_deero_8
+  - first:
+      213: 3503899873821628272
+    second: skill_deero_9
+  - first:
+      213: -122044854000868204
+    second: skill_deero_10
+  - first:
+      213: -3921970426694163350
+    second: skill_deero_11
+  - first:
+      213: 1209945793607188231
+    second: skill_deero_12
+  - first:
+      213: -6463061048768170886
+    second: skill_deero_13
+  - first:
+      213: 5695173229584799144
+    second: skill_deero_14
+  - first:
+      213: -1721959750632462318
+    second: skill_deero_15
+  - first:
+      213: 3039019872988224604
+    second: skill_deero_16
+  - first:
+      213: 252476120274296511
+    second: skill_deero_17
+  - first:
+      213: -6032435678467083190
+    second: skill_deero_18
+  - first:
+      213: -522636554034184332
+    second: skill_deero_19
+  - first:
+      213: -517680276165201834
+    second: skill_deero_20
+  - first:
+      213: -1642892076258279845
+    second: skill_deero_21
+  - first:
+      213: -2129652273061907387
+    second: skill_deero_22
+  - first:
+      213: 2757639419694264793
+    second: skill_deero_23
+  - first:
+      213: 1826934986472710943
+    second: skill_deero_24
+  - first:
+      213: 5306624615130298909
+    second: skill_deero_25
+  - first:
+      213: 2257752692576191871
+    second: skill_deero_26
+  - first:
+      213: -47359267438611557
+    second: skill_deero_27
+  - first:
+      213: 8198654541276598829
+    second: skill_deero_28
+  - first:
+      213: 5245104779830095082
+    second: skill_deero_29
+  - first:
+      213: -4836699122466572546
+    second: skill_deero_30
+  - first:
+      213: -815556793868484938
+    second: skill_deero_31
+  - first:
+      213: -5399905768565532107
+    second: skill_deero_32
+  - first:
+      213: -8163573179813144104
+    second: skill_deero_33
+  - first:
+      213: 4433334667608037324
+    second: skill_deero_34
+  - first:
+      213: 5564897849515265628
+    second: skill_deero_35
+  - first:
+      213: 4710561143753420358
+    second: skill_deero_36
+  - first:
+      213: 4667632756816364885
+    second: skill_deero_37
+  - first:
+      213: 3550014259406699144
+    second: skill_deero_38
+  - first:
+      213: 5216463461513264506
+    second: skill_deero_39
+  - first:
+      213: -8512866044118369112
+    second: skill_deero_40
+  - first:
+      213: -223138584677161612
+    second: skill_deero_41
+  - first:
+      213: -6127199508736204234
+    second: skill_deero_42
+  - first:
+      213: -8819283561689772628
+    second: skill_deero_43
+  - first:
+      213: -4714179850129712551
+    second: skill_deero_44
+  - first:
+      213: -6323483373787210089
+    second: skill_deero_45
+  - first:
+      213: -4893015814866294813
+    second: skill_deero_46
+  - first:
+      213: -7216820536987370180
+    second: skill_deero_47
+  - first:
+      213: 8213463683823418766
+    second: skill_deero_48
+  - first:
+      213: -4782296226468724213
+    second: skill_deero_49
+  - first:
+      213: -4519504820876972500
+    second: skill_deero_50
+  - first:
+      213: -3819115051306264056
+    second: skill_deero_51
+  - first:
+      213: 3650655060858925747
+    second: skill_deero_52
+  - first:
+      213: -562245021776658687
+    second: skill_deero_53
+  - first:
+      213: -6735816977779297065
+    second: skill_deero_54
+  - first:
+      213: -7438765526131534466
+    second: skill_deero_55
+  - first:
+      213: 3509935897046844198
+    second: skill_deero_56
+  - first:
+      213: -4578254895057685407
+    second: skill_deero_57
+  - first:
+      213: 7696581992166130070
+    second: skill_deero_58
+  - first:
+      213: 909084387655559271
+    second: skill_deero_59
+  - first:
+      213: -6931696375752715269
+    second: skill_deero_60
+  - first:
+      213: 9052558812135030831
+    second: skill_deero_61
+  - first:
+      213: -4948950781131557011
+    second: skill_deero_62
+  - first:
+      213: -8450727780710684305
+    second: skill_deero_63
+  - first:
+      213: -1585619286381301243
+    second: skill_deero_64
+  - first:
+      213: 5769710538504440756
+    second: skill_deero_65
+  - first:
+      213: -7153521666307265011
+    second: skill_deero_66
+  - first:
+      213: 5455515728996184318
+    second: skill_deero_67
+  - first:
+      213: 6964720461515411445
+    second: skill_deero_68
+  - first:
+      213: 2462457363285469050
+    second: skill_deero_69
+  - first:
+      213: 2457589665148720051
+    second: skill_deero_70
+  - first:
+      213: 3855128840519396727
+    second: skill_deero_71
+  - first:
+      213: -5661129439768728192
+    second: skill_deero_72
+  - first:
+      213: 3629527471330102640
+    second: skill_deero_73
+  - first:
+      213: -365918135249817997
+    second: skill_deero_74
+  - first:
+      213: -5685389254056017153
+    second: skill_deero_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SkillDeero_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 912adf0340c7f43d4aa6536d4da0cb13
+      internalID: 34850945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fffccedf5f89488b98e50ca268b9456
+      internalID: 602298635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1a2dc25e285b494cb5c6bfb8c50fe15
+      internalID: -7367944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8942e1daa1542418aa1b06f55b2e6c8b
+      internalID: -145053211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbf7f3e1a509545e693690cc9597968f
+      internalID: -202843919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 522edfe6777d34cd2a92cfaeb5c77550
+      internalID: 378489559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 003f2132c28754eb3ac9d0d22233345a
+      internalID: 1861502641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc55c99bbc195422794842d6c3857182
+      internalID: -707071749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16811a4a809ae4b23afb68828e7e8d1a
+      internalID: -651088654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cec79ff3620804049be623a93e17fca0
+      internalID: 1334706124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5a7d8540f2b5466ca91e81feb324ed6
+      internalID: 647467773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb137669ba7444c4395819b5ca5e0d05
+      internalID: 308725507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93ba4145f5eb940808485d07bc34069b
+      internalID: 1769988353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61c87ed542a044746b6e187f8afb8de1
+      internalID: -2083522596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31723dd7bd8f943128e7ab19a86e42fe
+      internalID: 1348076204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillDeero_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c326f7fba714e9693e32c917e9b8be
+      internalID: -1431626995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7068d5bb3c22e4161ad8bde3ecc3db29
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SkillDeero_00: 34850945
+      SkillDeero_01: 602298635
+      SkillDeero_02: -7367944
+      SkillDeero_03: -145053211
+      SkillDeero_04: -202843919
+      SkillDeero_05: 378489559
+      SkillDeero_06: 1861502641
+      SkillDeero_07: -707071749
+      SkillDeero_08: -651088654
+      SkillDeero_09: 1334706124
+      SkillDeero_10: 647467773
+      SkillDeero_11: 308725507
+      SkillDeero_12: 1769988353
+      SkillDeero_13: -2083522596
+      SkillDeero_14: 1348076204
+      SkillDeero_15: -1431626995
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

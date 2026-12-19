@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: 54c199390cb6a418f827cb638058c464
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7257244566473927484
+    second: normal_attack_0
+  - first:
+      213: -1625405601293665726
+    second: normal_attack_1
+  - first:
+      213: 4548976322627747515
+    second: normal_attack_2
+  - first:
+      213: 8543738403234799746
+    second: normal_attack_3
+  - first:
+      213: 1680367019346976581
+    second: normal_attack_4
+  - first:
+      213: 1809220831946586952
+    second: normal_attack_5
+  - first:
+      213: 4350529172556370618
+    second: normal_attack_6
+  - first:
+      213: -3065933075569023977
+    second: normal_attack_7
+  - first:
+      213: -5819377218603314496
+    second: normal_attack_8
+  - first:
+      213: -290814121057183991
+    second: normal_attack_9
+  - first:
+      213: -321180056542816448
+    second: normal_attack_10
+  - first:
+      213: 155798067696842999
+    second: normal_attack_11
+  - first:
+      213: -5015864144261459266
+    second: normal_attack_12
+  - first:
+      213: 7351540262513351945
+    second: normal_attack_13
+  - first:
+      213: -8940148034161743758
+    second: normal_attack_14
+  - first:
+      213: -2115227394660081428
+    second: normal_attack_15
+  - first:
+      213: -7449494077561947642
+    second: normal_attack_16
+  - first:
+      213: 8731744029233632356
+    second: normal_attack_17
+  - first:
+      213: -6118198839034645894
+    second: normal_attack_18
+  - first:
+      213: -8837027527013369616
+    second: normal_attack_19
+  - first:
+      213: 486451699871524376
+    second: normal_attack_20
+  - first:
+      213: 5774859508529798068
+    second: normal_attack_21
+  - first:
+      213: -1793908040229069050
+    second: normal_attack_22
+  - first:
+      213: 895790234117478480
+    second: normal_attack_23
+  - first:
+      213: -5202896739637776801
+    second: normal_attack_24
+  - first:
+      213: 6341883232563016790
+    second: normal_attack_25
+  - first:
+      213: 3281489683727991492
+    second: normal_attack_26
+  - first:
+      213: -2907324745071248899
+    second: normal_attack_27
+  - first:
+      213: 4254869724194698781
+    second: normal_attack_28
+  - first:
+      213: -3680492704597583152
+    second: normal_attack_29
+  - first:
+      213: 245734023079823442
+    second: normal_attack_30
+  - first:
+      213: -6096670068407633942
+    second: normal_attack_31
+  - first:
+      213: -7339873966240045509
+    second: normal_attack_32
+  - first:
+      213: -2185333910437445493
+    second: normal_attack_33
+  - first:
+      213: -8383106673376040257
+    second: normal_attack_34
+  - first:
+      213: 7618433756568181401
+    second: normal_attack_35
+  - first:
+      213: 1535373071666941607
+    second: normal_attack_36
+  - first:
+      213: 5546372903803821221
+    second: normal_attack_37
+  - first:
+      213: 3893101257163351583
+    second: normal_attack_38
+  - first:
+      213: -6360953956195724017
+    second: normal_attack_39
+  - first:
+      213: 9004126584563165218
+    second: normal_attack_40
+  - first:
+      213: 3421187805793885579
+    second: normal_attack_41
+  - first:
+      213: -3578824331813144581
+    second: normal_attack_42
+  - first:
+      213: 4646970752560102119
+    second: normal_attack_43
+  - first:
+      213: -5136936155484001281
+    second: normal_attack_44
+  - first:
+      213: 3045592549362296956
+    second: normal_attack_45
+  - first:
+      213: 3764899049480170735
+    second: normal_attack_46
+  - first:
+      213: -9157669206873379922
+    second: normal_attack_47
+  - first:
+      213: -8064485431171703643
+    second: normal_attack_48
+  - first:
+      213: 4363446523751847268
+    second: normal_attack_49
+  - first:
+      213: -6322683164342648470
+    second: normal_attack_50
+  - first:
+      213: -7993889076114036379
+    second: normal_attack_51
+  - first:
+      213: 6554983884241758374
+    second: normal_attack_52
+  - first:
+      213: 2406452741904536597
+    second: normal_attack_53
+  - first:
+      213: -6471911112833198368
+    second: normal_attack_54
+  - first:
+      213: 2790139538536304897
+    second: normal_attack_55
+  - first:
+      213: -1316350022683095857
+    second: normal_attack_56
+  - first:
+      213: -5752247710112692335
+    second: normal_attack_57
+  - first:
+      213: 704578355624286252
+    second: normal_attack_58
+  - first:
+      213: 1620593735076988997
+    second: normal_attack_59
+  - first:
+      213: -5027603681077429841
+    second: normal_attack_60
+  - first:
+      213: -3742025614288516027
+    second: normal_attack_61
+  - first:
+      213: -6497774772642665964
+    second: normal_attack_62
+  - first:
+      213: -6158999142679768699
+    second: normal_attack_63
+  - first:
+      213: 5287040279358820505
+    second: normal_attack_64
+  - first:
+      213: -8195497264590884674
+    second: normal_attack_65
+  - first:
+      213: -6115324150978759365
+    second: normal_attack_66
+  - first:
+      213: 5934403815646526381
+    second: normal_attack_67
+  - first:
+      213: 1084696862075535983
+    second: normal_attack_68
+  - first:
+      213: 8963100915050609475
+    second: normal_attack_69
+  - first:
+      213: 2464358975282320604
+    second: normal_attack_70
+  - first:
+      213: -1482391375400229197
+    second: normal_attack_71
+  - first:
+      213: 8675965043789460394
+    second: normal_attack_72
+  - first:
+      213: 8204977053562733121
+    second: normal_attack_73
+  - first:
+      213: -8051318403697302824
+    second: normal_attack_74
+  - first:
+      213: 2283456200017265442
+    second: normal_attack_75
+  - first:
+      213: -2841881333422390381
+    second: normal_attack_76
+  - first:
+      213: 2579730241583390251
+    second: normal_attack_77
+  - first:
+      213: -6310833228020734606
+    second: normal_attack_78
+  - first:
+      213: 4582723465483592952
+    second: normal_attack_79
+  - first:
+      213: 2471511148455538455
+    second: normal_attack_80
+  - first:
+      213: 4746422619715337700
+    second: normal_attack_81
+  - first:
+      213: -4032049127825658178
+    second: normal_attack_82
+  - first:
+      213: 3175971245966750964
+    second: normal_attack_83
+  - first:
+      213: 981204955863783365
+    second: normal_attack_84
+  - first:
+      213: -6950938875003361291
+    second: normal_attack_85
+  - first:
+      213: -2071080547646951945
+    second: normal_attack_86
+  - first:
+      213: 8235012380128138811
+    second: normal_attack_87
+  - first:
+      213: 57077973237282746
+    second: normal_attack_88
+  - first:
+      213: 4671708536460492664
+    second: normal_attack_89
+  - first:
+      213: 2302960951320922627
+    second: normal_attack_90
+  - first:
+      213: 3874705720047072648
+    second: normal_attack_91
+  - first:
+      213: 6307553462513425757
+    second: normal_attack_92
+  - first:
+      213: -7127468344328417985
+    second: normal_attack_93
+  - first:
+      213: 7648431636299084929
+    second: normal_attack_94
+  - first:
+      213: 5053411434742151742
+    second: normal_attack_95
+  - first:
+      213: 2268588559391095342
+    second: normal_attack_96
+  - first:
+      213: -2817698474758363265
+    second: normal_attack_97
+  - first:
+      213: -2966163492161862771
+    second: normal_attack_98
+  - first:
+      213: -5919220031613714194
+    second: normal_attack_99
+  - first:
+      213: 4617133068882535844
+    second: normal_attack_100
+  - first:
+      213: 5027451230797718345
+    second: normal_attack_101
+  - first:
+      213: 3406984205287931494
+    second: normal_attack_102
+  - first:
+      213: 7205866642764107656
+    second: normal_attack_103
+  - first:
+      213: 6580080989433107668
+    second: normal_attack_104
+  - first:
+      213: -304083335788370450
+    second: normal_attack_105
+  - first:
+      213: 8585502184145671901
+    second: normal_attack_106
+  - first:
+      213: 1123897661432406537
+    second: normal_attack_107
+  - first:
+      213: -3539718695998168309
+    second: normal_attack_108
+  - first:
+      213: 3018586912113700893
+    second: normal_attack_109
+  - first:
+      213: 1827814759913025013
+    second: normal_attack_110
+  - first:
+      213: 578425941940078609
+    second: normal_attack_111
+  - first:
+      213: 5283806244211374306
+    second: normal_attack_112
+  - first:
+      213: 1044344310631211616
+    second: normal_attack_113
+  - first:
+      213: 4155982961489545088
+    second: normal_attack_114
+  - first:
+      213: -725176566400074611
+    second: normal_attack_115
+  - first:
+      213: 4290176221294734673
+    second: normal_attack_116
+  - first:
+      213: 4858355077798342664
+    second: normal_attack_117
+  - first:
+      213: -2944431673938198588
+    second: normal_attack_118
+  - first:
+      213: 8271187144292095077
+    second: normal_attack_119
+  - first:
+      213: -4830975188266751903
+    second: normal_attack_120
+  - first:
+      213: -3115436003885565133
+    second: normal_attack_121
+  - first:
+      213: 2071033927510461149
+    second: normal_attack_122
+  - first:
+      213: -6640338463681500050
+    second: normal_attack_123
+  - first:
+      213: -281941915894233350
+    second: normal_attack_124
+  - first:
+      213: 5985101997054432440
+    second: normal_attack_125
+  - first:
+      213: -201414141589955333
+    second: normal_attack_126
+  - first:
+      213: -3369532899906136489
+    second: normal_attack_127
+  - first:
+      213: 1052422899981670298
+    second: normal_attack_128
+  - first:
+      213: -3161175911243749973
+    second: normal_attack_129
+  - first:
+      213: -8003024858905268498
+    second: normal_attack_130
+  - first:
+      213: -3462159585623256159
+    second: normal_attack_131
+  - first:
+      213: 4728427202136011546
+    second: normal_attack_132
+  - first:
+      213: -353594767601280292
+    second: normal_attack_133
+  - first:
+      213: -1886090627605101102
+    second: normal_attack_134
+  - first:
+      213: -4296167258401843807
+    second: normal_attack_135
+  - first:
+      213: 7424959489241726891
+    second: normal_attack_136
+  - first:
+      213: 1143213516827820802
+    second: normal_attack_137
+  - first:
+      213: 6701662295029923717
+    second: normal_attack_138
+  - first:
+      213: -3762976471179145016
+    second: normal_attack_139
+  - first:
+      213: -7824866819203350695
+    second: normal_attack_140
+  - first:
+      213: -5422807637943963425
+    second: normal_attack_141
+  - first:
+      213: -3847029406355886260
+    second: normal_attack_142
+  - first:
+      213: 7690466623724564301
+    second: normal_attack_143
+  - first:
+      213: 2555202773276649962
+    second: normal_attack_144
+  - first:
+      213: 3590339110566140391
+    second: normal_attack_145
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: normal_attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4a420c48a1a4aeeb5334cc917fb06f
+      internalID: -7257244566473927484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c27c99a1dac194974adb7e07f7f784b8
+      internalID: -1625405601293665726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f0fab3d11974f4a8fcc1a776df3a33
+      internalID: 4548976322627747515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 941
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb239e7bbf9d246da9511dad278fa2e9
+      internalID: 8543738403234799746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65dc95ccc490456484cf1a29d1294d1
+      internalID: 1680367019346976581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 627
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5958ed276d0d6488bbc587f66390dac0
+      internalID: 1809220831946586952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_6
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086634623efac4a83bec84fc598d6b59
+      internalID: 4350529172556370618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 590fe209ac2c94bffb36af1abbe212ab
+      internalID: -3065933075569023977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d2c09f976c3d4f61bc2bb046cda8e79
+      internalID: -5819377218603314496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 314
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1a9e8291c6f42c49a1e95f96219bec
+      internalID: -290814121057183991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c30f20c6679fb4c809acc2ff2a20d0e7
+      internalID: -321180056542816448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_11
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 314
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd31e89d30b04a889232670f08d3fbf
+      internalID: 155798067696842999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5efec5c36e536418a889b1d1dfc3585b
+      internalID: -5015864144261459266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 0
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8039790a3e42d4a999003debeebadb85
+      internalID: 7351540262513351945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_14
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2481011f0b9fd429a82dfd74eef6283d
+      internalID: -8940148034161743758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: normal_attack_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 0
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc9a4d41dc87a4143a3cb2d714f3b7cf
+      internalID: -2115227394660081428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 05c4349f48c73449f88e3cd8d2f31f44
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      normal_attack_0: -7257244566473927484
+      normal_attack_1: -1625405601293665726
+      normal_attack_10: -321180056542816448
+      normal_attack_11: 155798067696842999
+      normal_attack_12: -5015864144261459266
+      normal_attack_13: 7351540262513351945
+      normal_attack_14: -8940148034161743758
+      normal_attack_15: -2115227394660081428
+      normal_attack_2: 4548976322627747515
+      normal_attack_3: 8543738403234799746
+      normal_attack_4: 1680367019346976581
+      normal_attack_5: 1809220831946586952
+      normal_attack_6: 4350529172556370618
+      normal_attack_7: -3065933075569023977
+      normal_attack_8: -5819377218603314496
+      normal_attack_9: -290814121057183991
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

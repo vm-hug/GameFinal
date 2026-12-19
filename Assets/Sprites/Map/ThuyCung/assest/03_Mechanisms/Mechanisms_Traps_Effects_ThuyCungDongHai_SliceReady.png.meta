@@ -1,0 +1,1248 @@
+fileFormatVersion: 2
+guid: 764010cc5933545928975743288d326e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9113061251434137725
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_0
+  - first:
+      213: 6708506389432802829
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_1
+  - first:
+      213: -7368554085194942736
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_2
+  - first:
+      213: -5224583509161427742
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_3
+  - first:
+      213: 8145361237064065449
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_4
+  - first:
+      213: -8727973137245770952
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_5
+  - first:
+      213: -6025249775190939094
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_6
+  - first:
+      213: 5905975305650068586
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_7
+  - first:
+      213: 8801975768333256676
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_8
+  - first:
+      213: -7797570679005962456
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_9
+  - first:
+      213: -4996925219657600040
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_10
+  - first:
+      213: -2208760511287284270
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_11
+  - first:
+      213: -5923922524393377223
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_12
+  - first:
+      213: -472526806656239862
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_13
+  - first:
+      213: 8383149022150638608
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_14
+  - first:
+      213: -5983766315428344663
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_15
+  - first:
+      213: -370445008434425535
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_16
+  - first:
+      213: 1616747197932958943
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_17
+  - first:
+      213: 4450505219887745483
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_18
+  - first:
+      213: -7119093277764499896
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_19
+  - first:
+      213: 2532947472005437656
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_20
+  - first:
+      213: 8307922000173170824
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_21
+  - first:
+      213: -5251583237659269557
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_22
+  - first:
+      213: -5155626157268412841
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_23
+  - first:
+      213: 6993766236307402025
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_24
+  - first:
+      213: -9110784405877293536
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_25
+  - first:
+      213: 1384075868242671709
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_26
+  - first:
+      213: 2514586320659132774
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_27
+  - first:
+      213: -7044695664293685089
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_28
+  - first:
+      213: 6901717948183928304
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_29
+  - first:
+      213: -3029680738813202403
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_30
+  - first:
+      213: -3839120409339368417
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_31
+  - first:
+      213: -1901532107393099078
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_32
+  - first:
+      213: 4739039178930000952
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_33
+  - first:
+      213: 3039869548574243679
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_34
+  - first:
+      213: 1124928022791597651
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_35
+  - first:
+      213: 156512968264909649
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_36
+  - first:
+      213: -913477774402901867
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_37
+  - first:
+      213: -7644389997300497796
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_38
+  - first:
+      213: 7040734594617099426
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_39
+  - first:
+      213: -2795043017004032620
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_40
+  - first:
+      213: 3376910369226602575
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_41
+  - first:
+      213: 3657872494577878084
+    second: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 754
+        width: 387
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78cb14dce8187e70800000000000000
+      internalID: 9113061251434137725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_1
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 886
+        width: 355
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e949b9407691d50800000000000000
+      internalID: 6708506389432802829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_2
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 915
+        width: 88
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6b3bb8913adb990800000000000000
+      internalID: -7368554085194942736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_3
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 936
+        width: 102
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecb11dbafc8e77b0800000000000000
+      internalID: -5224583509161427742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_4
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 938
+        width: 67
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1a07e93e22a0170800000000000000
+      internalID: 8145361237064065449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_5
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 961
+        width: 217
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b6059aca200e680800000000000000
+      internalID: -8727973137245770952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_6
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 967
+        width: 49
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2aedbaa043026ca0800000000000000
+      internalID: -6025249775190939094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_7
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 974
+        width: 185
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c5081df3d36f150800000000000000
+      internalID: 5905975305650068586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_8
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 569
+        width: 419
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e789119356e62a70800000000000000
+      internalID: 8801975768333256676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_9
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 574
+        width: 224
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f19ded7c679c390800000000000000
+      internalID: -7797570679005962456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_10
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 579
+        width: 210
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d33e11dcfa57aab0800000000000000
+      internalID: -4996925219657600040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_11
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 587
+        width: 140
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddafca7408e851e0800000000000000
+      internalID: -2208760511287284270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_12
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 590
+        width: 114
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932f890b9dff9cda0800000000000000
+      internalID: -5923922524393377223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_13
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 594
+        width: 192
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07b7667f5f3179f0800000000000000
+      internalID: -472526806656239862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_14
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 409
+        width: 457
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cb37cae9de65470800000000000000
+      internalID: 8383149022150638608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_15
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 413
+        width: 271
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac02fd4d3465fca0800000000000000
+      internalID: -5983766315428344663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_16
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 415
+        width: 139
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141137f3a3aebdaf0800000000000000
+      internalID: -370445008434425535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_17
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 417
+        width: 552
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4f668b207df6610800000000000000
+      internalID: 1616747197932958943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_18
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 420
+        width: 268
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc94e6eeaee53cd30800000000000000
+      internalID: 4450505219887745483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_19
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 262
+        width: 281
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846c9f7e166e33d90800000000000000
+      internalID: -7119093277764499896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_20
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 264
+        width: 86
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d89b9f3e46d62320800000000000000
+      internalID: 2532947472005437656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_21
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 265
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88089f9ba0bab4370800000000000000
+      internalID: 8307922000173170824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_22
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 267
+        width: 84
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b466ce29ed0ae17b0800000000000000
+      internalID: -5251583237659269557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_23
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 269
+        width: 111
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756dd4d53598378b0800000000000000
+      internalID: -5155626157268412841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_24
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 273
+        width: 191
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d293d5659de0160800000000000000
+      internalID: 6993766236307402025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_25
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 277
+        width: 257
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ef3869addff8180800000000000000
+      internalID: -9110784405877293536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_26
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 282
+        width: 142
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d587bc44ba9353310800000000000000
+      internalID: 1384075868242671709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_27
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 282
+        width: 188
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661b1ff8fea95e220800000000000000
+      internalID: 2514586320659132774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_28
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 135
+        width: 255
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f985a032e963c3e90800000000000000
+      internalID: -7044695664293685089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_29
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 142
+        width: 257
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdd07138e3d7cf50800000000000000
+      internalID: 6901717948183928304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_30
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 143
+        width: 140
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1032348b6964f5d0800000000000000
+      internalID: -3029680738813202403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_31
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 144
+        width: 125
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cef570454b8bac0800000000000000
+      internalID: -3839120409339368417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_32
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 151
+        width: 177
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba95d18f966c95e0800000000000000
+      internalID: -1901532107393099078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_33
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 151
+        width: 143
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83418c4560374c140800000000000000
+      internalID: 4739039178930000952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_34
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 167
+        width: 63
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b7b4e9f39cf2a20800000000000000
+      internalID: 3039869548574243679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_35
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 172
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e206c931c8c9f00800000000000000
+      internalID: 1124928022791597651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_36
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 173
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1530c2427bb0c2200800000000000000
+      internalID: 156512968264909649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_37
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 173
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5982082ddcca253f0800000000000000
+      internalID: -913477774402901867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_38
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 174
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72ca569ccba9e590800000000000000
+      internalID: -7644389997300497796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_39
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 47
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4c4f57fc6b5b160800000000000000
+      internalID: 7040734594617099426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_40
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 48
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49dd98f4f230639d0800000000000000
+      internalID: -2795043017004032620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_41
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 50
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48b514d6123dde20800000000000000
+      internalID: 3376910369226602575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_42
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 50
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4448cf057af53c230800000000000000
+      internalID: 3657872494577878084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_0: 9113061251434137725
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_1: 6708506389432802829
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_10: -4996925219657600040
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_11: -2208760511287284270
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_12: -5923922524393377223
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_13: -472526806656239862
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_14: 8383149022150638608
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_15: -5983766315428344663
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_16: -370445008434425535
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_17: 1616747197932958943
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_18: 4450505219887745483
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_19: -7119093277764499896
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_2: -7368554085194942736
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_20: 2532947472005437656
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_21: 8307922000173170824
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_22: -5251583237659269557
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_23: -5155626157268412841
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_24: 6993766236307402025
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_25: -9110784405877293536
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_26: 1384075868242671709
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_27: 2514586320659132774
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_28: -7044695664293685089
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_29: 6901717948183928304
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_3: -5224583509161427742
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_30: -3029680738813202403
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_31: -3839120409339368417
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_32: -1901532107393099078
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_33: 4739039178930000952
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_34: 3039869548574243679
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_35: 1124928022791597651
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_36: 156512968264909649
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_37: -913477774402901867
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_38: -7644389997300497796
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_39: 7040734594617099426
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_4: 8145361237064065449
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_40: -2795043017004032620
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_41: 3376910369226602575
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_42: 3657872494577878084
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_5: -8727973137245770952
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_6: -6025249775190939094
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_7: 5905975305650068586
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_8: 8801975768333256676
+      Mechanisms_Traps_Effects_ThuyCungDongHai_SliceReady_9: -7797570679005962456
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

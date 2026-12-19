@@ -1,0 +1,1456 @@
+fileFormatVersion: 2
+guid: 0a3d7b4e6d39b40a3a831d15bff5c677
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2839752785286256159
+    second: 03_celestial_fantasy_platform_sprite_sheet_0
+  - first:
+      213: 4912428579616046446
+    second: 03_celestial_fantasy_platform_sprite_sheet_1
+  - first:
+      213: 5445461035514289331
+    second: 03_celestial_fantasy_platform_sprite_sheet_2
+  - first:
+      213: 5735910141895751938
+    second: 03_celestial_fantasy_platform_sprite_sheet_3
+  - first:
+      213: -1546232390282101781
+    second: 03_celestial_fantasy_platform_sprite_sheet_4
+  - first:
+      213: 2266757939421838775
+    second: 03_celestial_fantasy_platform_sprite_sheet_5
+  - first:
+      213: -7335470403445223089
+    second: 03_celestial_fantasy_platform_sprite_sheet_6
+  - first:
+      213: -6479739435834997089
+    second: 03_celestial_fantasy_platform_sprite_sheet_7
+  - first:
+      213: 8416828546200181483
+    second: 03_celestial_fantasy_platform_sprite_sheet_8
+  - first:
+      213: -6374409516947150402
+    second: 03_celestial_fantasy_platform_sprite_sheet_9
+  - first:
+      213: -5061699566161508032
+    second: 03_celestial_fantasy_platform_sprite_sheet_10
+  - first:
+      213: 4459764664434466372
+    second: 03_celestial_fantasy_platform_sprite_sheet_11
+  - first:
+      213: 8687695030273319982
+    second: 03_celestial_fantasy_platform_sprite_sheet_12
+  - first:
+      213: 7210317057704632724
+    second: 03_celestial_fantasy_platform_sprite_sheet_13
+  - first:
+      213: -2574927496794790158
+    second: 03_celestial_fantasy_platform_sprite_sheet_14
+  - first:
+      213: 3171632360399222735
+    second: 03_celestial_fantasy_platform_sprite_sheet_15
+  - first:
+      213: -6203531986773791682
+    second: 03_celestial_fantasy_platform_sprite_sheet_16
+  - first:
+      213: -2631235929368123119
+    second: 03_celestial_fantasy_platform_sprite_sheet_17
+  - first:
+      213: -5113107048390358766
+    second: 03_celestial_fantasy_platform_sprite_sheet_18
+  - first:
+      213: -6664347501131545489
+    second: 03_celestial_fantasy_platform_sprite_sheet_19
+  - first:
+      213: -1894376222309488487
+    second: 03_celestial_fantasy_platform_sprite_sheet_20
+  - first:
+      213: -2601917582881013642
+    second: 03_celestial_fantasy_platform_sprite_sheet_21
+  - first:
+      213: 4300615995079831153
+    second: 03_celestial_fantasy_platform_sprite_sheet_22
+  - first:
+      213: 5728963060520940103
+    second: 03_celestial_fantasy_platform_sprite_sheet_23
+  - first:
+      213: -2043938376332031978
+    second: 03_celestial_fantasy_platform_sprite_sheet_24
+  - first:
+      213: 5093317895971219184
+    second: 03_celestial_fantasy_platform_sprite_sheet_25
+  - first:
+      213: 1963046741449044988
+    second: 03_celestial_fantasy_platform_sprite_sheet_26
+  - first:
+      213: -3981269535085507335
+    second: 03_celestial_fantasy_platform_sprite_sheet_27
+  - first:
+      213: -304986557782950081
+    second: 03_celestial_fantasy_platform_sprite_sheet_28
+  - first:
+      213: 279362569755592977
+    second: 03_celestial_fantasy_platform_sprite_sheet_29
+  - first:
+      213: 2986055871926912898
+    second: 03_celestial_fantasy_platform_sprite_sheet_30
+  - first:
+      213: 2509617382930651798
+    second: 03_celestial_fantasy_platform_sprite_sheet_31
+  - first:
+      213: -5271626196301949349
+    second: 03_celestial_fantasy_platform_sprite_sheet_32
+  - first:
+      213: -1541469254298163189
+    second: 03_celestial_fantasy_platform_sprite_sheet_33
+  - first:
+      213: -563353159240179436
+    second: 03_celestial_fantasy_platform_sprite_sheet_34
+  - first:
+      213: 5527174542611556457
+    second: 03_celestial_fantasy_platform_sprite_sheet_35
+  - first:
+      213: 3948838397759276831
+    second: 03_celestial_fantasy_platform_sprite_sheet_36
+  - first:
+      213: 2844814647652103195
+    second: 03_celestial_fantasy_platform_sprite_sheet_37
+  - first:
+      213: 8783361144898849242
+    second: 03_celestial_fantasy_platform_sprite_sheet_38
+  - first:
+      213: 8302253972406929400
+    second: 03_celestial_fantasy_platform_sprite_sheet_39
+  - first:
+      213: 7737280333061941726
+    second: 03_celestial_fantasy_platform_sprite_sheet_40
+  - first:
+      213: 6272478382934241394
+    second: 03_celestial_fantasy_platform_sprite_sheet_41
+  - first:
+      213: -1681241138794717681
+    second: 03_celestial_fantasy_platform_sprite_sheet_42
+  - first:
+      213: -3839344162781853850
+    second: 03_celestial_fantasy_platform_sprite_sheet_43
+  - first:
+      213: 1678287815990249228
+    second: 03_celestial_fantasy_platform_sprite_sheet_44
+  - first:
+      213: 5434203134833136853
+    second: 03_celestial_fantasy_platform_sprite_sheet_45
+  - first:
+      213: -6625049006947821878
+    second: 03_celestial_fantasy_platform_sprite_sheet_46
+  - first:
+      213: -5730518535208260484
+    second: 03_celestial_fantasy_platform_sprite_sheet_47
+  - first:
+      213: -3640062842773194600
+    second: 03_celestial_fantasy_platform_sprite_sheet_48
+  - first:
+      213: -3974967604461020183
+    second: 03_celestial_fantasy_platform_sprite_sheet_49
+  - first:
+      213: -4367958377019465524
+    second: 03_celestial_fantasy_platform_sprite_sheet_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1030
+        width: 298
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9261f23eb2798d0800000000000000
+      internalID: -2839752785286256159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1038
+        width: 209
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dbd7814c37c2440800000000000000
+      internalID: 4912428579616046446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1045
+        width: 253
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc5f04e5f9229b40800000000000000
+      internalID: 5445461035514289331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 1071
+        width: 147
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209b14742eb0a9f40800000000000000
+      internalID: 5735910141895751938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 1075
+        width: 281
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb380555ddaa8ae0800000000000000
+      internalID: -1546232390282101781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 1075
+        width: 176
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdf80b0654257f10800000000000000
+      internalID: 2266757939421838775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 1083
+        width: 117
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f419146788c233a90800000000000000
+      internalID: -7335470403445223089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 1177
+        width: 66
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9607f170575316a0800000000000000
+      internalID: -6479739435834997089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 806
+        width: 437
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea11afe7f49ec470800000000000000
+      internalID: 8416828546200181483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 809
+        width: 284
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9ee71415c8987a0800000000000000
+      internalID: -6374409516947150402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 819
+        width: 89
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049c137001b31c9b0800000000000000
+      internalID: -5061699566161508032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 824
+        width: 405
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e947d555444ed30800000000000000
+      internalID: 4459764664434466372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 832
+        width: 189
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e242e54c994e09870800000000000000
+      internalID: 8687695030273319982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 835
+        width: 260
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491ac6e7921301460800000000000000
+      internalID: 7210317057704632724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 609
+        width: 354
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6292f8515044cd0800000000000000
+      internalID: -2574927496794790158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 625
+        width: 92
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7bab7e3d6e30c20800000000000000
+      internalID: 3171632360399222735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 629
+        width: 134
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c23979680a8e9a0800000000000000
+      internalID: -6203531986773791682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 631
+        width: 299
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119a4c5fcd8fb7bd0800000000000000
+      internalID: -2631235929368123119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 631
+        width: 195
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219852ada389a09b0800000000000000
+      internalID: -5113107048390358766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 632
+        width: 111
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64ca47c14b7383a0800000000000000
+      internalID: -6664347501131545489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 637
+        width: 178
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998eb46dcd2d5b5e0800000000000000
+      internalID: -1894376222309488487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 649
+        width: 110
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670c8817eb124ebd0800000000000000
+      internalID: -2601917582881013642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 439
+        width: 453
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ea81e367bdeab30800000000000000
+      internalID: 4300615995079831153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 452
+        width: 271
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7427fa9dc8d518f40800000000000000
+      internalID: 5728963060520940103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 454
+        width: 112
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618c0ff30e872a3e0800000000000000
+      internalID: -2043938376332031978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 454
+        width: 109
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6218d04a91fa640800000000000000
+      internalID: 5093317895971219184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 455
+        width: 160
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3fe855c942e3b10800000000000000
+      internalID: 1963046741449044988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 458
+        width: 246
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcc4269370bfb8c0800000000000000
+      internalID: -3981269535085507335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 458
+        width: 100
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ff312775874cbf0800000000000000
+      internalID: -304986557782950081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 464
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11982dde6ce70e300800000000000000
+      internalID: 279362569755592977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 289
+        width: 472
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2874ca5aef9907920800000000000000
+      internalID: 2986055871926912898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 295
+        width: 207
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a1ab796b3f3d220800000000000000
+      internalID: 2509617382930651798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 299
+        width: 214
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5657cc97eb67d6b0800000000000000
+      internalID: -5271626196301949349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 300
+        width: 226
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b082f5951e99b9ae0800000000000000
+      internalID: -1541469254298163189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 303
+        width: 168
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411256459419e28f0800000000000000
+      internalID: -563353159240179436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 303
+        width: 125
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968a1f756f774bc40800000000000000
+      internalID: 5527174542611556457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 308
+        width: 85
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f174dd5d9971dc630800000000000000
+      internalID: 3948838397759276831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 312
+        width: 53
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14b12d79dfca7720800000000000000
+      internalID: 2844814647652103195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 155
+        width: 376
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad90aafcc64c4e970800000000000000
+      internalID: 8783361144898849242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 155
+        width: 368
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7046c2008873370800000000000000
+      internalID: 8302253972406929400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 159
+        width: 209
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9e5c31877506b60800000000000000
+      internalID: 7737280333061941726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 159
+        width: 72
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270bc143bd15c0750800000000000000
+      internalID: 6272478382934241394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 164
+        width: 207
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e1e5487180ba8e0800000000000000
+      internalID: -1681241138794717681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 164
+        width: 119
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6670bee53d8e7bac0800000000000000
+      internalID: -3839344162781853850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 164
+        width: 109
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0707fe60e97a4710800000000000000
+      internalID: 1678287815990249228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 171
+        width: 62
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d41b01a5fa2a6b40800000000000000
+      internalID: 5434203134833136853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 113
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6125977091f04a0800000000000000
+      internalID: -6625049006947821878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 34
+        width: 135
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7cae1af0cb1970b0800000000000000
+      internalID: -5730518535208260484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 40
+        width: 81
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898b7606126eb7dc0800000000000000
+      internalID: -3640062842773194600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 48
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb5a66260416d8c0800000000000000
+      internalID: -3974967604461020183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_celestial_fantasy_platform_sprite_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 59
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc02010aff4e163c0800000000000000
+      internalID: -4367958377019465524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_celestial_fantasy_platform_sprite_sheet_0: -2839752785286256159
+      03_celestial_fantasy_platform_sprite_sheet_1: 4912428579616046446
+      03_celestial_fantasy_platform_sprite_sheet_10: -5061699566161508032
+      03_celestial_fantasy_platform_sprite_sheet_11: 4459764664434466372
+      03_celestial_fantasy_platform_sprite_sheet_12: 8687695030273319982
+      03_celestial_fantasy_platform_sprite_sheet_13: 7210317057704632724
+      03_celestial_fantasy_platform_sprite_sheet_14: -2574927496794790158
+      03_celestial_fantasy_platform_sprite_sheet_15: 3171632360399222735
+      03_celestial_fantasy_platform_sprite_sheet_16: -6203531986773791682
+      03_celestial_fantasy_platform_sprite_sheet_17: -2631235929368123119
+      03_celestial_fantasy_platform_sprite_sheet_18: -5113107048390358766
+      03_celestial_fantasy_platform_sprite_sheet_19: -6664347501131545489
+      03_celestial_fantasy_platform_sprite_sheet_2: 5445461035514289331
+      03_celestial_fantasy_platform_sprite_sheet_20: -1894376222309488487
+      03_celestial_fantasy_platform_sprite_sheet_21: -2601917582881013642
+      03_celestial_fantasy_platform_sprite_sheet_22: 4300615995079831153
+      03_celestial_fantasy_platform_sprite_sheet_23: 5728963060520940103
+      03_celestial_fantasy_platform_sprite_sheet_24: -2043938376332031978
+      03_celestial_fantasy_platform_sprite_sheet_25: 5093317895971219184
+      03_celestial_fantasy_platform_sprite_sheet_26: 1963046741449044988
+      03_celestial_fantasy_platform_sprite_sheet_27: -3981269535085507335
+      03_celestial_fantasy_platform_sprite_sheet_28: -304986557782950081
+      03_celestial_fantasy_platform_sprite_sheet_29: 279362569755592977
+      03_celestial_fantasy_platform_sprite_sheet_3: 5735910141895751938
+      03_celestial_fantasy_platform_sprite_sheet_30: 2986055871926912898
+      03_celestial_fantasy_platform_sprite_sheet_31: 2509617382930651798
+      03_celestial_fantasy_platform_sprite_sheet_32: -5271626196301949349
+      03_celestial_fantasy_platform_sprite_sheet_33: -1541469254298163189
+      03_celestial_fantasy_platform_sprite_sheet_34: -563353159240179436
+      03_celestial_fantasy_platform_sprite_sheet_35: 5527174542611556457
+      03_celestial_fantasy_platform_sprite_sheet_36: 3948838397759276831
+      03_celestial_fantasy_platform_sprite_sheet_37: 2844814647652103195
+      03_celestial_fantasy_platform_sprite_sheet_38: 8783361144898849242
+      03_celestial_fantasy_platform_sprite_sheet_39: 8302253972406929400
+      03_celestial_fantasy_platform_sprite_sheet_4: -1546232390282101781
+      03_celestial_fantasy_platform_sprite_sheet_40: 7737280333061941726
+      03_celestial_fantasy_platform_sprite_sheet_41: 6272478382934241394
+      03_celestial_fantasy_platform_sprite_sheet_42: -1681241138794717681
+      03_celestial_fantasy_platform_sprite_sheet_43: -3839344162781853850
+      03_celestial_fantasy_platform_sprite_sheet_44: 1678287815990249228
+      03_celestial_fantasy_platform_sprite_sheet_45: 5434203134833136853
+      03_celestial_fantasy_platform_sprite_sheet_46: -6625049006947821878
+      03_celestial_fantasy_platform_sprite_sheet_47: -5730518535208260484
+      03_celestial_fantasy_platform_sprite_sheet_48: -3640062842773194600
+      03_celestial_fantasy_platform_sprite_sheet_49: -3974967604461020183
+      03_celestial_fantasy_platform_sprite_sheet_5: 2266757939421838775
+      03_celestial_fantasy_platform_sprite_sheet_50: -4367958377019465524
+      03_celestial_fantasy_platform_sprite_sheet_6: -7335470403445223089
+      03_celestial_fantasy_platform_sprite_sheet_7: -6479739435834997089
+      03_celestial_fantasy_platform_sprite_sheet_8: 8416828546200181483
+      03_celestial_fantasy_platform_sprite_sheet_9: -6374409516947150402
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

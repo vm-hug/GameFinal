@@ -1,0 +1,681 @@
+fileFormatVersion: 2
+guid: e7b71f4b68cdb435aa08ccbe1af383b8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -133693211978458294
+    second: skill_crana_0
+  - first:
+      213: 7725268894175952466
+    second: skill_crana_1
+  - first:
+      213: -5497598333279772702
+    second: skill_crana_2
+  - first:
+      213: -7293335449729926684
+    second: skill_crana_3
+  - first:
+      213: -6684796384910023224
+    second: skill_crana_4
+  - first:
+      213: 999247176058823729
+    second: skill_crana_5
+  - first:
+      213: -7489495748275911368
+    second: skill_crana_6
+  - first:
+      213: 3318565097970276741
+    second: skill_crana_7
+  - first:
+      213: 6207176359346364206
+    second: skill_crana_8
+  - first:
+      213: 5354124535472856404
+    second: skill_crana_9
+  - first:
+      213: 1070747797922166199
+    second: skill_crana_10
+  - first:
+      213: -8761722901652914454
+    second: skill_crana_11
+  - first:
+      213: 4181852847977341198
+    second: skill_crana_12
+  - first:
+      213: 1186959128355504568
+    second: skill_crana_13
+  - first:
+      213: -4307498791402159811
+    second: skill_crana_14
+  - first:
+      213: -7807976251432722321
+    second: skill_crana_15
+  - first:
+      213: -6476979552358991067
+    second: skill_crana_16
+  - first:
+      213: 8418026619950346404
+    second: skill_crana_17
+  - first:
+      213: 1630089082214606976
+    second: skill_crana_18
+  - first:
+      213: -50613000465747928
+    second: skill_crana_19
+  - first:
+      213: 8307969245060564296
+    second: skill_crana_20
+  - first:
+      213: -8567832232577408899
+    second: skill_crana_21
+  - first:
+      213: 5070724717589851264
+    second: skill_crana_22
+  - first:
+      213: 2070147631138470797
+    second: skill_crana_23
+  - first:
+      213: -2773891205122580831
+    second: skill_crana_24
+  - first:
+      213: 3423633340139004632
+    second: skill_crana_25
+  - first:
+      213: 1027182138049336248
+    second: skill_crana_26
+  - first:
+      213: -4315400446072191074
+    second: skill_crana_27
+  - first:
+      213: -7913680458803446698
+    second: skill_crana_28
+  - first:
+      213: 5636260783966285840
+    second: skill_crana_29
+  - first:
+      213: 8134485045631943495
+    second: skill_crana_30
+  - first:
+      213: -8752866610826904877
+    second: skill_crana_31
+  - first:
+      213: -6587875725112067565
+    second: skill_crana_32
+  - first:
+      213: -608770957477226822
+    second: skill_crana_33
+  - first:
+      213: 7639875192641780873
+    second: skill_crana_34
+  - first:
+      213: -3446133011488463009
+    second: skill_crana_35
+  - first:
+      213: -7946017738351701605
+    second: skill_crana_36
+  - first:
+      213: -6182606322909921013
+    second: skill_crana_37
+  - first:
+      213: -5457835472541448825
+    second: skill_crana_38
+  - first:
+      213: -791794419466172783
+    second: skill_crana_39
+  - first:
+      213: 6462461255092229625
+    second: skill_crana_40
+  - first:
+      213: 6194429940591916908
+    second: skill_crana_41
+  - first:
+      213: -7521096585286845682
+    second: skill_crana_42
+  - first:
+      213: 4450109590397283705
+    second: skill_crana_43
+  - first:
+      213: 4314726197324371463
+    second: skill_crana_44
+  - first:
+      213: 183209690218094401
+    second: skill_crana_45
+  - first:
+      213: -6958372779820033762
+    second: skill_crana_46
+  - first:
+      213: 1245012175239400345
+    second: skill_crana_47
+  - first:
+      213: 1903333691236528999
+    second: skill_crana_48
+  - first:
+      213: 6603823987315123456
+    second: skill_crana_49
+  - first:
+      213: -4776428757893932259
+    second: skill_crana_50
+  - first:
+      213: 2044763022577614316
+    second: skill_crana_51
+  - first:
+      213: -2436767434095020937
+    second: skill_crana_52
+  - first:
+      213: -7390718978515121870
+    second: skill_crana_53
+  - first:
+      213: -7919377423018231990
+    second: skill_crana_54
+  - first:
+      213: 8200558739020160402
+    second: skill_crana_55
+  - first:
+      213: 4545680533753443208
+    second: skill_crana_56
+  - first:
+      213: 6247060657959482099
+    second: skill_crana_57
+  - first:
+      213: -2235120894281535665
+    second: skill_crana_58
+  - first:
+      213: 8851390998815571026
+    second: skill_crana_59
+  - first:
+      213: 5927396622431945932
+    second: skill_crana_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SkillCrana_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdc5ef24b9a754ba29915d3fda9772f9
+      internalID: -1376614232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a78dc203c3244cd7b84e1170de7ffe9
+      internalID: -580774328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12101f8bf23ad4da68616a0d1b14419d
+      internalID: 415538269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fddd48d03013d4769bfd94b26e3e8ba5
+      internalID: 659979891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a0c60fed5c5744c18fc454e40bd833d
+      internalID: 1196130169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e78bde5d0079f45dfaeb90c19bfdf97f
+      internalID: 1125196724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9c81336150fb457d96e681882e845ab
+      internalID: 1670843036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204d34f6384424ea282dc1e5e3230cc9
+      internalID: 1294561445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b09c9d4cd3f374c759be3110aae4ded1
+      internalID: 897203129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c1892cf4bf74c8693a38283297e745
+      internalID: 928782258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166eca3b1ff16471bbdfdc1189c57e47
+      internalID: 1807962995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99fc716af2cc14441b2e6dc83ce2c202
+      internalID: -65249292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1152e01d8d6c413f8685475d71078bc
+      internalID: -730150392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2cbdbf77525848338622b10e4629593
+      internalID: 1512957455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14445442fc48a48039ebd35134f7e176
+      internalID: 42749494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillCrana_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0301d4b505d574376a66acf505f3adf4
+      internalID: 762844190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3249e09f361434fb0a130cdfa478e23a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SkillCrana_00: -1376614232
+      SkillCrana_01: -580774328
+      SkillCrana_02: 415538269
+      SkillCrana_03: 659979891
+      SkillCrana_04: 1196130169
+      SkillCrana_05: 1125196724
+      SkillCrana_06: 1670843036
+      SkillCrana_07: 1294561445
+      SkillCrana_08: 897203129
+      SkillCrana_09: 928782258
+      SkillCrana_10: 1807962995
+      SkillCrana_11: -65249292
+      SkillCrana_12: -730150392
+      SkillCrana_13: 1512957455
+      SkillCrana_14: 42749494
+      SkillCrana_15: 762844190
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

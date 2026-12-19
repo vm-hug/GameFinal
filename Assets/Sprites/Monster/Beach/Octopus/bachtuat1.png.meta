@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 73360fd4e72b048f392b8b409e32ed87
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3972406118958539391
+    second: bachtuat1_0
+  - first:
+      213: -8831752584416606504
+    second: bachtuat1_1
+  - first:
+      213: 1364736053866546675
+    second: bachtuat1_2
+  - first:
+      213: 9099820620276926733
+    second: bachtuat1_3
+  - first:
+      213: 294295010434659941
+    second: bachtuat1_4
+  - first:
+      213: 1477735670851611347
+    second: bachtuat1_5
+  - first:
+      213: 7238746049081344745
+    second: bachtuat1_6
+  - first:
+      213: 6748383856581873507
+    second: bachtuat1_7
+  - first:
+      213: -3924087253746402946
+    second: bachtuat1_8
+  - first:
+      213: -7328076333923726764
+    second: bachtuat1_9
+  - first:
+      213: 4124625612156418262
+    second: bachtuat1_10
+  - first:
+      213: 762448475054760554
+    second: bachtuat1_11
+  - first:
+      213: -4521290956385197409
+    second: bachtuat1_12
+  - first:
+      213: -7556495219989160404
+    second: bachtuat1_13
+  - first:
+      213: 2674959551914560363
+    second: bachtuat1_14
+  - first:
+      213: -2756774649396653885
+    second: bachtuat1_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bachtuat1_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 840
+        width: 222
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d53e77ead2fd8c0800000000000000
+      internalID: -3972406118958539391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_1
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 840
+        width: 222
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6c5bd21df4f6580800000000000000
+      internalID: -8831752584416606504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_2
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 840
+        width: 224
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f542e6d53480f210800000000000000
+      internalID: 1364736053866546675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_3
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 840
+        width: 233
+        height: 257
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09816724ae094e70800000000000000
+      internalID: 9099820620276926733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_4
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 567
+        width: 239
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566b024b0cb851400800000000000000
+      internalID: 294295010434659941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_5
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 567
+        width: 240
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3daa80563c8f18410800000000000000
+      internalID: 1477735670851611347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_6
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 567
+        width: 232
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e281cadd21357460800000000000000
+      internalID: 7238746049081344745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_7
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 566
+        width: 238
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f0b83fc5317ad50800000000000000
+      internalID: 6748383856581873507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 290
+        width: 235
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79bec4fe67da89c0800000000000000
+      internalID: -3924087253746402946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_9
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 290
+        width: 236
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a878d66617d4a90800000000000000
+      internalID: -7328076333923726764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 290
+        width: 238
+        height: 252
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8bf0c142d9d3930800000000000000
+      internalID: 4124625612156418262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_11
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 290
+        width: 241
+        height: 252
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a626d2339d2c49a00800000000000000
+      internalID: 762448475054760554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_12
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 13
+        width: 244
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92697a74d52141c0800000000000000
+      internalID: -4521290956385197409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_13
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 13
+        width: 248
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2edb9922afe12790800000000000000
+      internalID: -7556495219989160404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_14
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 13
+        width: 247
+        height: 252
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bc7683a8d5f1520800000000000000
+      internalID: 2674959551914560363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuat1_15
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 13
+        width: 245
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c019e8ff08fdb9d0800000000000000
+      internalID: -2756774649396653885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ec79c0d7c7a2f4fe48a294dd5b51f745
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":354.0,"y":277.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.04500000178813934},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      bachtuat1_0: -3972406118958539391
+      bachtuat1_1: -8831752584416606504
+      bachtuat1_10: 4124625612156418262
+      bachtuat1_11: 762448475054760554
+      bachtuat1_12: -4521290956385197409
+      bachtuat1_13: -7556495219989160404
+      bachtuat1_14: 2674959551914560363
+      bachtuat1_15: -2756774649396653885
+      bachtuat1_2: 1364736053866546675
+      bachtuat1_3: 9099820620276926733
+      bachtuat1_4: 294295010434659941
+      bachtuat1_5: 1477735670851611347
+      bachtuat1_6: 7238746049081344745
+      bachtuat1_7: 6748383856581873507
+      bachtuat1_8: -3924087253746402946
+      bachtuat1_9: -7328076333923726764
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

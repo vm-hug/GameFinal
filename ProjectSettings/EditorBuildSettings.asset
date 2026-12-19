@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MenuGame.unity
+    guid: 5ab3d141bb0ab2246b81c4f125dbacdd
+  - enabled: 1
+    path: Assets/Scenes/MapThuyCung.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/BossThuyCung.unity
+    guid: 29d7be295d246514487ee902c426a304
+  - enabled: 1
+    path: Assets/Scenes/MapThienDinh.unity
+    guid: 5c0617007752f4e609fc0b49ee04b943
+  - enabled: 1
+    path: Assets/Scenes/BossThienDInh.unity
+    guid: f1b394730de6c2c42918cb9c2c833f65
+  - enabled: 1
+    path: Assets/Scenes/EndGame.unity
+    guid: d09bd44ac2fe794469221bbae5b9214a
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

@@ -1,0 +1,706 @@
+fileFormatVersion: 2
+guid: 5b079c512540d41888f01fa078231c5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1623481048343612374
+    second: skill_0
+  - first:
+      213: -1399174383563324466
+    second: skill_1
+  - first:
+      213: 6016606674299013149
+    second: skill_2
+  - first:
+      213: -4408572785833581383
+    second: skill_3
+  - first:
+      213: -3691850346281838258
+    second: skill_4
+  - first:
+      213: -3534014872748746802
+    second: skill_5
+  - first:
+      213: 7413149650735245414
+    second: skill_6
+  - first:
+      213: -8059170812381203072
+    second: skill_7
+  - first:
+      213: -5698540091538369379
+    second: skill_8
+  - first:
+      213: -4210777852187302344
+    second: skill_9
+  - first:
+      213: 6022537177281832906
+    second: skill_10
+  - first:
+      213: -4611623146673323040
+    second: skill_11
+  - first:
+      213: 2517352650371915575
+    second: skill_12
+  - first:
+      213: -563938868860876397
+    second: skill_13
+  - first:
+      213: 5558806876722194162
+    second: skill_14
+  - first:
+      213: 2384152884516857273
+    second: skill_15
+  - first:
+      213: 8840933099563658733
+    second: skill_16
+  - first:
+      213: 3316941614855409292
+    second: skill_17
+  - first:
+      213: 6462059194806518478
+    second: skill_18
+  - first:
+      213: -7568320372885812999
+    second: skill_19
+  - first:
+      213: -1682987529422969370
+    second: skill_20
+  - first:
+      213: 8979390676876963190
+    second: skill_21
+  - first:
+      213: -6260914311522653570
+    second: skill_22
+  - first:
+      213: 5768793971998178050
+    second: skill_23
+  - first:
+      213: 5358741238446919387
+    second: skill_24
+  - first:
+      213: 4872440263773113740
+    second: skill_25
+  - first:
+      213: -2572762608874170523
+    second: skill_26
+  - first:
+      213: -6194605179319794357
+    second: skill_27
+  - first:
+      213: 2159685394419654624
+    second: skill_28
+  - first:
+      213: -5930712150132266811
+    second: skill_29
+  - first:
+      213: -2006640441013768961
+    second: skill_30
+  - first:
+      213: -9030947495926098958
+    second: skill_31
+  - first:
+      213: -2495074425379925178
+    second: skill_32
+  - first:
+      213: 537685461824551976
+    second: skill_33
+  - first:
+      213: 2918974659127243217
+    second: skill_34
+  - first:
+      213: -5800123127444183845
+    second: skill_35
+  - first:
+      213: 1124222611119879965
+    second: skill_36
+  - first:
+      213: 5430327800007569544
+    second: skill_37
+  - first:
+      213: -1464695480104549378
+    second: skill_38
+  - first:
+      213: -1428737361411672179
+    second: skill_39
+  - first:
+      213: 8724307731194132486
+    second: skill_40
+  - first:
+      213: -360757934196274859
+    second: skill_41
+  - first:
+      213: 7251996887834117708
+    second: skill_42
+  - first:
+      213: -1832192008819794960
+    second: skill_43
+  - first:
+      213: -4708145169912516751
+    second: skill_44
+  - first:
+      213: -6324785989790299981
+    second: skill_45
+  - first:
+      213: 659611768489616768
+    second: skill_46
+  - first:
+      213: -1323565690086952061
+    second: skill_47
+  - first:
+      213: 7689337166208454871
+    second: skill_48
+  - first:
+      213: -3165748828057748962
+    second: skill_49
+  - first:
+      213: -6149261721731220041
+    second: skill_50
+  - first:
+      213: -1668713751366409468
+    second: skill_51
+  - first:
+      213: -8436165278412117611
+    second: skill_52
+  - first:
+      213: -8191615052464628659
+    second: skill_53
+  - first:
+      213: -1951189832669098920
+    second: skill_54
+  - first:
+      213: -3092480353027204962
+    second: skill_55
+  - first:
+      213: 5244966746940306962
+    second: skill_56
+  - first:
+      213: -8188324039140298662
+    second: skill_57
+  - first:
+      213: 4571350782982167480
+    second: skill_58
+  - first:
+      213: 8630210046124975143
+    second: skill_59
+  - first:
+      213: 434138739102453204
+    second: skill_60
+  - first:
+      213: -2875272208265104657
+    second: skill_61
+  - first:
+      213: 2465750323667664815
+    second: skill_62
+  - first:
+      213: -5041417279113547189
+    second: skill_63
+  - first:
+      213: 3983412027584224992
+    second: skill_64
+  - first:
+      213: 6125114088814599112
+    second: skill_65
+  - first:
+      213: -8681971535387818573
+    second: skill_66
+  - first:
+      213: 5937193155411310013
+    second: skill_67
+  - first:
+      213: -2403498582835980304
+    second: skill_68
+  - first:
+      213: -6084589103085083387
+    second: skill_69
+  - first:
+      213: 2265779290941041571
+    second: skill_70
+  - first:
+      213: -1113314971094398390
+    second: skill_71
+  - first:
+      213: -877401871863338833
+    second: skill_72
+  - first:
+      213: 2390458937063377165
+    second: skill_73
+  - first:
+      213: 6933762543115166181
+    second: skill_74
+  - first:
+      213: -4504689873732639119
+    second: skill_75
+  - first:
+      213: 1216367491999540430
+    second: skill_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NatraSkill_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1346
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e38521daf4b4add868002f209fbb80
+      internalID: -487510975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_01
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1346
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69858c53181ef42a88024422b96051dc
+      internalID: -853872700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_02
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 1346
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eb92a46af711423b9dc2b5d66f19bb2
+      internalID: 420267090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_03
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1346
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de01f3f141edd4f339737539ea7b42e8
+      internalID: -1770757556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_04
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 1346
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0919777487a6643aa8659406b757ec9a
+      internalID: 740359905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 774
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6d70e8414755400899668970bc3c29a
+      internalID: 615883594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_06
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 774
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 505fc197037c04fc5a0bfa513565b89f
+      internalID: -1692169365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_07
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 774
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff617796bfe34235a899742ff09676e
+      internalID: -1100314411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_08
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 774
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77c0cb263ca55466d86459700dcd61ba
+      internalID: -391897935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_09
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 774
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d26575e724004779a421c9bdf2372e7
+      internalID: 121799394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 226
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e7b5f461f3d748bca62ac8fe7f99347
+      internalID: -2010439221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_11
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 226
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32694209e5d9842c18f719a923b124f8
+      internalID: 1492002374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_12
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 226
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4766c99cb8664d989bfe80b7be41bc1
+      internalID: -1379540712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_13
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 226
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f31043b99247f457d877f45b58adb962
+      internalID: 951682262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatraSkill_14
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 226
+        width: 409
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0987f7816e3854ca682b46fc244ed8db
+      internalID: -635232998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: eda8a1f9cdc654cc09e2700bea1f8a0e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NatraSkill_00: -487510975
+      NatraSkill_01: -853872700
+      NatraSkill_02: 420267090
+      NatraSkill_03: -1770757556
+      NatraSkill_04: 740359905
+      NatraSkill_05: 615883594
+      NatraSkill_06: -1692169365
+      NatraSkill_07: -1100314411
+      NatraSkill_08: -391897935
+      NatraSkill_09: 121799394
+      NatraSkill_10: -2010439221
+      NatraSkill_11: 1492002374
+      NatraSkill_12: -1379540712
+      NatraSkill_13: 951682262
+      NatraSkill_14: -635232998
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

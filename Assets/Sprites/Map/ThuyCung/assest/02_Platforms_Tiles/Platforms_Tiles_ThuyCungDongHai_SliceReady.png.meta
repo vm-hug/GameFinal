@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: 0cb58dbe10d1c45c095410d57950a1e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8690782447679811884
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_0
+  - first:
+      213: 2701096647072413029
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_1
+  - first:
+      213: -7534607290028341817
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_2
+  - first:
+      213: 8508491465000489491
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_3
+  - first:
+      213: -5654741093902277831
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_4
+  - first:
+      213: 7741687536574074373
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_5
+  - first:
+      213: -557103914146276264
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_6
+  - first:
+      213: -1389352971315009964
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_7
+  - first:
+      213: -1287073480016361500
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_8
+  - first:
+      213: 6033854342674783816
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_9
+  - first:
+      213: -2755331305037803874
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_10
+  - first:
+      213: 7409238460774345575
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_11
+  - first:
+      213: 8355600593963732827
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_12
+  - first:
+      213: -7283406799082049973
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_13
+  - first:
+      213: -4510528670195959882
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_14
+  - first:
+      213: -3746733919448270686
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_15
+  - first:
+      213: -5591970073690372479
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_16
+  - first:
+      213: 8551063648295152665
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_17
+  - first:
+      213: 6914078969938089532
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_18
+  - first:
+      213: 7000771069188494146
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_19
+  - first:
+      213: 8732528147328753157
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_20
+  - first:
+      213: 3575649323745345866
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_21
+  - first:
+      213: 6763528411708740627
+    second: Platforms_Tiles_ThuyCungDongHai_SliceReady_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 755
+        width: 638
+        height: 383
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21b726279cdb9870800000000000000
+      internalID: 8690782447679811884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_1
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 828
+        width: 542
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565ffb8e6193c7520800000000000000
+      internalID: 2701096647072413029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_2
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 848
+        width: 493
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5cacbf692bf6790800000000000000
+      internalID: -7534607290028341817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 411
+        width: 576
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3121cc158eb341670800000000000000
+      internalID: 8508491465000489491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_4
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 452
+        width: 242
+        height: 241
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933a6296fe25681b0800000000000000
+      internalID: -5654741093902277831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_5
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 526
+        width: 612
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e019b1ccfff6b60800000000000000
+      internalID: 7741687536574074373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_6
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 538
+        width: 268
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cd45611f4c448f0800000000000000
+      internalID: -557103914146276264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_7
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 202
+        width: 209
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456a22d65d608bce0800000000000000
+      internalID: -1389352971315009964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_8
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 207
+        width: 166
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e78cc73d75632ee0800000000000000
+      internalID: -1287073480016361500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_9
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 246
+        width: 156
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e14915e8e8cb350800000000000000
+      internalID: 6033854342674783816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_10
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 247
+        width: 792
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e45b4c6c813c9d0800000000000000
+      internalID: -2755331305037803874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_11
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 252
+        width: 101
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bed9ecf17e2d660800000000000000
+      internalID: 7409238460774345575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_12
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 255
+        width: 95
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f4048687e05f370800000000000000
+      internalID: 8355600593963732827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_13
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 47
+        width: 95
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4eac0afa142cea90800000000000000
+      internalID: -7283406799082049973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_14
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 47
+        width: 122
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b731cf72126761c0800000000000000
+      internalID: -4510528670195959882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_15
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 48
+        width: 89
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8f06fe95de00cc0800000000000000
+      internalID: -3746733919448270686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_16
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 52
+        width: 103
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186021378d45562b0800000000000000
+      internalID: -5591970073690372479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_17
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 62
+        width: 117
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c6368251b7ba670800000000000000
+      internalID: 8551063648295152665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_18
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 62
+        width: 114
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c369828d03eb3ff50800000000000000
+      internalID: 6914078969938089532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_19
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 63
+        width: 82
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243dfcc123cb72160800000000000000
+      internalID: 7000771069188494146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_20
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 78
+        width: 133
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e51a4451c203970800000000000000
+      internalID: 8732528147328753157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_21
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 78
+        width: 75
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4105378d124f9130800000000000000
+      internalID: 3575649323745345866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms_Tiles_ThuyCungDongHai_SliceReady_22
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 82
+        width: 87
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31459287141ecdd50800000000000000
+      internalID: 6763528411708740627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 80676be50121242318b5075d66b8211a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_0: 8690782447679811884
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_1: 2701096647072413029
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_10: -2755331305037803874
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_11: 7409238460774345575
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_12: 8355600593963732827
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_13: -7283406799082049973
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_14: -4510528670195959882
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_15: -3746733919448270686
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_16: -5591970073690372479
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_17: 8551063648295152665
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_18: 6914078969938089532
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_19: 7000771069188494146
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_2: -7534607290028341817
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_20: 8732528147328753157
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_21: 3575649323745345866
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_22: 6763528411708740627
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_3: 8508491465000489491
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_4: -5654741093902277831
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_5: 7741687536574074373
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_6: -557103914146276264
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_7: -1389352971315009964
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_8: -1287073480016361500
+      Platforms_Tiles_ThuyCungDongHai_SliceReady_9: 6033854342674783816
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

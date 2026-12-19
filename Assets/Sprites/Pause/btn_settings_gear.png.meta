@@ -1,0 +1,2834 @@
+fileFormatVersion: 2
+guid: ea1ccfad89ec44c5fa517954f9e8f1f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2328138793009427116
+    second: btn_settings_gear_0
+  - first:
+      213: 2382736405553543580
+    second: btn_settings_gear_1
+  - first:
+      213: 1806147858560354282
+    second: btn_settings_gear_2
+  - first:
+      213: -7539683883095295186
+    second: btn_settings_gear_3
+  - first:
+      213: -6775172916634575702
+    second: btn_settings_gear_4
+  - first:
+      213: -281859738783539679
+    second: btn_settings_gear_5
+  - first:
+      213: -1934394349281007563
+    second: btn_settings_gear_6
+  - first:
+      213: -3069716762979393864
+    second: btn_settings_gear_7
+  - first:
+      213: -1847365009721966482
+    second: btn_settings_gear_8
+  - first:
+      213: 54588525279652519
+    second: btn_settings_gear_9
+  - first:
+      213: -954360085656526842
+    second: btn_settings_gear_10
+  - first:
+      213: -1786392143488514410
+    second: btn_settings_gear_11
+  - first:
+      213: 6179589159020668728
+    second: btn_settings_gear_12
+  - first:
+      213: -2480338891345948426
+    second: btn_settings_gear_13
+  - first:
+      213: -1365250692003407918
+    second: btn_settings_gear_14
+  - first:
+      213: 9192860115954209560
+    second: btn_settings_gear_15
+  - first:
+      213: 8550428387587196483
+    second: btn_settings_gear_16
+  - first:
+      213: -4533283788003328500
+    second: btn_settings_gear_17
+  - first:
+      213: -2221971019964233249
+    second: btn_settings_gear_18
+  - first:
+      213: 2462558431375490206
+    second: btn_settings_gear_19
+  - first:
+      213: -4268184254920838135
+    second: btn_settings_gear_20
+  - first:
+      213: -1357807788760414286
+    second: btn_settings_gear_21
+  - first:
+      213: -5910219220245787085
+    second: btn_settings_gear_22
+  - first:
+      213: 3347654672781193154
+    second: btn_settings_gear_23
+  - first:
+      213: 7965315624501955803
+    second: btn_settings_gear_24
+  - first:
+      213: 127109265217381524
+    second: btn_settings_gear_25
+  - first:
+      213: -74784886496184810
+    second: btn_settings_gear_26
+  - first:
+      213: -8564783815915699603
+    second: btn_settings_gear_27
+  - first:
+      213: 5990770651195432487
+    second: btn_settings_gear_28
+  - first:
+      213: 8134729563511446637
+    second: btn_settings_gear_29
+  - first:
+      213: 1511561861016823173
+    second: btn_settings_gear_30
+  - first:
+      213: -4586097481401373013
+    second: btn_settings_gear_31
+  - first:
+      213: -7576710667136014805
+    second: btn_settings_gear_32
+  - first:
+      213: -2358044385185022213
+    second: btn_settings_gear_33
+  - first:
+      213: -7093959449144970799
+    second: btn_settings_gear_34
+  - first:
+      213: -620920661403384007
+    second: btn_settings_gear_35
+  - first:
+      213: -8088052112492744874
+    second: btn_settings_gear_36
+  - first:
+      213: -976817883180834682
+    second: btn_settings_gear_37
+  - first:
+      213: -3295215420486693822
+    second: btn_settings_gear_38
+  - first:
+      213: -3685257933756376837
+    second: btn_settings_gear_39
+  - first:
+      213: 3463047902819899635
+    second: btn_settings_gear_40
+  - first:
+      213: 8577896018869950743
+    second: btn_settings_gear_41
+  - first:
+      213: 2554395767773039860
+    second: btn_settings_gear_42
+  - first:
+      213: 8625909597172597189
+    second: btn_settings_gear_43
+  - first:
+      213: -850012104497720117
+    second: btn_settings_gear_44
+  - first:
+      213: 4253231361608686777
+    second: btn_settings_gear_45
+  - first:
+      213: -1074426458216475977
+    second: btn_settings_gear_46
+  - first:
+      213: -4859860894425035938
+    second: btn_settings_gear_47
+  - first:
+      213: -2979665846711259676
+    second: btn_settings_gear_48
+  - first:
+      213: 1162190261508313204
+    second: btn_settings_gear_49
+  - first:
+      213: -4451486016315791171
+    second: btn_settings_gear_50
+  - first:
+      213: -9078914706494703155
+    second: btn_settings_gear_51
+  - first:
+      213: 2192991457180980405
+    second: btn_settings_gear_52
+  - first:
+      213: 2372761488665095276
+    second: btn_settings_gear_53
+  - first:
+      213: 6496496457187780094
+    second: btn_settings_gear_54
+  - first:
+      213: -7547982721007913969
+    second: btn_settings_gear_55
+  - first:
+      213: -4726858260761035508
+    second: btn_settings_gear_56
+  - first:
+      213: 8549065025438040559
+    second: btn_settings_gear_57
+  - first:
+      213: 1244328813941918734
+    second: btn_settings_gear_58
+  - first:
+      213: 4886959596571196815
+    second: btn_settings_gear_59
+  - first:
+      213: -3039207419043517683
+    second: btn_settings_gear_60
+  - first:
+      213: 5849896219600627422
+    second: btn_settings_gear_61
+  - first:
+      213: 3052131631868654995
+    second: btn_settings_gear_62
+  - first:
+      213: 1815252143072559288
+    second: btn_settings_gear_63
+  - first:
+      213: -5092608530989095468
+    second: btn_settings_gear_64
+  - first:
+      213: 970513417604644750
+    second: btn_settings_gear_65
+  - first:
+      213: -890387045848581238
+    second: btn_settings_gear_66
+  - first:
+      213: -1777824061622992812
+    second: btn_settings_gear_67
+  - first:
+      213: 6207503862697051290
+    second: btn_settings_gear_68
+  - first:
+      213: -7379418014753316816
+    second: btn_settings_gear_69
+  - first:
+      213: -5157887428885574556
+    second: btn_settings_gear_70
+  - first:
+      213: -4866844683008946885
+    second: btn_settings_gear_71
+  - first:
+      213: -7181064922565686734
+    second: btn_settings_gear_72
+  - first:
+      213: 7475092333561789035
+    second: btn_settings_gear_73
+  - first:
+      213: 7277679120179357474
+    second: btn_settings_gear_74
+  - first:
+      213: -5660659279889073420
+    second: btn_settings_gear_75
+  - first:
+      213: -512735582574926603
+    second: btn_settings_gear_76
+  - first:
+      213: 4579211702999576077
+    second: btn_settings_gear_77
+  - first:
+      213: -12064876587126106
+    second: btn_settings_gear_78
+  - first:
+      213: -2716009188580281350
+    second: btn_settings_gear_79
+  - first:
+      213: -5513293562656379128
+    second: btn_settings_gear_80
+  - first:
+      213: 3317729966874676082
+    second: btn_settings_gear_81
+  - first:
+      213: -1283048639104083693
+    second: btn_settings_gear_82
+  - first:
+      213: 6765819714230399851
+    second: btn_settings_gear_83
+  - first:
+      213: 6561885302208079813
+    second: btn_settings_gear_84
+  - first:
+      213: 7925420505963138568
+    second: btn_settings_gear_85
+  - first:
+      213: -5167693930591574004
+    second: btn_settings_gear_86
+  - first:
+      213: -1691906436230881934
+    second: btn_settings_gear_87
+  - first:
+      213: 8560670388154976085
+    second: btn_settings_gear_88
+  - first:
+      213: -8056064967518289274
+    second: btn_settings_gear_89
+  - first:
+      213: 8024868564243176927
+    second: btn_settings_gear_90
+  - first:
+      213: 6533973603270263575
+    second: btn_settings_gear_91
+  - first:
+      213: 946472896151718710
+    second: btn_settings_gear_92
+  - first:
+      213: 145519047091445495
+    second: btn_settings_gear_93
+  - first:
+      213: -3707272529662330483
+    second: btn_settings_gear_94
+  - first:
+      213: 521516646382308197
+    second: btn_settings_gear_95
+  - first:
+      213: -2078452604996239995
+    second: btn_settings_gear_96
+  - first:
+      213: 4174192980760603309
+    second: btn_settings_gear_97
+  - first:
+      213: 306813584005466400
+    second: btn_settings_gear_98
+  - first:
+      213: 2048829329709181992
+    second: btn_settings_gear_99
+  - first:
+      213: 366073015086962057
+    second: btn_settings_gear_100
+  - first:
+      213: -5433667107269110046
+    second: btn_settings_gear_101
+  - first:
+      213: -4675063095609400592
+    second: btn_settings_gear_102
+  - first:
+      213: -4123381365354796210
+    second: btn_settings_gear_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: btn_settings_gear_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 982
+        width: 176
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45dcdde4a1ac0bfd0800000000000000
+      internalID: -2328138793009427116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1001
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99f866f22e211120800000000000000
+      internalID: 2382736405553543580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_2
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 1008
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7825178e9b01910800000000000000
+      internalID: 1806147858560354282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_3
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1010
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bfd5d8479ad5790800000000000000
+      internalID: -7539683883095295186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_4
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 997
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac1624f020c9f1a0800000000000000
+      internalID: -6775172916634575702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_5
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1008
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e92599f02a61cf0800000000000000
+      internalID: -281859738783539679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_6
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 997
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53825939696a725e0800000000000000
+      internalID: -1934394349281007563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_7
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 998
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be1d8d3edc2665d0800000000000000
+      internalID: -3069716762979393864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_8
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 998
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e604909bf47dc56e0800000000000000
+      internalID: -1847365009721966482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_9
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 1016
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa2b1a79ffe1c000800000000000000
+      internalID: 54588525279652519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_10
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 1005
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600a1aafe8e61c2f0800000000000000
+      internalID: -954360085656526842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_11
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1011
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69681d96fc57537e0800000000000000
+      internalID: -1786392143488514410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_12
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 987
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8372849699f42c550800000000000000
+      internalID: 6179589159020668728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_13
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 1003
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f01db27be0149dd0800000000000000
+      internalID: -2480338891345948426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_14
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1019
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7d7c1aab7ad0de0800000000000000
+      internalID: -1365250692003407918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_15
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 998
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8139e41d199939f70800000000000000
+      internalID: 9192860115954209560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_16
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 972
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3460d8ff05939a670800000000000000
+      internalID: 8550428387587196483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_17
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1017
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e3606c96a8611c0800000000000000
+      internalID: -4533283788003328500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_18
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1004
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9c1dd3129f921e0800000000000000
+      internalID: -2221971019964233249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_19
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 996
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c77cc98d3cc2220800000000000000
+      internalID: 2462558431375490206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_20
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1008
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9043781b80d54c4c0800000000000000
+      internalID: -4268184254920838135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_21
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 945
+        width: 97
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b74da59209182de0800000000000000
+      internalID: -1357807788760414286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_22
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 997
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e4090deeeaafda0800000000000000
+      internalID: -5910219220245787085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_23
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 998
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfacc13032457e20800000000000000
+      internalID: 3347654672781193154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_24
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1003
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcce42cb5c7a8e60800000000000000
+      internalID: 7965315624501955803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_25
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 965
+        width: 189
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49461f8043593c100800000000000000
+      internalID: 127109265217381524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_26
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 954
+        width: 97
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616b3ddba8f46fef0800000000000000
+      internalID: -74784886496184810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_27
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1014
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6284526f76c32980800000000000000
+      internalID: -8564783815915699603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_28
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 960
+        width: 83
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ed653ba2e732350800000000000000
+      internalID: 5990770651195432487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_29
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1010
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cd7f8307d54e070800000000000000
+      internalID: 8134729563511446637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_30
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1010
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585afe501852af410800000000000000
+      internalID: 1511561861016823173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_31
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1004
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baee1cb83a8ea50c0800000000000000
+      internalID: -4586097481401373013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_32
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 981
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26e1779acd1ad690800000000000000
+      internalID: -7576710667136014805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_33
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1007
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe3178002b864fd0800000000000000
+      internalID: -2358044385185022213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_34
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 954
+        width: 165
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d130b667713d8d90800000000000000
+      internalID: -7093959449144970799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_35
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1016
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937c95fb2fb0267f0800000000000000
+      internalID: -620920661403384007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_36
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 995
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fa50eb47771cf80800000000000000
+      internalID: -8088052112492744874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_37
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 948
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680e1c68f45a172f0800000000000000
+      internalID: -976817883180834682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_38
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 989
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c408ba80b0542d0800000000000000
+      internalID: -3295215420486693822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_39
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 947
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8d2c04f655bdcc0800000000000000
+      internalID: -3685257933756376837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_40
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 992
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8ddb738b73f0030800000000000000
+      internalID: 3463047902819899635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_41
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 993
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7191bf44bfeca0770800000000000000
+      internalID: 8577896018869950743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_42
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 963
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc8fd1ca69037320800000000000000
+      internalID: 2554395767773039860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_43
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 990
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c10b1c931365b770800000000000000
+      internalID: 8625909597172597189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_44
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 988
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc491a89e762434f0800000000000000
+      internalID: -850012104497720117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_45
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 955
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc9c388363860b30800000000000000
+      internalID: 4253231361608686777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_46
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 971
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2d9bc24ded611f0800000000000000
+      internalID: -1074426458216475977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_47
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 984
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bcbf1e34e4e8cb0800000000000000
+      internalID: -4859860894425035938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_48
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 982
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed696903b916a6d0800000000000000
+      internalID: -2979665846711259676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_49
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 946
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4701f92a2ede02010800000000000000
+      internalID: 1162190261508313204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_50
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 974
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8e0ea9d052932c0800000000000000
+      internalID: -4451486016315791171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_51
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 966
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc930553d27310280800000000000000
+      internalID: -9078914706494703155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_52
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 945
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b41db08c121f6e10800000000000000
+      internalID: 2192991457180980405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 947
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c2c94a00ebde020800000000000000
+      internalID: 2372761488665095276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5e24f9b11382a50800000000000000
+      internalID: 6496496457187780094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_55
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f047987c4bd204790800000000000000
+      internalID: -7547982721007913969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_56
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 32
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0db7bfa473d66eb0800000000000000
+      internalID: -4726858260761035508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_57
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe143f2885164a670800000000000000
+      internalID: 8549065025438040559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_58
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c8acaa67eb44110800000000000000
+      internalID: 1244328813941918734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_59
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 41
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8dff416cd7f1d340800000000000000
+      internalID: 4886959596571196815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_60
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 0
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0bed2d64f092d5d0800000000000000
+      internalID: -3039207419043517683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_61
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 2
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6223e1e910f2150800000000000000
+      internalID: 5849896219600627422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_62
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 40
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395b34d5c895b5a20800000000000000
+      internalID: 3052131631868654995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_63
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b04b9dd432113910800000000000000
+      internalID: 1815252143072559288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_64
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 13
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5654ad58b6359b0800000000000000
+      internalID: -5092608530989095468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_65
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 94
+        width: 50
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f3312bfc4f77d00800000000000000
+      internalID: 970513417604644750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_66
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 3
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bf59303b5b4a3f0800000000000000
+      internalID: -890387045848581238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_67
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 30
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450c1dd6f66e357e0800000000000000
+      internalID: -1777824061622992812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_68
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 20
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a944ce5dfdb752650800000000000000
+      internalID: 6207503862697051290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_69
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030a285d96a079990800000000000000
+      internalID: -7379418014753316816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_70
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 0
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c82d906b08b68b0800000000000000
+      internalID: -5157887428885574556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_71
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 36
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dc044eb8e757cb0800000000000000
+      internalID: -4866844683008946885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_72
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 18
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a4475ff7bb75c90800000000000000
+      internalID: -7181064922565686734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_73
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 14
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a32356fdcdcb760800000000000000
+      internalID: 7475092333561789035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_74
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 2
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227619bd9928ff460800000000000000
+      internalID: 7277679120179357474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_75
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 46
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa71bb506c4171b0800000000000000
+      internalID: -5660659279889073420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_76
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 37
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f42be844b562e8f0800000000000000
+      internalID: -512735582574926603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_77
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 54
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ee99c38c0ac8f30800000000000000
+      internalID: 4579211702999576077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_78
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 24
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2f3c40f0325dff0800000000000000
+      internalID: -12064876587126106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_79
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 34
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3b9f3780cce4ad0800000000000000
+      internalID: -2716009188580281350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_80
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 2
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f2b6727b8dc73b0800000000000000
+      internalID: -5513293562656379128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_81
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 57
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bcb38a3d1fa0e20800000000000000
+      internalID: 3317729966874676082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_82
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 35
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31917a48f02b13ee0800000000000000
+      internalID: -1283048639104083693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_83
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 15
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63b909ee2505ed50800000000000000
+      internalID: 6765819714230399851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_84
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 50
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c728fe7aef701b50800000000000000
+      internalID: 6561885302208079813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_85
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 28
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e8781a5ffbcfd60800000000000000
+      internalID: 7925420505963138568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_86
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08a52fefb9a848b0800000000000000
+      internalID: -5167693930591574004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_87
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 21
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dd2437f042588e0800000000000000
+      internalID: -1691906436230881934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_88
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 5
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557ce259c5c9dc670800000000000000
+      internalID: 8560670388154976085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_89
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 53
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6828a9b489b133090800000000000000
+      internalID: -8056064967518289274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_90
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 62
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddd9ec017f0e5f60800000000000000
+      internalID: 8024868564243176927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_91
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 37
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71304baaf565daa50800000000000000
+      internalID: 6533973603270263575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_92
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 48
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b88ac951c822d00800000000000000
+      internalID: 946472896151718710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_93
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe50f56dccf40200800000000000000
+      internalID: 145519047091445495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_94
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 27
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89b9e7b64f1d8cc0800000000000000
+      internalID: -3707272529662330483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_95
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 20
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b021470accc3700800000000000000
+      internalID: 521516646382308197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_96
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 36
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58db6bc2e5ad723e0800000000000000
+      internalID: -2078452604996239995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_97
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 14
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa2a227666bde930800000000000000
+      internalID: 4174192980760603309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_98
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 2
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02909ee3455024400800000000000000
+      internalID: 306813584005466400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_99
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 51
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ca7b29b67ee6c10800000000000000
+      internalID: 2048829329709181992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_100
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 13
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9855d1ab77d841500800000000000000
+      internalID: 366073015086962057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_101
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 41
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e610830e8cb794b0800000000000000
+      internalID: -5433667107269110046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_102
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 14
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2e9a352e6de1fb0800000000000000
+      internalID: -4675063095609400592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: btn_settings_gear_103
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 25
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bef8cae7ec6c6c0800000000000000
+      internalID: -4123381365354796210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      btn_settings_gear_0: -2328138793009427116
+      btn_settings_gear_1: 2382736405553543580
+      btn_settings_gear_10: -954360085656526842
+      btn_settings_gear_100: 366073015086962057
+      btn_settings_gear_101: -5433667107269110046
+      btn_settings_gear_102: -4675063095609400592
+      btn_settings_gear_103: -4123381365354796210
+      btn_settings_gear_11: -1786392143488514410
+      btn_settings_gear_12: 6179589159020668728
+      btn_settings_gear_13: -2480338891345948426
+      btn_settings_gear_14: -1365250692003407918
+      btn_settings_gear_15: 9192860115954209560
+      btn_settings_gear_16: 8550428387587196483
+      btn_settings_gear_17: -4533283788003328500
+      btn_settings_gear_18: -2221971019964233249
+      btn_settings_gear_19: 2462558431375490206
+      btn_settings_gear_2: 1806147858560354282
+      btn_settings_gear_20: -4268184254920838135
+      btn_settings_gear_21: -1357807788760414286
+      btn_settings_gear_22: -5910219220245787085
+      btn_settings_gear_23: 3347654672781193154
+      btn_settings_gear_24: 7965315624501955803
+      btn_settings_gear_25: 127109265217381524
+      btn_settings_gear_26: -74784886496184810
+      btn_settings_gear_27: -8564783815915699603
+      btn_settings_gear_28: 5990770651195432487
+      btn_settings_gear_29: 8134729563511446637
+      btn_settings_gear_3: -7539683883095295186
+      btn_settings_gear_30: 1511561861016823173
+      btn_settings_gear_31: -4586097481401373013
+      btn_settings_gear_32: -7576710667136014805
+      btn_settings_gear_33: -2358044385185022213
+      btn_settings_gear_34: -7093959449144970799
+      btn_settings_gear_35: -620920661403384007
+      btn_settings_gear_36: -8088052112492744874
+      btn_settings_gear_37: -976817883180834682
+      btn_settings_gear_38: -3295215420486693822
+      btn_settings_gear_39: -3685257933756376837
+      btn_settings_gear_4: -6775172916634575702
+      btn_settings_gear_40: 3463047902819899635
+      btn_settings_gear_41: 8577896018869950743
+      btn_settings_gear_42: 2554395767773039860
+      btn_settings_gear_43: 8625909597172597189
+      btn_settings_gear_44: -850012104497720117
+      btn_settings_gear_45: 4253231361608686777
+      btn_settings_gear_46: -1074426458216475977
+      btn_settings_gear_47: -4859860894425035938
+      btn_settings_gear_48: -2979665846711259676
+      btn_settings_gear_49: 1162190261508313204
+      btn_settings_gear_5: -281859738783539679
+      btn_settings_gear_50: -4451486016315791171
+      btn_settings_gear_51: -9078914706494703155
+      btn_settings_gear_52: 2192991457180980405
+      btn_settings_gear_53: 2372761488665095276
+      btn_settings_gear_54: 6496496457187780094
+      btn_settings_gear_55: -7547982721007913969
+      btn_settings_gear_56: -4726858260761035508
+      btn_settings_gear_57: 8549065025438040559
+      btn_settings_gear_58: 1244328813941918734
+      btn_settings_gear_59: 4886959596571196815
+      btn_settings_gear_6: -1934394349281007563
+      btn_settings_gear_60: -3039207419043517683
+      btn_settings_gear_61: 5849896219600627422
+      btn_settings_gear_62: 3052131631868654995
+      btn_settings_gear_63: 1815252143072559288
+      btn_settings_gear_64: -5092608530989095468
+      btn_settings_gear_65: 970513417604644750
+      btn_settings_gear_66: -890387045848581238
+      btn_settings_gear_67: -1777824061622992812
+      btn_settings_gear_68: 6207503862697051290
+      btn_settings_gear_69: -7379418014753316816
+      btn_settings_gear_7: -3069716762979393864
+      btn_settings_gear_70: -5157887428885574556
+      btn_settings_gear_71: -4866844683008946885
+      btn_settings_gear_72: -7181064922565686734
+      btn_settings_gear_73: 7475092333561789035
+      btn_settings_gear_74: 7277679120179357474
+      btn_settings_gear_75: -5660659279889073420
+      btn_settings_gear_76: -512735582574926603
+      btn_settings_gear_77: 4579211702999576077
+      btn_settings_gear_78: -12064876587126106
+      btn_settings_gear_79: -2716009188580281350
+      btn_settings_gear_8: -1847365009721966482
+      btn_settings_gear_80: -5513293562656379128
+      btn_settings_gear_81: 3317729966874676082
+      btn_settings_gear_82: -1283048639104083693
+      btn_settings_gear_83: 6765819714230399851
+      btn_settings_gear_84: 6561885302208079813
+      btn_settings_gear_85: 7925420505963138568
+      btn_settings_gear_86: -5167693930591574004
+      btn_settings_gear_87: -1691906436230881934
+      btn_settings_gear_88: 8560670388154976085
+      btn_settings_gear_89: -8056064967518289274
+      btn_settings_gear_9: 54588525279652519
+      btn_settings_gear_90: 8024868564243176927
+      btn_settings_gear_91: 6533973603270263575
+      btn_settings_gear_92: 946472896151718710
+      btn_settings_gear_93: 145519047091445495
+      btn_settings_gear_94: -3707272529662330483
+      btn_settings_gear_95: 521516646382308197
+      btn_settings_gear_96: -2078452604996239995
+      btn_settings_gear_97: 4174192980760603309
+      btn_settings_gear_98: 306813584005466400
+      btn_settings_gear_99: 2048829329709181992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,566 @@
+fileFormatVersion: 2
+guid: 7c4c85482add34fdba13a852cf770989
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6136165981348103563
+    second: Toxic River Animation Sprite Sheet_0
+  - first:
+      213: 5369860249132651930
+    second: Toxic River Animation Sprite Sheet_1
+  - first:
+      213: 4192282003825300533
+    second: Toxic River Animation Sprite Sheet_2
+  - first:
+      213: -3908856571353527280
+    second: Toxic River Animation Sprite Sheet_3
+  - first:
+      213: -8074254292526789500
+    second: Toxic River Animation Sprite Sheet_4
+  - first:
+      213: 9079966881367232978
+    second: Toxic River Animation Sprite Sheet_5
+  - first:
+      213: -5398478306714849474
+    second: Toxic River Animation Sprite Sheet_6
+  - first:
+      213: -1022183374951601464
+    second: Toxic River Animation Sprite Sheet_7
+  - first:
+      213: 6977089150491715210
+    second: Toxic River Animation Sprite Sheet_8
+  - first:
+      213: -6648390781015249852
+    second: Toxic River Animation Sprite Sheet_9
+  - first:
+      213: -4125513310499833967
+    second: Toxic River Animation Sprite Sheet_10
+  - first:
+      213: 1167238035516278478
+    second: Toxic River Animation Sprite Sheet_11
+  - first:
+      213: 4505070538986973169
+    second: Toxic River Animation Sprite Sheet_12
+  - first:
+      213: 7326792340518829665
+    second: Toxic River Animation Sprite Sheet_13
+  - first:
+      213: -8764348484103293590
+    second: Toxic River Animation Sprite Sheet_14
+  - first:
+      213: 1218065613710046632
+    second: Toxic River Animation Sprite Sheet_15
+  - first:
+      213: -4950779382341659517
+    second: Toxic River Animation Sprite Sheet_16
+  - first:
+      213: 5521374466992397057
+    second: Toxic River Animation Sprite Sheet_17
+  - first:
+      213: -1901908397632987731
+    second: Toxic River Animation Sprite Sheet_18
+  - first:
+      213: 8626615261723712290
+    second: Toxic River Animation Sprite Sheet_19
+  - first:
+      213: -2748707290981806353
+    second: Toxic River Animation Sprite Sheet_20
+  - first:
+      213: 6892089942979959802
+    second: Toxic River Animation Sprite Sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ToxicRiver_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 543
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdea885e6805a4411ab80a2f1f8e6af1
+      internalID: 1347022401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_01
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 543
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8dee844a0be47d3b2e71b59d37ed94
+      internalID: 68024799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_02
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 543
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1093c98dc58d2403b8bce926101a5d12
+      internalID: -210324321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_03
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 543
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5bca9d20594d46bb907a3b731e21a4b
+      internalID: -226702805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10db392e6c0ec4b6c88e626788267b5c
+      internalID: -973224209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_05
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 362
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a4e2daed08044614b013eec50ac3f0a
+      internalID: -1649859464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_06
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 362
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45304570a48bc470f8b031872ebe63a7
+      internalID: -172321145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_07
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 362
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8377e816c2eda47c889170286395a414
+      internalID: 235423946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 181
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc6eb8f85b264560b5bb3d53721570d
+      internalID: 791480080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_09
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 181
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b5647ff5f5a2442a96bbaefb23b8511
+      internalID: 514249584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_10
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 181
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b43e357510f24bb99ae30d96e36e477
+      internalID: 572680691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_11
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 181
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28ae2538d9fdc41989ae939a080709dc
+      internalID: -1576801433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aaea628dea7c450cb21315e3f77d6d0
+      internalID: -898665482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_13
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41bb61a1ee6544bff940aa4d97559004
+      internalID: -1620276576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_14
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af84df8f923b9443781f13a8cdb58fef
+      internalID: 968689700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToxicRiver_15
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f80aa471c5b144c6a6a42fe7dee0e93
+      internalID: 666608844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f33a6532c9f834339b951329149b0f7c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ToxicRiver_00: 1347022401
+      ToxicRiver_01: 68024799
+      ToxicRiver_02: -210324321
+      ToxicRiver_03: -226702805
+      ToxicRiver_04: -973224209
+      ToxicRiver_05: -1649859464
+      ToxicRiver_06: -172321145
+      ToxicRiver_07: 235423946
+      ToxicRiver_08: 791480080
+      ToxicRiver_09: 514249584
+      ToxicRiver_10: 572680691
+      ToxicRiver_11: -1576801433
+      ToxicRiver_12: -898665482
+      ToxicRiver_13: -1620276576
+      ToxicRiver_14: 968689700
+      ToxicRiver_15: 666608844
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

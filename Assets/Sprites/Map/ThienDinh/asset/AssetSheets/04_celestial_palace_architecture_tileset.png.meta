@@ -1,0 +1,1170 @@
+fileFormatVersion: 2
+guid: 403c667e4dccf4c2f8b1a2b6f3bd789d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4505149337627655334
+    second: 04_celestial_palace_architecture_tileset_0
+  - first:
+      213: -248402330643457603
+    second: 04_celestial_palace_architecture_tileset_1
+  - first:
+      213: 6167153990782920340
+    second: 04_celestial_palace_architecture_tileset_2
+  - first:
+      213: 3027927957485136093
+    second: 04_celestial_palace_architecture_tileset_3
+  - first:
+      213: -6252753338324224219
+    second: 04_celestial_palace_architecture_tileset_4
+  - first:
+      213: -5186600886912640719
+    second: 04_celestial_palace_architecture_tileset_5
+  - first:
+      213: -7834544595608603726
+    second: 04_celestial_palace_architecture_tileset_6
+  - first:
+      213: 3252719408522249881
+    second: 04_celestial_palace_architecture_tileset_7
+  - first:
+      213: -6627732308616667698
+    second: 04_celestial_palace_architecture_tileset_8
+  - first:
+      213: 2594864582600996125
+    second: 04_celestial_palace_architecture_tileset_9
+  - first:
+      213: 5959204106445902417
+    second: 04_celestial_palace_architecture_tileset_10
+  - first:
+      213: 1953418467222396348
+    second: 04_celestial_palace_architecture_tileset_11
+  - first:
+      213: 1082847193630715849
+    second: 04_celestial_palace_architecture_tileset_12
+  - first:
+      213: 8846175424905121092
+    second: 04_celestial_palace_architecture_tileset_13
+  - first:
+      213: 8986340824859755717
+    second: 04_celestial_palace_architecture_tileset_14
+  - first:
+      213: -6307984194202346210
+    second: 04_celestial_palace_architecture_tileset_15
+  - first:
+      213: -2008951340478212916
+    second: 04_celestial_palace_architecture_tileset_16
+  - first:
+      213: 8851666150842623702
+    second: 04_celestial_palace_architecture_tileset_17
+  - first:
+      213: 6608765760244212359
+    second: 04_celestial_palace_architecture_tileset_18
+  - first:
+      213: -4535597456044474016
+    second: 04_celestial_palace_architecture_tileset_19
+  - first:
+      213: -2645899797127266342
+    second: 04_celestial_palace_architecture_tileset_20
+  - first:
+      213: 3675879614979009316
+    second: 04_celestial_palace_architecture_tileset_21
+  - first:
+      213: -3937067678279050990
+    second: 04_celestial_palace_architecture_tileset_22
+  - first:
+      213: 4468016279030434750
+    second: 04_celestial_palace_architecture_tileset_23
+  - first:
+      213: 5428557519485301670
+    second: 04_celestial_palace_architecture_tileset_24
+  - first:
+      213: -5928699311973185539
+    second: 04_celestial_palace_architecture_tileset_25
+  - first:
+      213: -1355380319063800450
+    second: 04_celestial_palace_architecture_tileset_26
+  - first:
+      213: -4326121295360886191
+    second: 04_celestial_palace_architecture_tileset_27
+  - first:
+      213: -7223640011901610438
+    second: 04_celestial_palace_architecture_tileset_28
+  - first:
+      213: -7473713453236482602
+    second: 04_celestial_palace_architecture_tileset_29
+  - first:
+      213: -4143179623881539662
+    second: 04_celestial_palace_architecture_tileset_30
+  - first:
+      213: 3893393101934357616
+    second: 04_celestial_palace_architecture_tileset_31
+  - first:
+      213: -1340702954203108156
+    second: 04_celestial_palace_architecture_tileset_32
+  - first:
+      213: 7232675691839680317
+    second: 04_celestial_palace_architecture_tileset_33
+  - first:
+      213: 4832115612431489126
+    second: 04_celestial_palace_architecture_tileset_34
+  - first:
+      213: 2773859188279459173
+    second: 04_celestial_palace_architecture_tileset_35
+  - first:
+      213: 4087210117777357541
+    second: 04_celestial_palace_architecture_tileset_36
+  - first:
+      213: 1181593081248103930
+    second: 04_celestial_palace_architecture_tileset_37
+  - first:
+      213: 7672389933918183258
+    second: 04_celestial_palace_architecture_tileset_38
+  - first:
+      213: 966956372623284343
+    second: 04_celestial_palace_architecture_tileset_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 970
+        width: 398
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a530e96fb8e7a71c0800000000000000
+      internalID: -4505149337627655334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_1
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 972
+        width: 396
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db91e98756f7d8cf0800000000000000
+      internalID: -248402330643457603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_2
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 972
+        width: 383
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496afbf21e1269550800000000000000
+      internalID: 6167153990782920340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_3
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 983
+        width: 434
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd820674f6c550a20800000000000000
+      internalID: 3027927957485136093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_4
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 1087
+        width: 108
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527fb01a7f1c939a0800000000000000
+      internalID: -6252753338324224219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 726
+        width: 228
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13998df19fd7508b0800000000000000
+      internalID: -5186600886912640719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_6
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 732
+        width: 214
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3fac1133b164390800000000000000
+      internalID: -7834544595608603726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_7
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 736
+        width: 313
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996ccf2811bf32d20800000000000000
+      internalID: 3252719408522249881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_8
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 738
+        width: 296
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd168e94909504a0800000000000000
+      internalID: -6627732308616667698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_9
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 738
+        width: 255
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15bc26f69fc20420800000000000000
+      internalID: 2594864582600996125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_10
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 743
+        width: 209
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152d1c4cf8853b250800000000000000
+      internalID: 5959204106445902417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_11
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 821
+        width: 99
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd9a7c0fbfeb1b10800000000000000
+      internalID: 1953418467222396348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_12
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 506
+        width: 382
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf236219cb070f00800000000000000
+      internalID: 1082847193630715849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_13
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 510
+        width: 438
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d824e0eade3ca70800000000000000
+      internalID: 8846175424905121092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_14
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 526
+        width: 291
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c44b585e55e5bc70800000000000000
+      internalID: 8986340824859755717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_15
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 530
+        width: 373
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d5ac7ebc98578a0800000000000000
+      internalID: -6307984194202346210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_16
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 536
+        width: 163
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc450c35665ce14e0800000000000000
+      internalID: -2008951340478212916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_17
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 318
+        width: 191
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6e25f477f67da70800000000000000
+      internalID: 8851666150842623702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_18
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 321
+        width: 242
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782ee17b17d07bb50800000000000000
+      internalID: 6608765760244212359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_19
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 326
+        width: 193
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061cd44f4225e01c0800000000000000
+      internalID: -4535597456044474016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_20
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 326
+        width: 170
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf73f03720e74bd0800000000000000
+      internalID: -2645899797127266342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_21
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 345
+        width: 224
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b6cefb809530330800000000000000
+      internalID: 3675879614979009316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_22
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 346
+        width: 214
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219518b5ec9bc59c0800000000000000
+      internalID: -3937067678279050990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_23
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 347
+        width: 152
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb854a1225910e30800000000000000
+      internalID: 4468016279030434750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_24
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 356
+        width: 104
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a372bf5d4c165b40800000000000000
+      internalID: 5428557519485301670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 161
+        width: 205
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df74cb9236709bda0800000000000000
+      internalID: -5928699311973185539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_26
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 163
+        width: 191
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7585aae7c8b03de0800000000000000
+      internalID: -1355380319063800450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_27
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 169
+        width: 195
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15af2c64a9786f3c0800000000000000
+      internalID: -4326121295360886191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_28
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 170
+        width: 175
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a365e418ea970cb90800000000000000
+      internalID: -7223640011901610438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_29
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 170
+        width: 132
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd08c23639084890800000000000000
+      internalID: -7473713453236482602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_30
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 174
+        width: 228
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf77e565187086c0800000000000000
+      internalID: -4143179623881539662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_31
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 184
+        width: 89
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ce0cbe56c180630800000000000000
+      internalID: 3893393101934357616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_32
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 186
+        width: 139
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc286934cdd46de0800000000000000
+      internalID: -1340702954203108156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_33
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 188
+        width: 58
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fe4bba830af5460800000000000000
+      internalID: 7232675691839680317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_34
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 157
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66819904c8f1f0340800000000000000
+      internalID: 4832115612431489126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_35
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 34
+        width: 139
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56db9563c3abe7620800000000000000
+      internalID: 2773859188279459173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_36
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 40
+        width: 99
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea708872ffa8b830800000000000000
+      internalID: 4087210117777357541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_37
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 50
+        width: 57
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd3ad4a5acd56010800000000000000
+      internalID: 1181593081248103930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_38
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 52
+        width: 216
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fd97daefdc97a60800000000000000
+      internalID: 7672389933918183258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_celestial_palace_architecture_tileset_39
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 53
+        width: 86
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778d28f92b15b6d00800000000000000
+      internalID: 966956372623284343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      04_celestial_palace_architecture_tileset_0: -4505149337627655334
+      04_celestial_palace_architecture_tileset_1: -248402330643457603
+      04_celestial_palace_architecture_tileset_10: 5959204106445902417
+      04_celestial_palace_architecture_tileset_11: 1953418467222396348
+      04_celestial_palace_architecture_tileset_12: 1082847193630715849
+      04_celestial_palace_architecture_tileset_13: 8846175424905121092
+      04_celestial_palace_architecture_tileset_14: 8986340824859755717
+      04_celestial_palace_architecture_tileset_15: -6307984194202346210
+      04_celestial_palace_architecture_tileset_16: -2008951340478212916
+      04_celestial_palace_architecture_tileset_17: 8851666150842623702
+      04_celestial_palace_architecture_tileset_18: 6608765760244212359
+      04_celestial_palace_architecture_tileset_19: -4535597456044474016
+      04_celestial_palace_architecture_tileset_2: 6167153990782920340
+      04_celestial_palace_architecture_tileset_20: -2645899797127266342
+      04_celestial_palace_architecture_tileset_21: 3675879614979009316
+      04_celestial_palace_architecture_tileset_22: -3937067678279050990
+      04_celestial_palace_architecture_tileset_23: 4468016279030434750
+      04_celestial_palace_architecture_tileset_24: 5428557519485301670
+      04_celestial_palace_architecture_tileset_25: -5928699311973185539
+      04_celestial_palace_architecture_tileset_26: -1355380319063800450
+      04_celestial_palace_architecture_tileset_27: -4326121295360886191
+      04_celestial_palace_architecture_tileset_28: -7223640011901610438
+      04_celestial_palace_architecture_tileset_29: -7473713453236482602
+      04_celestial_palace_architecture_tileset_3: 3027927957485136093
+      04_celestial_palace_architecture_tileset_30: -4143179623881539662
+      04_celestial_palace_architecture_tileset_31: 3893393101934357616
+      04_celestial_palace_architecture_tileset_32: -1340702954203108156
+      04_celestial_palace_architecture_tileset_33: 7232675691839680317
+      04_celestial_palace_architecture_tileset_34: 4832115612431489126
+      04_celestial_palace_architecture_tileset_35: 2773859188279459173
+      04_celestial_palace_architecture_tileset_36: 4087210117777357541
+      04_celestial_palace_architecture_tileset_37: 1181593081248103930
+      04_celestial_palace_architecture_tileset_38: 7672389933918183258
+      04_celestial_palace_architecture_tileset_39: 966956372623284343
+      04_celestial_palace_architecture_tileset_4: -6252753338324224219
+      04_celestial_palace_architecture_tileset_5: -5186600886912640719
+      04_celestial_palace_architecture_tileset_6: -7834544595608603726
+      04_celestial_palace_architecture_tileset_7: 3252719408522249881
+      04_celestial_palace_architecture_tileset_8: -6627732308616667698
+      04_celestial_palace_architecture_tileset_9: 2594864582600996125
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

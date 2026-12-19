@@ -1,0 +1,792 @@
+fileFormatVersion: 2
+guid: 1c9ddd180bc02445993843e5be05e0a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -385867246967894706
+    second: take_damage_0
+  - first:
+      213: -6476250973125256214
+    second: take_damage_1
+  - first:
+      213: 5282128433855826470
+    second: take_damage_2
+  - first:
+      213: -6633866882886953190
+    second: take_damage_3
+  - first:
+      213: 1832376883139662670
+    second: take_damage_4
+  - first:
+      213: 7203418177483166017
+    second: take_damage_5
+  - first:
+      213: -6909523980370502791
+    second: take_damage_6
+  - first:
+      213: 8259687636599841309
+    second: take_damage_7
+  - first:
+      213: 5422335624321544100
+    second: take_damage_8
+  - first:
+      213: 1214715684837707477
+    second: take_damage_9
+  - first:
+      213: 2146837196790930158
+    second: take_damage_10
+  - first:
+      213: -6863000411737406738
+    second: take_damage_11
+  - first:
+      213: -8350716624687906851
+    second: take_damage_12
+  - first:
+      213: -634981849798625730
+    second: take_damage_13
+  - first:
+      213: 3280668953089900239
+    second: take_damage_14
+  - first:
+      213: 6478945295318129742
+    second: take_damage_15
+  - first:
+      213: 6059104188486957630
+    second: take_damage_16
+  - first:
+      213: 7049883620704025688
+    second: take_damage_17
+  - first:
+      213: 6602638441807676602
+    second: take_damage_18
+  - first:
+      213: -5669458511723075708
+    second: take_damage_19
+  - first:
+      213: -566378934028858935
+    second: take_damage_20
+  - first:
+      213: -7351388025866950196
+    second: take_damage_21
+  - first:
+      213: -355817007455214873
+    second: take_damage_22
+  - first:
+      213: -2441848683856309964
+    second: take_damage_23
+  - first:
+      213: -927155994004195081
+    second: take_damage_24
+  - first:
+      213: -8796007286449539237
+    second: take_damage_25
+  - first:
+      213: 7194375449465078376
+    second: take_damage_26
+  - first:
+      213: -7110864494388762786
+    second: take_damage_27
+  - first:
+      213: 3117192779028802669
+    second: take_damage_28
+  - first:
+      213: 7025193938129631609
+    second: take_damage_29
+  - first:
+      213: -2738899731220499474
+    second: take_damage_30
+  - first:
+      213: 2668421906659892901
+    second: take_damage_31
+  - first:
+      213: -4918071403529553360
+    second: take_damage_32
+  - first:
+      213: 2167302682804502092
+    second: take_damage_33
+  - first:
+      213: -1100487355723967389
+    second: take_damage_34
+  - first:
+      213: -6651078307821949377
+    second: take_damage_35
+  - first:
+      213: -7338181565561128958
+    second: take_damage_36
+  - first:
+      213: -1011294037148206899
+    second: take_damage_37
+  - first:
+      213: -8541218892655548089
+    second: take_damage_38
+  - first:
+      213: 1347208107870249856
+    second: take_damage_39
+  - first:
+      213: -663318682460884568
+    second: take_damage_40
+  - first:
+      213: 8613674628411967409
+    second: take_damage_41
+  - first:
+      213: -3724529328904376412
+    second: take_damage_42
+  - first:
+      213: -6107591625823729171
+    second: take_damage_43
+  - first:
+      213: -1932574583801030611
+    second: take_damage_44
+  - first:
+      213: 5737102699383630414
+    second: take_damage_45
+  - first:
+      213: -7980184158023690120
+    second: take_damage_46
+  - first:
+      213: 1300972130705716901
+    second: take_damage_47
+  - first:
+      213: 7427970850448022804
+    second: take_damage_48
+  - first:
+      213: -8610956428848225710
+    second: take_damage_49
+  - first:
+      213: 970941814944679119
+    second: take_damage_50
+  - first:
+      213: -3740710229091341036
+    second: take_damage_51
+  - first:
+      213: -5240207109782140503
+    second: take_damage_52
+  - first:
+      213: -3534679772208707780
+    second: take_damage_53
+  - first:
+      213: -3423535141860530201
+    second: take_damage_54
+  - first:
+      213: 5704759340392399606
+    second: take_damage_55
+  - first:
+      213: 7000665792751349196
+    second: take_damage_56
+  - first:
+      213: -7259856210152763451
+    second: take_damage_57
+  - first:
+      213: -7614669563749547280
+    second: take_damage_58
+  - first:
+      213: -7684509212246151949
+    second: take_damage_59
+  - first:
+      213: -1480528821859455647
+    second: take_damage_60
+  - first:
+      213: 1348432625661574234
+    second: take_damage_61
+  - first:
+      213: -315366664274711641
+    second: take_damage_62
+  - first:
+      213: -3278031347569912050
+    second: take_damage_63
+  - first:
+      213: -3467075455564281241
+    second: take_damage_64
+  - first:
+      213: -4029453833561410446
+    second: take_damage_65
+  - first:
+      213: -9025413941943615960
+    second: take_damage_66
+  - first:
+      213: -5169412085911079256
+    second: take_damage_67
+  - first:
+      213: -8755670577244716935
+    second: take_damage_68
+  - first:
+      213: -6371051504556053712
+    second: take_damage_69
+  - first:
+      213: 2798200873073233847
+    second: take_damage_70
+  - first:
+      213: -5980639323614799250
+    second: take_damage_71
+  - first:
+      213: 1414732284641387730
+    second: take_damage_72
+  - first:
+      213: 8858302522166657381
+    second: take_damage_73
+  - first:
+      213: 4829980232423119033
+    second: take_damage_74
+  - first:
+      213: 6989290869441361485
+    second: take_damage_75
+  - first:
+      213: 6995524744231579598
+    second: take_damage_76
+  - first:
+      213: 7508797006407052038
+    second: take_damage_77
+  - first:
+      213: -7820412707888232719
+    second: take_damage_78
+  - first:
+      213: 2840444690125514873
+    second: take_damage_79
+  - first:
+      213: 8318601460679935686
+    second: take_damage_80
+  - first:
+      213: -7698522229272703169
+    second: take_damage_81
+  - first:
+      213: -7670520620018277825
+    second: take_damage_82
+  - first:
+      213: -7787702515279587598
+    second: take_damage_83
+  - first:
+      213: 3305733395134068829
+    second: take_damage_84
+  - first:
+      213: 51994784859609800
+    second: take_damage_85
+  - first:
+      213: -8189235222836110323
+    second: take_damage_86
+  - first:
+      213: 6567262153487838019
+    second: take_damage_87
+  - first:
+      213: -5224639966411642410
+    second: take_damage_88
+  - first:
+      213: -1240570855758685720
+    second: take_damage_89
+  - first:
+      213: 8992331539712474739
+    second: take_damage_90
+  - first:
+      213: -298411896937051883
+    second: take_damage_91
+  - first:
+      213: -4888499232734248344
+    second: take_damage_92
+  - first:
+      213: 1236571294637149417
+    second: take_damage_93
+  - first:
+      213: 294073813379076390
+    second: take_damage_94
+  - first:
+      213: 4074563309271496824
+    second: take_damage_95
+  - first:
+      213: 2192549674700864922
+    second: take_damage_96
+  - first:
+      213: -583301791978728244
+    second: take_damage_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: take_damage_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9cadd8378cfa4c78932c8e550044c1b
+      internalID: -385867246967894706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b83e5f5d5793f44f19c3cb67fc6bedf6
+      internalID: -6476250973125256214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3720fff7813214dde953e1df8ca3086c
+      internalID: 5282128433855826470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 941
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa804a8b493e74300bed5823ac180c8e
+      internalID: -6633866882886953190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 221216564b7e3463b90586431d5aaf1e
+      internalID: 1832376883139662670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 627
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35916b760fd9941468fb8458834af039
+      internalID: 7203418177483166017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_6
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77a9ad7eeb0604a13a8d5ccb964f8491
+      internalID: -6909523980370502791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc5f311b6b0f4b4d8e1a5cb8f332bb1
+      internalID: 8259687636599841309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92bac5e0fb0a2478da36b73c2ed9d268
+      internalID: 5422335624321544100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 314
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cc1d3f2ce5ad412fa0e894d98a296e5
+      internalID: 1214715684837707477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317dbbb0999204089832447a4ac43a9c
+      internalID: 2146837196790930158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_11
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 314
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbc84bfd85b34493d8d76a4254c2c19c
+      internalID: -6863000411737406738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e5e28204b620427a967a307cbba5b5b
+      internalID: -8350716624687906851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 0
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0aaf98ead57c49f8b987f34d4da87ca
+      internalID: -634981849798625730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_14
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df4d5c63f82c48a1b4f6cb81e927996
+      internalID: 3280668953089900239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damage_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 0
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d94959bd0bc940959f94870854f577b
+      internalID: 6478945295318129742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 66c4e15b74b2a4791b46d824eabc32fe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      take_damage_0: -385867246967894706
+      take_damage_1: -6476250973125256214
+      take_damage_10: 2146837196790930158
+      take_damage_11: -6863000411737406738
+      take_damage_12: -8350716624687906851
+      take_damage_13: -634981849798625730
+      take_damage_14: 3280668953089900239
+      take_damage_15: 6478945295318129742
+      take_damage_2: 5282128433855826470
+      take_damage_3: -6633866882886953190
+      take_damage_4: 1832376883139662670
+      take_damage_5: 7203418177483166017
+      take_damage_6: -6909523980370502791
+      take_damage_7: 8259687636599841309
+      take_damage_8: 5422335624321544100
+      take_damage_9: 1214715684837707477
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,300 @@
+fileFormatVersion: 2
+guid: 7e7c6de97df4c4a7fb0c489e4c8ecff3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3478766524892931851
+    second: boss_portal_gate_0
+  - first:
+      213: 683411130665156172
+    second: boss_portal_gate_1
+  - first:
+      213: 5870180863916940002
+    second: boss_portal_gate_2
+  - first:
+      213: -9025875357230932138
+    second: boss_portal_gate_3
+  - first:
+      213: -1731849848789621381
+    second: boss_portal_gate_4
+  - first:
+      213: -1248139109994452508
+    second: boss_portal_gate_5
+  - first:
+      213: -167076940234564821
+    second: boss_portal_gate_6
+  - first:
+      213: -9180341045367515172
+    second: boss_portal_gate_7
+  - first:
+      213: -950839699761679739
+    second: boss_portal_gate_8
+  - first:
+      213: -859224187945756649
+    second: boss_portal_gate_9
+  - first:
+      213: -1022612717758413500
+    second: boss_portal_gate_10
+  - first:
+      213: 5219440068078648792
+    second: boss_portal_gate_11
+  - first:
+      213: -4759693760312327667
+    second: boss_portal_gate_12
+  - first:
+      213: 301415142615115668
+    second: boss_portal_gate_13
+  - first:
+      213: 6005593140796965518
+    second: boss_portal_gate_14
+  - first:
+      213: -5481513812021277847
+    second: boss_portal_gate_15
+  - first:
+      213: -2070504357152467823
+    second: boss_portal_gate_16
+  - first:
+      213: -8178800606238552533
+    second: boss_portal_gate_17
+  - first:
+      213: -5320815337412884303
+    second: boss_portal_gate_18
+  - first:
+      213: 12630706612574000
+    second: boss_portal_gate_19
+  - first:
+      213: 7192043784722929183
+    second: boss_portal_gate_20
+  - first:
+      213: -7824350308937118487
+    second: boss_portal_gate_21
+  - first:
+      213: -8820256903226880816
+    second: boss_portal_gate_22
+  - first:
+      213: -6859950780371494968
+    second: boss_portal_gate_23
+  - first:
+      213: -4434226782830177017
+    second: boss_portal_gate_24
+  - first:
+      213: -7963646687862347316
+    second: boss_portal_gate_25
+  - first:
+      213: -3186136759484025826
+    second: boss_portal_gate_26
+  - first:
+      213: 3196688234984363346
+    second: boss_portal_gate_27
+  - first:
+      213: 2457761482308646552
+    second: boss_portal_gate_28
+  - first:
+      213: -1088027565185223707
+    second: boss_portal_gate_29
+  - first:
+      213: 6540724516979699429
+    second: boss_portal_gate_30
+  - first:
+      213: 6855446149226901138
+    second: boss_portal_gate_31
+  - first:
+      213: -1107893636175582825
+    second: boss_portal_gate_32
+  - first:
+      213: -1442457587004148950
+    second: boss_portal_gate_33
+  - first:
+      213: -657490132237943686
+    second: boss_portal_gate_34
+  - first:
+      213: 725924761970694494
+    second: boss_portal_gate_35
+  - first:
+      213: 402061319633918352
+    second: boss_portal_gate_36
+  - first:
+      213: -2508158580748684030
+    second: boss_portal_gate_37
+  - first:
+      213: -8831682857374737016
+    second: boss_portal_gate_38
+  - first:
+      213: -3873984198352064848
+    second: boss_portal_gate_39
+  - first:
+      213: -6407597209134832432
+    second: boss_portal_gate_40
+  - first:
+      213: 7644048183126278465
+    second: boss_portal_gate_41
+  - first:
+      213: 3549424747246728727
+    second: boss_portal_gate_42
+  - first:
+      213: -3871288104614528160
+    second: boss_portal_gate_43
+  - first:
+      213: -5592829949030463600
+    second: boss_portal_gate_44
+  - first:
+      213: 1291151920022301472
+    second: boss_portal_gate_45
+  - first:
+      213: 3323916284929676395
+    second: boss_portal_gate_46
+  - first:
+      213: -854579658033607561
+    second: boss_portal_gate_47
+  - first:
+      213: -423538756116092919
+    second: boss_portal_gate_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gate_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1152
+        height: 864
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0bc98ceeeb4a4088a8c85ac28f45946
+      internalID: -496526737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 215e31a8e5e3f4f609bd57c5fabb0047
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gate_0: -496526737
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

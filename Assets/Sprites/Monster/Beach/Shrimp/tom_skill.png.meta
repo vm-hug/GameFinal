@@ -1,0 +1,576 @@
+fileFormatVersion: 2
+guid: 464e357d855ba4285907943281c987d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3538494877737623163
+    second: tom_skill_0
+  - first:
+      213: 7779733793724881512
+    second: tom_skill_1
+  - first:
+      213: 3561767103583450662
+    second: tom_skill_2
+  - first:
+      213: -8414194645032387133
+    second: tom_skill_3
+  - first:
+      213: 8301820740359243587
+    second: tom_skill_4
+  - first:
+      213: 1221597752807575905
+    second: tom_skill_5
+  - first:
+      213: 8881066608228346897
+    second: tom_skill_6
+  - first:
+      213: -4517680585874715131
+    second: tom_skill_7
+  - first:
+      213: 5462886872405333651
+    second: tom_skill_8
+  - first:
+      213: -686721777719988575
+    second: tom_skill_9
+  - first:
+      213: -1326916563538648548
+    second: tom_skill_10
+  - first:
+      213: 4540035241768696477
+    second: tom_skill_11
+  - first:
+      213: -7471971896698162842
+    second: tom_skill_12
+  - first:
+      213: -2125495052100694703
+    second: tom_skill_13
+  - first:
+      213: 8250794553536446442
+    second: tom_skill_14
+  - first:
+      213: -5732757775331026682
+    second: tom_skill_15
+  - first:
+      213: -7385429998566845795
+    second: tom_skill_16
+  - first:
+      213: 4796265318625901372
+    second: tom_skill_17
+  - first:
+      213: -2647094415851333923
+    second: tom_skill_18
+  - first:
+      213: -4265289748165998723
+    second: tom_skill_19
+  - first:
+      213: -9031763001957311564
+    second: tom_skill_20
+  - first:
+      213: -5298773346436812864
+    second: tom_skill_21
+  - first:
+      213: 1709116354168666597
+    second: tom_skill_22
+  - first:
+      213: -4586350198317113305
+    second: tom_skill_23
+  - first:
+      213: 1138685475670257449
+    second: tom_skill_24
+  - first:
+      213: -3564829670347360391
+    second: tom_skill_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tom_skill_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e1713f7524b1130800000000000000
+      internalID: 3538494877737623163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_1
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 672
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ad216aaaa27fb60800000000000000
+      internalID: 7779733793724881512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_2
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 672
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62673c54f40fd6130800000000000000
+      internalID: 3561767103583450662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_3
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 672
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161d2821facf3f010800000000000000
+      internalID: 1221597752807575905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3965dd5baa210db40800000000000000
+      internalID: 5462886872405333651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_5
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 448
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1262bf6a68d59de0800000000000000
+      internalID: -1326916563538648548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_6
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 448
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ab06d8ff1710f30800000000000000
+      internalID: 4540035241768696477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_7
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 448
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661ba9de5293e4890800000000000000
+      internalID: -7471971896698162842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d00bfe289b082e0800000000000000
+      internalID: -2125495052100694703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_9
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 224
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef744e8ee5b08270800000000000000
+      internalID: 8250794553536446442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_10
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 224
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60919024d272170b0800000000000000
+      internalID: -5732757775331026682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_11
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 224
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92d8e5cb8ea18990800000000000000
+      internalID: -7385429998566845795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bf83545e1cf8240800000000000000
+      internalID: 4796265318625901372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_13
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 0
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6d24857a1a34bd0800000000000000
+      internalID: -2647094415851333923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_14
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 0
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7743709295aec4c0800000000000000
+      internalID: -4265289748165998723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tom_skill_15
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 0
+        width: 287
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72024cd4bc20a50c0800000000000000
+      internalID: -4586350198317113305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 353962591b01341d4af9c9a795ecc5eb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tom_skill_0: 3538494877737623163
+      tom_skill_1: 7779733793724881512
+      tom_skill_10: -5732757775331026682
+      tom_skill_11: -7385429998566845795
+      tom_skill_12: 4796265318625901372
+      tom_skill_13: -2647094415851333923
+      tom_skill_14: -4265289748165998723
+      tom_skill_15: -4586350198317113305
+      tom_skill_2: 3561767103583450662
+      tom_skill_3: 1221597752807575905
+      tom_skill_4: 5462886872405333651
+      tom_skill_5: -1326916563538648548
+      tom_skill_6: 4540035241768696477
+      tom_skill_7: -7471971896698162842
+      tom_skill_8: -2125495052100694703
+      tom_skill_9: 8250794553536446442
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

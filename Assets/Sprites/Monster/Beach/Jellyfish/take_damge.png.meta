@@ -1,0 +1,706 @@
+fileFormatVersion: 2
+guid: 3fea82bd0a9de4b71aeab229d3b8e345
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3410596807390586830
+    second: take_damge_0
+  - first:
+      213: -3381835822272621906
+    second: take_damge_1
+  - first:
+      213: 1512471161722370358
+    second: take_damge_2
+  - first:
+      213: 4058964329348558937
+    second: take_damge_3
+  - first:
+      213: 3104507060030116061
+    second: take_damge_4
+  - first:
+      213: 2615682210058995803
+    second: take_damge_5
+  - first:
+      213: -5735932274901927597
+    second: take_damge_6
+  - first:
+      213: -4254154820309593645
+    second: take_damge_7
+  - first:
+      213: 4663201153229881145
+    second: take_damge_8
+  - first:
+      213: 3868624232882105839
+    second: take_damge_9
+  - first:
+      213: -6779161496552943022
+    second: take_damge_10
+  - first:
+      213: -8176859970971393161
+    second: take_damge_11
+  - first:
+      213: -6972440623968563677
+    second: take_damge_12
+  - first:
+      213: 162923447164726517
+    second: take_damge_13
+  - first:
+      213: -4007523802041324884
+    second: take_damge_14
+  - first:
+      213: -5145604329825400476
+    second: take_damge_15
+  - first:
+      213: -3785280277586077474
+    second: take_damge_16
+  - first:
+      213: -1262662858197366982
+    second: take_damge_17
+  - first:
+      213: 2632888986166648500
+    second: take_damge_18
+  - first:
+      213: -829430260188773784
+    second: take_damge_19
+  - first:
+      213: 9139969104761342397
+    second: take_damge_20
+  - first:
+      213: 5624576594310793919
+    second: take_damge_21
+  - first:
+      213: -7323129460887568613
+    second: take_damge_22
+  - first:
+      213: -3542721620289884446
+    second: take_damge_23
+  - first:
+      213: 5829085263959011913
+    second: take_damge_24
+  - first:
+      213: 6510882864735299904
+    second: take_damge_25
+  - first:
+      213: 6440675207850034291
+    second: take_damge_26
+  - first:
+      213: -7058303915583603162
+    second: take_damge_27
+  - first:
+      213: -8319681511167899702
+    second: take_damge_28
+  - first:
+      213: -2268203293230562207
+    second: take_damge_29
+  - first:
+      213: 5649173202504597740
+    second: take_damge_30
+  - first:
+      213: 7545618698873818380
+    second: take_damge_31
+  - first:
+      213: 4662345043820496252
+    second: take_damge_32
+  - first:
+      213: -5266306683328735593
+    second: take_damge_33
+  - first:
+      213: 2112974692629645703
+    second: take_damge_34
+  - first:
+      213: -6493363206575257812
+    second: take_damge_35
+  - first:
+      213: 1473373180521328543
+    second: take_damge_36
+  - first:
+      213: -4767296273612038883
+    second: take_damge_37
+  - first:
+      213: 1390228831494006563
+    second: take_damge_38
+  - first:
+      213: -7599051615969342822
+    second: take_damge_39
+  - first:
+      213: 1162011424768965793
+    second: take_damge_40
+  - first:
+      213: -1955958859620994383
+    second: take_damge_41
+  - first:
+      213: 5961997047314370819
+    second: take_damge_42
+  - first:
+      213: 8019410791789483171
+    second: take_damge_43
+  - first:
+      213: -2689210222032226230
+    second: take_damge_44
+  - first:
+      213: -1423874916764634051
+    second: take_damge_45
+  - first:
+      213: 8479811753318263145
+    second: take_damge_46
+  - first:
+      213: -8875191970655914034
+    second: take_damge_47
+  - first:
+      213: -8495648425860278733
+    second: take_damge_48
+  - first:
+      213: -2780656431265618903
+    second: take_damge_49
+  - first:
+      213: -9007915105935584570
+    second: take_damge_50
+  - first:
+      213: 5817566991380535719
+    second: take_damge_51
+  - first:
+      213: -8347254236345310514
+    second: take_damge_52
+  - first:
+      213: -5204545783658407530
+    second: take_damge_53
+  - first:
+      213: -6074488933847983675
+    second: take_damge_54
+  - first:
+      213: 3678798060026982764
+    second: take_damge_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: take_damge_3
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 842
+        width: 208
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9507dce5d86545830800000000000000
+      internalID: 4058964329348558937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_6
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 843
+        width: 258
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359b5ca7cffd560b0800000000000000
+      internalID: -5735932274901927597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_8
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 842
+        width: 203
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f757efdb407b040800000000000000
+      internalID: 4663201153229881145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_10
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 843
+        width: 194
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252d4f259849be1a0800000000000000
+      internalID: -6779161496552943022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_16
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 566
+        width: 265
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8903f84abf77bc0800000000000000
+      internalID: -3785280277586077474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_18
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 563
+        width: 249
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be50815596e98420800000000000000
+      internalID: 2632888986166648500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_20
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 564
+        width: 235
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db94853a971b7de70800000000000000
+      internalID: 9139969104761342397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_22
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 564
+        width: 251
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f399f0e840f5a90800000000000000
+      internalID: -7323129460887568613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_27
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 288
+        width: 252
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ef3ea3cfddb0e90800000000000000
+      internalID: -7058303915583603162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_28
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 286
+        width: 243
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7c372cebd8a8c80800000000000000
+      internalID: -8319681511167899702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_30
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 285
+        width: 240
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce041f9d815e56e40800000000000000
+      internalID: 5649173202504597740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_32
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 285
+        width: 220
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75493d7d1af3b040800000000000000
+      internalID: 4662345043820496252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_42
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 6
+        width: 215
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301d91df9b44db250800000000000000
+      internalID: 5961997047314370819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_45
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 6
+        width: 215
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34b7a5ae416d3ce0800000000000000
+      internalID: -1423874916764634051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_47
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 6
+        width: 216
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7b7abecebf4d480800000000000000
+      internalID: -8875191970655914034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: take_damge_49
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 6
+        width: 216
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924e10455bf1969d0800000000000000
+      internalID: -2780656431265618903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8ff1b0c75b3d54328bca3931db559da0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      take_damge_0: 3410596807390586830
+      take_damge_1: -3381835822272621906
+      take_damge_10: -6779161496552943022
+      take_damge_11: -8176859970971393161
+      take_damge_12: -6972440623968563677
+      take_damge_13: 162923447164726517
+      take_damge_14: -4007523802041324884
+      take_damge_15: -5145604329825400476
+      take_damge_16: -3785280277586077474
+      take_damge_17: -1262662858197366982
+      take_damge_18: 2632888986166648500
+      take_damge_19: -829430260188773784
+      take_damge_2: 1512471161722370358
+      take_damge_20: 9139969104761342397
+      take_damge_21: 5624576594310793919
+      take_damge_22: -7323129460887568613
+      take_damge_23: -3542721620289884446
+      take_damge_24: 5829085263959011913
+      take_damge_25: 6510882864735299904
+      take_damge_26: 6440675207850034291
+      take_damge_27: -7058303915583603162
+      take_damge_28: -8319681511167899702
+      take_damge_29: -2268203293230562207
+      take_damge_3: 4058964329348558937
+      take_damge_30: 5649173202504597740
+      take_damge_31: 7545618698873818380
+      take_damge_32: 4662345043820496252
+      take_damge_33: -5266306683328735593
+      take_damge_34: 2112974692629645703
+      take_damge_35: -6493363206575257812
+      take_damge_36: 1473373180521328543
+      take_damge_37: -4767296273612038883
+      take_damge_38: 1390228831494006563
+      take_damge_39: -7599051615969342822
+      take_damge_4: 3104507060030116061
+      take_damge_40: 1162011424768965793
+      take_damge_41: -1955958859620994383
+      take_damge_42: 5961997047314370819
+      take_damge_43: 8019410791789483171
+      take_damge_44: -2689210222032226230
+      take_damge_45: -1423874916764634051
+      take_damge_46: 8479811753318263145
+      take_damge_47: -8875191970655914034
+      take_damge_48: -8495648425860278733
+      take_damge_49: -2780656431265618903
+      take_damge_5: 2615682210058995803
+      take_damge_50: -9007915105935584570
+      take_damge_51: 5817566991380535719
+      take_damge_52: -8347254236345310514
+      take_damge_53: -5204545783658407530
+      take_damge_54: -6074488933847983675
+      take_damge_55: 3678798060026982764
+      take_damge_6: -5735932274901927597
+      take_damge_7: -4254154820309593645
+      take_damge_8: 4663201153229881145
+      take_damge_9: 3868624232882105839
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

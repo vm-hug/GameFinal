@@ -1,0 +1,810 @@
+fileFormatVersion: 2
+guid: 4db4357d099884eaf9d49188b5e3833c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7270140605945564391
+    second: crane_skill_0
+  - first:
+      213: 5567086412478670514
+    second: crane_skill_1
+  - first:
+      213: -5802738312661472500
+    second: crane_skill_2
+  - first:
+      213: 25301541987341727
+    second: crane_skill_3
+  - first:
+      213: -5675810803759721938
+    second: crane_skill_4
+  - first:
+      213: -4063466149298827842
+    second: crane_skill_5
+  - first:
+      213: -1024531520419127090
+    second: crane_skill_6
+  - first:
+      213: -4632041362494241326
+    second: crane_skill_7
+  - first:
+      213: 8903793498654723971
+    second: crane_skill_8
+  - first:
+      213: -7156496823931077044
+    second: crane_skill_9
+  - first:
+      213: 5617216401507940501
+    second: crane_skill_10
+  - first:
+      213: -3534367383605801143
+    second: crane_skill_11
+  - first:
+      213: -1402580316875701931
+    second: crane_skill_12
+  - first:
+      213: -6131857557139127664
+    second: crane_skill_13
+  - first:
+      213: 6680231168226885907
+    second: crane_skill_14
+  - first:
+      213: -8545248568366303288
+    second: crane_skill_15
+  - first:
+      213: -2393579039110225074
+    second: crane_skill_16
+  - first:
+      213: 5725721757641894564
+    second: crane_skill_17
+  - first:
+      213: -3674055713570994928
+    second: crane_skill_18
+  - first:
+      213: -6940806109221398755
+    second: crane_skill_19
+  - first:
+      213: 6112495230534830466
+    second: crane_skill_20
+  - first:
+      213: 1221303755464822228
+    second: crane_skill_21
+  - first:
+      213: 3225301329943522194
+    second: crane_skill_22
+  - first:
+      213: 5292832611099009692
+    second: crane_skill_23
+  - first:
+      213: 55459492739109501
+    second: crane_skill_24
+  - first:
+      213: 548189961680642554
+    second: crane_skill_25
+  - first:
+      213: 2874691596323819111
+    second: crane_skill_26
+  - first:
+      213: -3640472730106675922
+    second: crane_skill_27
+  - first:
+      213: 8255828411787924006
+    second: crane_skill_28
+  - first:
+      213: -6940068843945870472
+    second: crane_skill_29
+  - first:
+      213: -5763312762992876715
+    second: crane_skill_30
+  - first:
+      213: 6500858043569033471
+    second: crane_skill_31
+  - first:
+      213: -6848962047994907170
+    second: crane_skill_32
+  - first:
+      213: -6268493538945415223
+    second: crane_skill_33
+  - first:
+      213: -3358628401736414720
+    second: crane_skill_34
+  - first:
+      213: -111852136648108270
+    second: crane_skill_35
+  - first:
+      213: -6340230291317847087
+    second: crane_skill_36
+  - first:
+      213: -6080523670401007876
+    second: crane_skill_37
+  - first:
+      213: 2251243101256378652
+    second: crane_skill_38
+  - first:
+      213: -4384247762509544474
+    second: crane_skill_39
+  - first:
+      213: -4895113886767438880
+    second: crane_skill_40
+  - first:
+      213: 323536690602440655
+    second: crane_skill_41
+  - first:
+      213: -2463763316218083931
+    second: crane_skill_42
+  - first:
+      213: -2552296072547142050
+    second: crane_skill_43
+  - first:
+      213: -4223437176545076801
+    second: crane_skill_44
+  - first:
+      213: -7916019144910416506
+    second: crane_skill_45
+  - first:
+      213: -2248568189492251177
+    second: crane_skill_46
+  - first:
+      213: -2168307877654009565
+    second: crane_skill_47
+  - first:
+      213: 1920741235858573926
+    second: crane_skill_48
+  - first:
+      213: -8985605567471960146
+    second: crane_skill_49
+  - first:
+      213: 8671407149189798953
+    second: crane_skill_50
+  - first:
+      213: 7203617770647080488
+    second: crane_skill_51
+  - first:
+      213: 8072276126673470847
+    second: crane_skill_52
+  - first:
+      213: 8970722929479155874
+    second: crane_skill_53
+  - first:
+      213: -4423146043670269841
+    second: crane_skill_54
+  - first:
+      213: -4746745266574932481
+    second: crane_skill_55
+  - first:
+      213: 148835802516940446
+    second: crane_skill_56
+  - first:
+      213: -8769503970326434311
+    second: crane_skill_57
+  - first:
+      213: -8845300599653306915
+    second: crane_skill_58
+  - first:
+      213: 6780402033119122104
+    second: crane_skill_59
+  - first:
+      213: 804454647808876374
+    second: crane_skill_60
+  - first:
+      213: 5207436341853754860
+    second: crane_skill_61
+  - first:
+      213: -3248476817895825422
+    second: crane_skill_62
+  - first:
+      213: -6783150770034769431
+    second: crane_skill_63
+  - first:
+      213: -5916625724625419558
+    second: crane_skill_64
+  - first:
+      213: -5701000415349279723
+    second: crane_skill_65
+  - first:
+      213: 366691147618276060
+    second: crane_skill_66
+  - first:
+      213: 9045262125905724284
+    second: crane_skill_67
+  - first:
+      213: 1038638831141777587
+    second: crane_skill_68
+  - first:
+      213: -3602157403456049984
+    second: crane_skill_69
+  - first:
+      213: -7174144316786935520
+    second: crane_skill_70
+  - first:
+      213: -1489138080342029246
+    second: crane_skill_71
+  - first:
+      213: -6323755373679265175
+    second: crane_skill_72
+  - first:
+      213: -753521286098855221
+    second: crane_skill_73
+  - first:
+      213: 4481653862872457042
+    second: crane_skill_74
+  - first:
+      213: -8945405291729495968
+    second: crane_skill_75
+  - first:
+      213: 5650484160289326398
+    second: crane_skill_76
+  - first:
+      213: 2073987808860037346
+    second: crane_skill_77
+  - first:
+      213: -2676522492827653534
+    second: crane_skill_78
+  - first:
+      213: 7632213024901841944
+    second: crane_skill_79
+  - first:
+      213: -7429750834538920927
+    second: crane_skill_80
+  - first:
+      213: -845926753125049320
+    second: crane_skill_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crane_skill_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 807646c7aa4b94dc48b5149b09e03919
+      internalID: -7270140605945564391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 971c8b26629a84350a91a0bfaf30207d
+      internalID: 5567086412478670514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a7733b8c5a5e41f98f580a99e34da54
+      internalID: -5802738312661472500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 243bc4ec028874391962acc94a648fe5
+      internalID: 25301541987341727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64099c03ded9c43cea2c13e7caacc688
+      internalID: -5675810803759721938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66d50417f67a04c3ca2a00a29e1598e0
+      internalID: -4063466149298827842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_6
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd37e1080d8fe4a86b7d50d2ba556f4c
+      internalID: -1024531520419127090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_7
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c1f822fea148425f80d14de14a3b254
+      internalID: -4632041362494241326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c1d5961b5a1f40a8885bb98e728a86a
+      internalID: 8903793498654723971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a1c7169e9f142b4bcabca3bbbacfe0
+      internalID: -7156496823931077044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35db94b8d09444511a92cd0b4b8af65c
+      internalID: 5617216401507940501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f4e4157eddad407b8dc7f07da06d9a0
+      internalID: -3534367383605801143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76d874ddc8d640c7a2d2aafbf4786e4
+      internalID: -1402580316875701931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bca5a82cdeb349369cae9eda72b741b
+      internalID: -6131857557139127664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3f88d259c6394e7b9f4482f1409ab6e
+      internalID: 6680231168226885907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane_skill_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b250b21b99564312b0683a628cb694e
+      internalID: -8545248568366303288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e31f305ab4c8f46728e059d077aeb681
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      crane_skill_0: -7270140605945564391
+      crane_skill_1: 5567086412478670514
+      crane_skill_10: 5617216401507940501
+      crane_skill_11: -3534367383605801143
+      crane_skill_12: -1402580316875701931
+      crane_skill_13: -6131857557139127664
+      crane_skill_14: 6680231168226885907
+      crane_skill_15: -8545248568366303288
+      crane_skill_16: -2393579039110225074
+      crane_skill_17: 5725721757641894564
+      crane_skill_18: -3674055713570994928
+      crane_skill_19: -6940806109221398755
+      crane_skill_2: -5802738312661472500
+      crane_skill_20: 6112495230534830466
+      crane_skill_21: 1221303755464822228
+      crane_skill_22: 3225301329943522194
+      crane_skill_23: 5292832611099009692
+      crane_skill_24: 55459492739109501
+      crane_skill_25: 548189961680642554
+      crane_skill_26: 2874691596323819111
+      crane_skill_27: -3640472730106675922
+      crane_skill_28: 8255828411787924006
+      crane_skill_29: -6940068843945870472
+      crane_skill_3: 25301541987341727
+      crane_skill_30: -5763312762992876715
+      crane_skill_31: 6500858043569033471
+      crane_skill_32: -6848962047994907170
+      crane_skill_33: -6268493538945415223
+      crane_skill_34: -3358628401736414720
+      crane_skill_35: -111852136648108270
+      crane_skill_36: -6340230291317847087
+      crane_skill_37: -6080523670401007876
+      crane_skill_38: 2251243101256378652
+      crane_skill_39: -4384247762509544474
+      crane_skill_4: -5675810803759721938
+      crane_skill_40: -4895113886767438880
+      crane_skill_41: 323536690602440655
+      crane_skill_42: -2463763316218083931
+      crane_skill_43: -2552296072547142050
+      crane_skill_44: -4223437176545076801
+      crane_skill_45: -7916019144910416506
+      crane_skill_46: -2248568189492251177
+      crane_skill_47: -2168307877654009565
+      crane_skill_48: 1920741235858573926
+      crane_skill_49: -8985605567471960146
+      crane_skill_5: -4063466149298827842
+      crane_skill_50: 8671407149189798953
+      crane_skill_51: 7203617770647080488
+      crane_skill_52: 8072276126673470847
+      crane_skill_53: 8970722929479155874
+      crane_skill_54: -4423146043670269841
+      crane_skill_55: -4746745266574932481
+      crane_skill_56: 148835802516940446
+      crane_skill_57: -8769503970326434311
+      crane_skill_58: -8845300599653306915
+      crane_skill_59: 6780402033119122104
+      crane_skill_6: -1024531520419127090
+      crane_skill_60: 804454647808876374
+      crane_skill_61: 5207436341853754860
+      crane_skill_62: -3248476817895825422
+      crane_skill_63: -6783150770034769431
+      crane_skill_64: -5916625724625419558
+      crane_skill_65: -5701000415349279723
+      crane_skill_66: 366691147618276060
+      crane_skill_67: 9045262125905724284
+      crane_skill_68: 1038638831141777587
+      crane_skill_69: -3602157403456049984
+      crane_skill_7: -4632041362494241326
+      crane_skill_70: -7174144316786935520
+      crane_skill_71: -1489138080342029246
+      crane_skill_72: -6323755373679265175
+      crane_skill_73: -753521286098855221
+      crane_skill_74: 4481653862872457042
+      crane_skill_75: -8945405291729495968
+      crane_skill_76: 5650484160289326398
+      crane_skill_77: 2073987808860037346
+      crane_skill_78: -2676522492827653534
+      crane_skill_79: 7632213024901841944
+      crane_skill_8: 8903793498654723971
+      crane_skill_80: -7429750834538920927
+      crane_skill_81: -845926753125049320
+      crane_skill_9: -7156496823931077044
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2392 @@
+fileFormatVersion: 2
+guid: 024e929f61b9a4069b25204a98a673eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5376977066507374046
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_0
+  - first:
+      213: 8086120812618811368
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_1
+  - first:
+      213: -7261948517234439846
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_2
+  - first:
+      213: 1228790053663970210
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_3
+  - first:
+      213: 5355950821711804677
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_4
+  - first:
+      213: -8398079933074822858
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_5
+  - first:
+      213: -5996476150830198550
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_6
+  - first:
+      213: 5877482640055297582
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_7
+  - first:
+      213: -7393204809175971714
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_8
+  - first:
+      213: 3765727633216409972
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_9
+  - first:
+      213: 1300008893982396094
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_10
+  - first:
+      213: -4453436141996813722
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_11
+  - first:
+      213: -336303012095951846
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_12
+  - first:
+      213: -1756172611079372954
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_13
+  - first:
+      213: 4304774893512213202
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_14
+  - first:
+      213: 2232079954929216087
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_15
+  - first:
+      213: -1812273813572573435
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_16
+  - first:
+      213: -2116963066857746683
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_17
+  - first:
+      213: -686359549578641728
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_18
+  - first:
+      213: 7835678941826223709
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_19
+  - first:
+      213: -1456989119750768858
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_20
+  - first:
+      213: 5661362078115853729
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_21
+  - first:
+      213: -6095765991694268303
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_22
+  - first:
+      213: -8722803226243603433
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_23
+  - first:
+      213: -2772949461477523816
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_24
+  - first:
+      213: 7055064239417350463
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_25
+  - first:
+      213: -1657561983895007919
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_26
+  - first:
+      213: 6758681097126221587
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_27
+  - first:
+      213: 7755604945637812026
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_28
+  - first:
+      213: -7412543199920927657
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_29
+  - first:
+      213: 6469912114282276433
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_30
+  - first:
+      213: 4375689140793028025
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_31
+  - first:
+      213: 1610797381275400811
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_32
+  - first:
+      213: -487324688326508456
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_33
+  - first:
+      213: -4782617066973511317
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_34
+  - first:
+      213: -7191361706665141523
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_35
+  - first:
+      213: 157910815861386490
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_36
+  - first:
+      213: -4759155621019503716
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_37
+  - first:
+      213: 3710286187530111434
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_38
+  - first:
+      213: -3445785415519707701
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_39
+  - first:
+      213: -1721271165244904796
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_40
+  - first:
+      213: -8175266555452499953
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_41
+  - first:
+      213: 8687334349473049181
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_42
+  - first:
+      213: -4701165519894500363
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_43
+  - first:
+      213: -6775346881040758571
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_44
+  - first:
+      213: 8218560917692908565
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_45
+  - first:
+      213: -590348460610841731
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_46
+  - first:
+      213: -2272441850280487839
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_47
+  - first:
+      213: -1223885359793425807
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_48
+  - first:
+      213: 6361684339788737137
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_49
+  - first:
+      213: -3887914888687503030
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_50
+  - first:
+      213: 5750069203435920906
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_51
+  - first:
+      213: 6448046294299971986
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_52
+  - first:
+      213: -7653670438399185967
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_53
+  - first:
+      213: 5078784635511951247
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_54
+  - first:
+      213: 4538043217817453087
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_55
+  - first:
+      213: -1002090910793964648
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_56
+  - first:
+      213: 5069069474980377585
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_57
+  - first:
+      213: 2539348590894750098
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_58
+  - first:
+      213: 9210952386508861852
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_59
+  - first:
+      213: -3859894380547310071
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_60
+  - first:
+      213: -6470506016974867183
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_61
+  - first:
+      213: 5488492828001650910
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_62
+  - first:
+      213: -8770063947944768544
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_63
+  - first:
+      213: 3567706862769574038
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_64
+  - first:
+      213: -5902443645956941191
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_65
+  - first:
+      213: -131587824156346687
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_66
+  - first:
+      213: -5831298452470107090
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_67
+  - first:
+      213: -1365700285455496421
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_68
+  - first:
+      213: -4379082684079566522
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_69
+  - first:
+      213: 67993362274530463
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_70
+  - first:
+      213: -423705725026956830
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_71
+  - first:
+      213: 1022900253428135240
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_72
+  - first:
+      213: -6545023326491196813
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_73
+  - first:
+      213: 7114916660823613827
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_74
+  - first:
+      213: -3579429213817017246
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_75
+  - first:
+      213: -8486702288897212417
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_76
+  - first:
+      213: -265178531891026752
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_77
+  - first:
+      213: 7765670321345338806
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_78
+  - first:
+      213: 2724050882472568852
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_79
+  - first:
+      213: 5590154095317592682
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_80
+  - first:
+      213: 8239849460585850017
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_81
+  - first:
+      213: -8253297658357011946
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_82
+  - first:
+      213: 4234328173635592874
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_83
+  - first:
+      213: 6424389263835762408
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_84
+  - first:
+      213: 5678799378603888355
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_85
+  - first:
+      213: -2686230570458840760
+    second: Decor_Environment_ThuyCungDongHai_SliceReady_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1231
+        width: 333
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222f761b8d32165b0800000000000000
+      internalID: -5376977066507374046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_1
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1242
+        width: 371
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e78907790ca73070800000000000000
+      internalID: 8086120812618811368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_2
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1272
+        width: 269
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59011d8c40683b90800000000000000
+      internalID: -7261948517234439846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_3
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1314
+        width: 212
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a39c2c1b0a8d0110800000000000000
+      internalID: 1228790053663970210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_4
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1317
+        width: 179
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509f79235e8245a40800000000000000
+      internalID: 5355950821711804677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_5
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1023
+        width: 281
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6392db9bbc6047b80800000000000000
+      internalID: -8398079933074822858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_6
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1028
+        width: 45
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae01aa526bc38cca0800000000000000
+      internalID: -5996476150830198550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_7
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 1032
+        width: 146
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2665062253019150800000000000000
+      internalID: 5877482640055297582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_8
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1034
+        width: 106
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e784b5d956f066990800000000000000
+      internalID: -7393204809175971714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_9
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1037
+        width: 100
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4719cbaa45d824430800000000000000
+      internalID: 3765727633216409972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_10
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1038
+        width: 112
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe4baa833f8a0210800000000000000
+      internalID: 1300008893982396094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_11
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1039
+        width: 58
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662d4669c673232c0800000000000000
+      internalID: -4453436141996813722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_12
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 1039
+        width: 182
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c702b3136355bf0800000000000000
+      internalID: -336303012095951846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_13
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 1040
+        width: 114
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ff7589052d0a7e0800000000000000
+      internalID: -1756172611079372954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_14
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 1044
+        width: 250
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2c0dd35f1adbb30800000000000000
+      internalID: 4304774893512213202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_15
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 839
+        width: 166
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a63d794e0f9fe10800000000000000
+      internalID: 2232079954929216087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_16
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 840
+        width: 36
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507a342819289d6e0800000000000000
+      internalID: -1812273813572573435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_17
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 846
+        width: 353
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f825d8e490f92e0800000000000000
+      internalID: -2116963066857746683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_18
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 852
+        width: 157
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cefa2b40af8976f0800000000000000
+      internalID: -686359549578641728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_19
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 852
+        width: 109
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e8f8d7b7cedbc60800000000000000
+      internalID: 7835678941826223709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_20
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 854
+        width: 163
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62775a37d1cb7cbe0800000000000000
+      internalID: -1456989119750768858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_21
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 855
+        width: 120
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a576fa90d2319e40800000000000000
+      internalID: 5661362078115853729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_22
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 856
+        width: 86
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1780827902d776ba0800000000000000
+      internalID: -6095765991694268303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_23
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 857
+        width: 205
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7146e1e5ea062f680800000000000000
+      internalID: -8722803226243603433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_24
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 676
+        width: 119
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e758018218489d0800000000000000
+      internalID: -2772949461477523816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_25
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 677
+        width: 166
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f395802eb8f98e160800000000000000
+      internalID: 7055064239417350463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_26
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 677
+        width: 147
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d0fb468282ff8e0800000000000000
+      internalID: -1657561983895007919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_27
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 677
+        width: 188
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3171b5816a8abcd50800000000000000
+      internalID: 6758681097126221587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_28
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 678
+        width: 93
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37210b6b9171ab60800000000000000
+      internalID: 7755604945637812026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_29
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 679
+        width: 177
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cc976ab3b512990800000000000000
+      internalID: -7412543199920927657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_30
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 681
+        width: 142
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156aac3f9ceb9c950800000000000000
+      internalID: 6469912114282276433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_31
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 681
+        width: 170
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bda084171299bc30800000000000000
+      internalID: 4375689140793028025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_32
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 682
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6abc041fa3ba5610800000000000000
+      internalID: 1610797381275400811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_33
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 521
+        width: 151
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850450627ccac39f0800000000000000
+      internalID: -487324688326508456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_34
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 523
+        width: 138
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61c252fd1bb0adb0800000000000000
+      internalID: -4782617066973511317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_35
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 523
+        width: 192
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea90e611a6233c90800000000000000
+      internalID: -7191361706665141523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_36
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 527
+        width: 108
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc2c95ec03013200800000000000000
+      internalID: 157910815861386490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_37
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 527
+        width: 99
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9334528d2514fdb0800000000000000
+      internalID: -4759155621019503716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_38
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 527
+        width: 121
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac945ce21a59d7330800000000000000
+      internalID: 3710286187530111434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_39
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 527
+        width: 149
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdd9bfcb6c1e20d0800000000000000
+      internalID: -3445785415519707701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_40
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 527
+        width: 108
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa6471bef0dc18e0800000000000000
+      internalID: -1721271165244904796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_41
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 528
+        width: 52
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f085f1ad16e9b8e80800000000000000
+      internalID: -8175266555452499953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_42
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 530
+        width: 154
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ae369309c9f8870800000000000000
+      internalID: 8687334349473049181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_43
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 376
+        width: 146
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbaf541eda12ceb0800000000000000
+      internalID: -4701165519894500363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_44
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 377
+        width: 126
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8c385b8e129f1a0800000000000000
+      internalID: -6775346881040758571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_45
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 378
+        width: 150
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5148eff5c913e0270800000000000000
+      internalID: 8218560917692908565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_46
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 380
+        width: 100
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73979fe339aec7f0800000000000000
+      internalID: -590348460610841731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_47
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 380
+        width: 136
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164dc455d2aa670e0800000000000000
+      internalID: -2272441850280487839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_48
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 381
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17236bbefb2e30fe0800000000000000
+      internalID: -1223885359793425807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_49
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 381
+        width: 43
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ae54e833e394850800000000000000
+      internalID: 6361684339788737137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_50
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 384
+        width: 105
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4934def10a5b0ac0800000000000000
+      internalID: -3887914888687503030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_51
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 384
+        width: 112
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e16b0b9795ccf40800000000000000
+      internalID: 5750069203435920906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_52
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 385
+        width: 98
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291160301ff0c7950800000000000000
+      internalID: 6448046294299971986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_53
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 385
+        width: 94
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbee438943b8c590800000000000000
+      internalID: -7653670438399185967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_54
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 386
+        width: 75
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fc66aa7b77b7640800000000000000
+      internalID: 5078784635511951247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_55
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 245
+        width: 85
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f124165534e5afe30800000000000000
+      internalID: 4538043217817453087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_56
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 245
+        width: 157
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8936a7d30abd712f0800000000000000
+      internalID: -1002090910793964648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_57
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 247
+        width: 88
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f33bf594d3f85640800000000000000
+      internalID: 5069069474980377585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_58
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 250
+        width: 87
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2999b21e6149d3320800000000000000
+      internalID: 2539348590894750098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_59
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 250
+        width: 83
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91b5e0d460e3df70800000000000000
+      internalID: 9210952386508861852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_60
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 252
+        width: 64
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e73f0f286ee6ac0800000000000000
+      internalID: -3859894380547310071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_61
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 252
+        width: 100
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1157f2d4f052436a0800000000000000
+      internalID: -6470506016974867183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_62
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 253
+        width: 123
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed84155d52b0b2c40800000000000000
+      internalID: 5488492828001650910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_63
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 254
+        width: 81
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebca4d1e497a4680800000000000000
+      internalID: -8770063947944768544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_64
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 255
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6909a1a3d7a038130800000000000000
+      internalID: 3567706862769574038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_65
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 257
+        width: 107
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a99f7c6ce461ea0800000000000000
+      internalID: -5902443645956941191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_66
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 258
+        width: 78
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6f46432918c2ef0800000000000000
+      internalID: -131587824156346687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_67
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 264
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24fb39f3f0131fa0800000000000000
+      internalID: -5831298452470107090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_68
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 134
+        width: 168
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b86cf73de0c0de0800000000000000
+      internalID: -1365700285455496421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_69
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 137
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6419f5d008f5a33c0800000000000000
+      internalID: -4379082684079566522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_70
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 139
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94357d4a9f81f000800000000000000
+      internalID: 67993362274530463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_71
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 139
+        width: 66
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9087253e1be1af0800000000000000
+      internalID: -423705725026956830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_72
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 140
+        width: 124
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845bd366c52123e00800000000000000
+      internalID: 1022900253428135240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_73
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 143
+        width: 82
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372c8d926f76b25a0800000000000000
+      internalID: -6545023326491196813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_74
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 143
+        width: 79
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38166eea1034db260800000000000000
+      internalID: 7114916660823613827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_75
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 145
+        width: 53
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ce7cb3810535ec0800000000000000
+      internalID: -3579429213817017246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_76
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 146
+        width: 61
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff79c39b3d293a80800000000000000
+      internalID: -8486702288897212417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_77
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 146
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4639cb785e15cf0800000000000000
+      internalID: -265178531891026752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_78
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 146
+        width: 106
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd1592530435cb60800000000000000
+      internalID: 7765670321345338806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_79
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 147
+        width: 43
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418eddf48d5cdc520800000000000000
+      internalID: 2724050882472568852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_80
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 148
+        width: 57
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6aa9132887349d40800000000000000
+      internalID: 5590154095317592682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_81
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 155
+        width: 74
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4e9e48d63d95270800000000000000
+      internalID: 8239849460585850017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_82
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 47
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a2110f185667d80800000000000000
+      internalID: -8253297658357011946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_83
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 47
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa26afb1a0b53ca30800000000000000
+      internalID: 4234328173635592874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_84
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 48
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee83c16ff3082950800000000000000
+      internalID: 6424389263835762408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_85
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 51
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eec46082f52fce40800000000000000
+      internalID: 5678799378603888355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decor_Environment_ThuyCungDongHai_SliceReady_86
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 51
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8418107478798bad0800000000000000
+      internalID: -2686230570458840760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Decor_Environment_ThuyCungDongHai_SliceReady_0: -5376977066507374046
+      Decor_Environment_ThuyCungDongHai_SliceReady_1: 8086120812618811368
+      Decor_Environment_ThuyCungDongHai_SliceReady_10: 1300008893982396094
+      Decor_Environment_ThuyCungDongHai_SliceReady_11: -4453436141996813722
+      Decor_Environment_ThuyCungDongHai_SliceReady_12: -336303012095951846
+      Decor_Environment_ThuyCungDongHai_SliceReady_13: -1756172611079372954
+      Decor_Environment_ThuyCungDongHai_SliceReady_14: 4304774893512213202
+      Decor_Environment_ThuyCungDongHai_SliceReady_15: 2232079954929216087
+      Decor_Environment_ThuyCungDongHai_SliceReady_16: -1812273813572573435
+      Decor_Environment_ThuyCungDongHai_SliceReady_17: -2116963066857746683
+      Decor_Environment_ThuyCungDongHai_SliceReady_18: -686359549578641728
+      Decor_Environment_ThuyCungDongHai_SliceReady_19: 7835678941826223709
+      Decor_Environment_ThuyCungDongHai_SliceReady_2: -7261948517234439846
+      Decor_Environment_ThuyCungDongHai_SliceReady_20: -1456989119750768858
+      Decor_Environment_ThuyCungDongHai_SliceReady_21: 5661362078115853729
+      Decor_Environment_ThuyCungDongHai_SliceReady_22: -6095765991694268303
+      Decor_Environment_ThuyCungDongHai_SliceReady_23: -8722803226243603433
+      Decor_Environment_ThuyCungDongHai_SliceReady_24: -2772949461477523816
+      Decor_Environment_ThuyCungDongHai_SliceReady_25: 7055064239417350463
+      Decor_Environment_ThuyCungDongHai_SliceReady_26: -1657561983895007919
+      Decor_Environment_ThuyCungDongHai_SliceReady_27: 6758681097126221587
+      Decor_Environment_ThuyCungDongHai_SliceReady_28: 7755604945637812026
+      Decor_Environment_ThuyCungDongHai_SliceReady_29: -7412543199920927657
+      Decor_Environment_ThuyCungDongHai_SliceReady_3: 1228790053663970210
+      Decor_Environment_ThuyCungDongHai_SliceReady_30: 6469912114282276433
+      Decor_Environment_ThuyCungDongHai_SliceReady_31: 4375689140793028025
+      Decor_Environment_ThuyCungDongHai_SliceReady_32: 1610797381275400811
+      Decor_Environment_ThuyCungDongHai_SliceReady_33: -487324688326508456
+      Decor_Environment_ThuyCungDongHai_SliceReady_34: -4782617066973511317
+      Decor_Environment_ThuyCungDongHai_SliceReady_35: -7191361706665141523
+      Decor_Environment_ThuyCungDongHai_SliceReady_36: 157910815861386490
+      Decor_Environment_ThuyCungDongHai_SliceReady_37: -4759155621019503716
+      Decor_Environment_ThuyCungDongHai_SliceReady_38: 3710286187530111434
+      Decor_Environment_ThuyCungDongHai_SliceReady_39: -3445785415519707701
+      Decor_Environment_ThuyCungDongHai_SliceReady_4: 5355950821711804677
+      Decor_Environment_ThuyCungDongHai_SliceReady_40: -1721271165244904796
+      Decor_Environment_ThuyCungDongHai_SliceReady_41: -8175266555452499953
+      Decor_Environment_ThuyCungDongHai_SliceReady_42: 8687334349473049181
+      Decor_Environment_ThuyCungDongHai_SliceReady_43: -4701165519894500363
+      Decor_Environment_ThuyCungDongHai_SliceReady_44: -6775346881040758571
+      Decor_Environment_ThuyCungDongHai_SliceReady_45: 8218560917692908565
+      Decor_Environment_ThuyCungDongHai_SliceReady_46: -590348460610841731
+      Decor_Environment_ThuyCungDongHai_SliceReady_47: -2272441850280487839
+      Decor_Environment_ThuyCungDongHai_SliceReady_48: -1223885359793425807
+      Decor_Environment_ThuyCungDongHai_SliceReady_49: 6361684339788737137
+      Decor_Environment_ThuyCungDongHai_SliceReady_5: -8398079933074822858
+      Decor_Environment_ThuyCungDongHai_SliceReady_50: -3887914888687503030
+      Decor_Environment_ThuyCungDongHai_SliceReady_51: 5750069203435920906
+      Decor_Environment_ThuyCungDongHai_SliceReady_52: 6448046294299971986
+      Decor_Environment_ThuyCungDongHai_SliceReady_53: -7653670438399185967
+      Decor_Environment_ThuyCungDongHai_SliceReady_54: 5078784635511951247
+      Decor_Environment_ThuyCungDongHai_SliceReady_55: 4538043217817453087
+      Decor_Environment_ThuyCungDongHai_SliceReady_56: -1002090910793964648
+      Decor_Environment_ThuyCungDongHai_SliceReady_57: 5069069474980377585
+      Decor_Environment_ThuyCungDongHai_SliceReady_58: 2539348590894750098
+      Decor_Environment_ThuyCungDongHai_SliceReady_59: 9210952386508861852
+      Decor_Environment_ThuyCungDongHai_SliceReady_6: -5996476150830198550
+      Decor_Environment_ThuyCungDongHai_SliceReady_60: -3859894380547310071
+      Decor_Environment_ThuyCungDongHai_SliceReady_61: -6470506016974867183
+      Decor_Environment_ThuyCungDongHai_SliceReady_62: 5488492828001650910
+      Decor_Environment_ThuyCungDongHai_SliceReady_63: -8770063947944768544
+      Decor_Environment_ThuyCungDongHai_SliceReady_64: 3567706862769574038
+      Decor_Environment_ThuyCungDongHai_SliceReady_65: -5902443645956941191
+      Decor_Environment_ThuyCungDongHai_SliceReady_66: -131587824156346687
+      Decor_Environment_ThuyCungDongHai_SliceReady_67: -5831298452470107090
+      Decor_Environment_ThuyCungDongHai_SliceReady_68: -1365700285455496421
+      Decor_Environment_ThuyCungDongHai_SliceReady_69: -4379082684079566522
+      Decor_Environment_ThuyCungDongHai_SliceReady_7: 5877482640055297582
+      Decor_Environment_ThuyCungDongHai_SliceReady_70: 67993362274530463
+      Decor_Environment_ThuyCungDongHai_SliceReady_71: -423705725026956830
+      Decor_Environment_ThuyCungDongHai_SliceReady_72: 1022900253428135240
+      Decor_Environment_ThuyCungDongHai_SliceReady_73: -6545023326491196813
+      Decor_Environment_ThuyCungDongHai_SliceReady_74: 7114916660823613827
+      Decor_Environment_ThuyCungDongHai_SliceReady_75: -3579429213817017246
+      Decor_Environment_ThuyCungDongHai_SliceReady_76: -8486702288897212417
+      Decor_Environment_ThuyCungDongHai_SliceReady_77: -265178531891026752
+      Decor_Environment_ThuyCungDongHai_SliceReady_78: 7765670321345338806
+      Decor_Environment_ThuyCungDongHai_SliceReady_79: 2724050882472568852
+      Decor_Environment_ThuyCungDongHai_SliceReady_8: -7393204809175971714
+      Decor_Environment_ThuyCungDongHai_SliceReady_80: 5590154095317592682
+      Decor_Environment_ThuyCungDongHai_SliceReady_81: 8239849460585850017
+      Decor_Environment_ThuyCungDongHai_SliceReady_82: -8253297658357011946
+      Decor_Environment_ThuyCungDongHai_SliceReady_83: 4234328173635592874
+      Decor_Environment_ThuyCungDongHai_SliceReady_84: 6424389263835762408
+      Decor_Environment_ThuyCungDongHai_SliceReady_85: 5678799378603888355
+      Decor_Environment_ThuyCungDongHai_SliceReady_86: -2686230570458840760
+      Decor_Environment_ThuyCungDongHai_SliceReady_9: 3765727633216409972
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

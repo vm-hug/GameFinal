@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: d2768ea8e8a844e4baf8ec9866c98954
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1816972935313294258
+    second: 01_celestial_jade_platform_asset_sheet_0
+  - first:
+      213: 873232286003585531
+    second: 01_celestial_jade_platform_asset_sheet_1
+  - first:
+      213: 7350831095818025315
+    second: 01_celestial_jade_platform_asset_sheet_2
+  - first:
+      213: -4196683806797280309
+    second: 01_celestial_jade_platform_asset_sheet_3
+  - first:
+      213: 714726034427898550
+    second: 01_celestial_jade_platform_asset_sheet_4
+  - first:
+      213: -9108024888411585106
+    second: 01_celestial_jade_platform_asset_sheet_5
+  - first:
+      213: 3063355709162432881
+    second: 01_celestial_jade_platform_asset_sheet_6
+  - first:
+      213: 6007777629488398110
+    second: 01_celestial_jade_platform_asset_sheet_7
+  - first:
+      213: 2793283074547431103
+    second: 01_celestial_jade_platform_asset_sheet_8
+  - first:
+      213: 8323634930889644667
+    second: 01_celestial_jade_platform_asset_sheet_9
+  - first:
+      213: -8378605010372505685
+    second: 01_celestial_jade_platform_asset_sheet_10
+  - first:
+      213: -6829418634472279144
+    second: 01_celestial_jade_platform_asset_sheet_11
+  - first:
+      213: 3179612193397549132
+    second: 01_celestial_jade_platform_asset_sheet_12
+  - first:
+      213: -2531162188002293213
+    second: 01_celestial_jade_platform_asset_sheet_13
+  - first:
+      213: 8163507785196049806
+    second: 01_celestial_jade_platform_asset_sheet_14
+  - first:
+      213: 3371588745149442982
+    second: 01_celestial_jade_platform_asset_sheet_15
+  - first:
+      213: -5640973083425996680
+    second: 01_celestial_jade_platform_asset_sheet_16
+  - first:
+      213: -5852476867196753339
+    second: 01_celestial_jade_platform_asset_sheet_17
+  - first:
+      213: 388416212250172044
+    second: 01_celestial_jade_platform_asset_sheet_18
+  - first:
+      213: 5542527242844266066
+    second: 01_celestial_jade_platform_asset_sheet_19
+  - first:
+      213: -9018828299369810710
+    second: 01_celestial_jade_platform_asset_sheet_20
+  - first:
+      213: 2881936361597679150
+    second: 01_celestial_jade_platform_asset_sheet_21
+  - first:
+      213: -7423507811653176912
+    second: 01_celestial_jade_platform_asset_sheet_22
+  - first:
+      213: 5030124340472495755
+    second: 01_celestial_jade_platform_asset_sheet_23
+  - first:
+      213: -1448585685818251982
+    second: 01_celestial_jade_platform_asset_sheet_24
+  - first:
+      213: 8606138584590616188
+    second: 01_celestial_jade_platform_asset_sheet_25
+  - first:
+      213: 1794230637894023264
+    second: 01_celestial_jade_platform_asset_sheet_26
+  - first:
+      213: 5208054111865505465
+    second: 01_celestial_jade_platform_asset_sheet_27
+  - first:
+      213: 1789202150163955693
+    second: 01_celestial_jade_platform_asset_sheet_28
+  - first:
+      213: -1802199102648008761
+    second: 01_celestial_jade_platform_asset_sheet_29
+  - first:
+      213: -1134184353275426503
+    second: 01_celestial_jade_platform_asset_sheet_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1115
+        width: 269
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b309d7024f273910800000000000000
+      internalID: 1816972935313294258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 1124
+        width: 352
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf165a533285e1c00800000000000000
+      internalID: 873232286003585531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1126
+        width: 307
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369f02e6fe5630660800000000000000
+      internalID: 7350831095818025315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 1134
+        width: 354
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbc63d005262c5c0800000000000000
+      internalID: -4196683806797280309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1134
+        width: 222
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba6cc1aa873be900800000000000000
+      internalID: 714726034427898550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 1175
+        width: 55
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea58fc0de9bc99180800000000000000
+      internalID: -9108024888411585106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 892
+        width: 269
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179aa4189c9338a20800000000000000
+      internalID: 3063355709162432881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 895
+        width: 249
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fb1376ce9ef5350800000000000000
+      internalID: 6007777629488398110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 911
+        width: 234
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6b287282cb3c620800000000000000
+      internalID: 2793283074547431103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 917
+        width: 308
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ad5bf7edd738370800000000000000
+      internalID: 8323634930889644667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 917
+        width: 232
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf4073822739bb80800000000000000
+      internalID: -8378605010372505685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 940
+        width: 314
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893b8dd8fe70931a0800000000000000
+      internalID: -6829418634472279144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 686
+        width: 1381
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4826fe8170402c20800000000000000
+      internalID: 3179612193397549132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 688
+        width: 297
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a093396618fdcd0800000000000000
+      internalID: -2531162188002293213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 733
+        width: 116
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e851fb9141b9a4170800000000000000
+      internalID: 8163507785196049806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 493
+        width: 1153
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab665ba91a4ace20800000000000000
+      internalID: 3371588745149442982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 511
+        width: 308
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8708ad62edc37b1b0800000000000000
+      internalID: -5640973083425996680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 513
+        width: 219
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54aeb8a0c43d7cea0800000000000000
+      internalID: -5852476867196753339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 516
+        width: 116
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a9c24bc7ee36500800000000000000
+      internalID: 388416212250172044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 330
+        width: 1078
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e58ab69230bec40800000000000000
+      internalID: 5542527242844266066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 330
+        width: 578
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae472dd027fa6d280800000000000000
+      internalID: -9018828299369810710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 335
+        width: 56
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26bf4a0ad1bef720800000000000000
+      internalID: 2881936361597679150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 378
+        width: 78
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1331b0af66af890800000000000000
+      internalID: -7423507811653176912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 174
+        width: 126
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8eb8e9df679ec540800000000000000
+      internalID: 5030124340472495755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 174
+        width: 125
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23566126ef695ebe0800000000000000
+      internalID: -1448585685818251982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 178
+        width: 868
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c768e4602752f6770800000000000000
+      internalID: 8606138584590616188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 187
+        width: 452
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068bbc8424366e810800000000000000
+      internalID: 1794230637894023264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 190
+        width: 166
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b681cc0f99b64840800000000000000
+      internalID: 5208054111865505465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 276
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def33ef30e584d810800000000000000
+      internalID: 1789202150163955693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 44
+        width: 117
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf3320f67d4df6e0800000000000000
+      internalID: -1802199102648008761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_celestial_jade_platform_asset_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 49
+        width: 99
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939463107519240f0800000000000000
+      internalID: -1134184353275426503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_celestial_jade_platform_asset_sheet_0: 1816972935313294258
+      01_celestial_jade_platform_asset_sheet_1: 873232286003585531
+      01_celestial_jade_platform_asset_sheet_10: -8378605010372505685
+      01_celestial_jade_platform_asset_sheet_11: -6829418634472279144
+      01_celestial_jade_platform_asset_sheet_12: 3179612193397549132
+      01_celestial_jade_platform_asset_sheet_13: -2531162188002293213
+      01_celestial_jade_platform_asset_sheet_14: 8163507785196049806
+      01_celestial_jade_platform_asset_sheet_15: 3371588745149442982
+      01_celestial_jade_platform_asset_sheet_16: -5640973083425996680
+      01_celestial_jade_platform_asset_sheet_17: -5852476867196753339
+      01_celestial_jade_platform_asset_sheet_18: 388416212250172044
+      01_celestial_jade_platform_asset_sheet_19: 5542527242844266066
+      01_celestial_jade_platform_asset_sheet_2: 7350831095818025315
+      01_celestial_jade_platform_asset_sheet_20: -9018828299369810710
+      01_celestial_jade_platform_asset_sheet_21: 2881936361597679150
+      01_celestial_jade_platform_asset_sheet_22: -7423507811653176912
+      01_celestial_jade_platform_asset_sheet_23: 5030124340472495755
+      01_celestial_jade_platform_asset_sheet_24: -1448585685818251982
+      01_celestial_jade_platform_asset_sheet_25: 8606138584590616188
+      01_celestial_jade_platform_asset_sheet_26: 1794230637894023264
+      01_celestial_jade_platform_asset_sheet_27: 5208054111865505465
+      01_celestial_jade_platform_asset_sheet_28: 1789202150163955693
+      01_celestial_jade_platform_asset_sheet_29: -1802199102648008761
+      01_celestial_jade_platform_asset_sheet_3: -4196683806797280309
+      01_celestial_jade_platform_asset_sheet_30: -1134184353275426503
+      01_celestial_jade_platform_asset_sheet_4: 714726034427898550
+      01_celestial_jade_platform_asset_sheet_5: -9108024888411585106
+      01_celestial_jade_platform_asset_sheet_6: 3063355709162432881
+      01_celestial_jade_platform_asset_sheet_7: 6007777629488398110
+      01_celestial_jade_platform_asset_sheet_8: 2793283074547431103
+      01_celestial_jade_platform_asset_sheet_9: 8323634930889644667
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

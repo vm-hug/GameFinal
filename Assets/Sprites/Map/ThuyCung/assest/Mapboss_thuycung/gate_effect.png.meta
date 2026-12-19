@@ -1,0 +1,627 @@
+fileFormatVersion: 2
+guid: 6d8f6798c3cd749c19299e8b0bd8f174
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8106900890157611631
+    second: portal_vortex_4x4_0
+  - first:
+      213: -6726700149849609164
+    second: portal_vortex_4x4_1
+  - first:
+      213: -3593204284944937207
+    second: portal_vortex_4x4_2
+  - first:
+      213: -3150226724396023982
+    second: portal_vortex_4x4_3
+  - first:
+      213: 8346313366536684800
+    second: portal_vortex_4x4_4
+  - first:
+      213: -4665991108573107415
+    second: portal_vortex_4x4_5
+  - first:
+      213: -4307460645288981171
+    second: portal_vortex_4x4_6
+  - first:
+      213: 6326506790074829698
+    second: portal_vortex_4x4_7
+  - first:
+      213: 1921426013969971900
+    second: portal_vortex_4x4_8
+  - first:
+      213: -5370991021969728644
+    second: portal_vortex_4x4_9
+  - first:
+      213: -4804183727482228692
+    second: portal_vortex_4x4_10
+  - first:
+      213: 3168046364309491520
+    second: portal_vortex_4x4_11
+  - first:
+      213: -4758141264094051799
+    second: portal_vortex_4x4_12
+  - first:
+      213: 1196881512692520110
+    second: portal_vortex_4x4_13
+  - first:
+      213: 726135625112059506
+    second: portal_vortex_4x4_14
+  - first:
+      213: -3621761236317529049
+    second: portal_vortex_4x4_15
+  - first:
+      213: 8612507652697684899
+    second: portal_vortex_4x4_16
+  - first:
+      213: -6124945442772740424
+    second: portal_vortex_4x4_17
+  - first:
+      213: 2197407185523562262
+    second: portal_vortex_4x4_18
+  - first:
+      213: -3206926440703229362
+    second: portal_vortex_4x4_19
+  - first:
+      213: -8378395214856324845
+    second: portal_vortex_4x4_20
+  - first:
+      213: 7073688902680100299
+    second: portal_vortex_4x4_21
+  - first:
+      213: 2622468798485793574
+    second: portal_vortex_4x4_22
+  - first:
+      213: -8243373983694180550
+    second: portal_vortex_4x4_23
+  - first:
+      213: 135368372480062410
+    second: portal_vortex_4x4_24
+  - first:
+      213: 7150528354920311217
+    second: portal_vortex_4x4_25
+  - first:
+      213: -8703049381278358793
+    second: portal_vortex_4x4_26
+  - first:
+      213: -4718434131145205040
+    second: portal_vortex_4x4_27
+  - first:
+      213: 8479626791448137564
+    second: portal_vortex_4x4_28
+  - first:
+      213: 4895757011719220803
+    second: portal_vortex_4x4_29
+  - first:
+      213: -274159874916971291
+    second: portal_vortex_4x4_30
+  - first:
+      213: -9000340390398366350
+    second: portal_vortex_4x4_31
+  - first:
+      213: 3743256444534755272
+    second: portal_vortex_4x4_32
+  - first:
+      213: 8050470836856640374
+    second: portal_vortex_4x4_33
+  - first:
+      213: 3127636689749655188
+    second: portal_vortex_4x4_34
+  - first:
+      213: -6329594103611341338
+    second: portal_vortex_4x4_35
+  - first:
+      213: 3608200774028879236
+    second: portal_vortex_4x4_36
+  - first:
+      213: 26591476883296782
+    second: portal_vortex_4x4_37
+  - first:
+      213: 4911965744488755873
+    second: portal_vortex_4x4_38
+  - first:
+      213: 848127871590899872
+    second: portal_vortex_4x4_39
+  - first:
+      213: 2248265724425726568
+    second: portal_vortex_4x4_40
+  - first:
+      213: 2676575431399605231
+    second: portal_vortex_4x4_41
+  - first:
+      213: -8023927910253220894
+    second: portal_vortex_4x4_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gate_effect_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45741763612434fe680b152bab357292
+      internalID: 428988166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 255d203ec6ec144be9f3900094540478
+      internalID: -900971367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a1e8dfc41eb94e11ab37a748c871eb4
+      internalID: -422715438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18258adcd13104834a898cd240f6d895
+      internalID: -1469496352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf50748698fe48e1a81b177c9b89810
+      internalID: 586232815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 705f228417f89459aafbf127b4375120
+      internalID: 679486243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02e67b0529f8406cac30cfcbdec9344
+      internalID: 1265747694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99ce9cd28672541569a93eac9d5632ee
+      internalID: 642426250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ff7d674d26a94542a7aa8b98c1caf06
+      internalID: -1460399347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f8815529e4494af2b73e11d849f0ea6
+      internalID: -511912906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a2194ff81d5467c8f2e9419ebd524b
+      internalID: -182457008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 610c875753e644e14a7ed9f8cc7e93df
+      internalID: -104853053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27a80fe4ea0244cdd95a7f6c2c8f722d
+      internalID: 1276972215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e8481005bad845e7be0caf20dd0a959
+      internalID: 2093879042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7fab3762f9a24236b9b4fc2961e692d
+      internalID: 883379171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gate_effect_15
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 597bd0dd06414475997cbca17514d134
+      internalID: -522563325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 31e224ac73ff04c59a8e8569dd72cee8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gate_effect_0: 428988166
+      gate_effect_1: -900971367
+      gate_effect_10: -182457008
+      gate_effect_11: -104853053
+      gate_effect_12: 1276972215
+      gate_effect_13: 2093879042
+      gate_effect_14: 883379171
+      gate_effect_15: -522563325
+      gate_effect_2: -422715438
+      gate_effect_3: -1469496352
+      gate_effect_4: 586232815
+      gate_effect_5: 679486243
+      gate_effect_6: 1265747694
+      gate_effect_7: 642426250
+      gate_effect_8: -1460399347
+      gate_effect_9: -511912906
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

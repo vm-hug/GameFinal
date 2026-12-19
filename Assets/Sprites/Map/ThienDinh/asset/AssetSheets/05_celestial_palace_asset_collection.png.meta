@@ -1,0 +1,1456 @@
+fileFormatVersion: 2
+guid: 28c34f0f470a64e9a8708109645c7582
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8453741002856062568
+    second: 05_celestial_palace_asset_collection_0
+  - first:
+      213: 331843547051380621
+    second: 05_celestial_palace_asset_collection_1
+  - first:
+      213: -698977962029622829
+    second: 05_celestial_palace_asset_collection_2
+  - first:
+      213: -5887524323997666911
+    second: 05_celestial_palace_asset_collection_3
+  - first:
+      213: -6730014278197710097
+    second: 05_celestial_palace_asset_collection_4
+  - first:
+      213: 5578648474742801496
+    second: 05_celestial_palace_asset_collection_5
+  - first:
+      213: -2939427416654763488
+    second: 05_celestial_palace_asset_collection_6
+  - first:
+      213: 3475144696728416425
+    second: 05_celestial_palace_asset_collection_7
+  - first:
+      213: -914592689349893588
+    second: 05_celestial_palace_asset_collection_8
+  - first:
+      213: 760612361822080741
+    second: 05_celestial_palace_asset_collection_9
+  - first:
+      213: 1991806445881244453
+    second: 05_celestial_palace_asset_collection_10
+  - first:
+      213: 8938051100778191646
+    second: 05_celestial_palace_asset_collection_11
+  - first:
+      213: 6972440649380798896
+    second: 05_celestial_palace_asset_collection_12
+  - first:
+      213: 8483063426582435607
+    second: 05_celestial_palace_asset_collection_13
+  - first:
+      213: 2706797559992422670
+    second: 05_celestial_palace_asset_collection_14
+  - first:
+      213: -1656981451498820435
+    second: 05_celestial_palace_asset_collection_15
+  - first:
+      213: -7271917061847385734
+    second: 05_celestial_palace_asset_collection_16
+  - first:
+      213: -7681363836422248861
+    second: 05_celestial_palace_asset_collection_17
+  - first:
+      213: -2777648811195842523
+    second: 05_celestial_palace_asset_collection_18
+  - first:
+      213: -6127802651504694141
+    second: 05_celestial_palace_asset_collection_19
+  - first:
+      213: 5986022198609966689
+    second: 05_celestial_palace_asset_collection_20
+  - first:
+      213: -107847102821658134
+    second: 05_celestial_palace_asset_collection_21
+  - first:
+      213: 3729953328418502671
+    second: 05_celestial_palace_asset_collection_22
+  - first:
+      213: -8248924029655528639
+    second: 05_celestial_palace_asset_collection_23
+  - first:
+      213: 7351510499020606157
+    second: 05_celestial_palace_asset_collection_24
+  - first:
+      213: 6074022280471109014
+    second: 05_celestial_palace_asset_collection_25
+  - first:
+      213: 6485481433307658521
+    second: 05_celestial_palace_asset_collection_26
+  - first:
+      213: -6402892683451193687
+    second: 05_celestial_palace_asset_collection_27
+  - first:
+      213: 6178415952719220205
+    second: 05_celestial_palace_asset_collection_28
+  - first:
+      213: 3043778391459469514
+    second: 05_celestial_palace_asset_collection_29
+  - first:
+      213: 3804620637117512687
+    second: 05_celestial_palace_asset_collection_30
+  - first:
+      213: 2011186541039830260
+    second: 05_celestial_palace_asset_collection_31
+  - first:
+      213: -9059204583987915984
+    second: 05_celestial_palace_asset_collection_32
+  - first:
+      213: 7892178821139434446
+    second: 05_celestial_palace_asset_collection_33
+  - first:
+      213: -667092394494130325
+    second: 05_celestial_palace_asset_collection_34
+  - first:
+      213: 6790121288034630103
+    second: 05_celestial_palace_asset_collection_35
+  - first:
+      213: -3210110656349890380
+    second: 05_celestial_palace_asset_collection_36
+  - first:
+      213: -1574727378228077680
+    second: 05_celestial_palace_asset_collection_37
+  - first:
+      213: -641660448307545230
+    second: 05_celestial_palace_asset_collection_38
+  - first:
+      213: -6467647931488034297
+    second: 05_celestial_palace_asset_collection_39
+  - first:
+      213: 6359027616118669909
+    second: 05_celestial_palace_asset_collection_40
+  - first:
+      213: 3372260280293481165
+    second: 05_celestial_palace_asset_collection_41
+  - first:
+      213: -2839387993380862822
+    second: 05_celestial_palace_asset_collection_42
+  - first:
+      213: 1568290466808809376
+    second: 05_celestial_palace_asset_collection_43
+  - first:
+      213: 6284940524903161387
+    second: 05_celestial_palace_asset_collection_44
+  - first:
+      213: -5046493192883409427
+    second: 05_celestial_palace_asset_collection_45
+  - first:
+      213: -5515797604273767656
+    second: 05_celestial_palace_asset_collection_46
+  - first:
+      213: 7142179546755450021
+    second: 05_celestial_palace_asset_collection_47
+  - first:
+      213: -2001888838116393309
+    second: 05_celestial_palace_asset_collection_48
+  - first:
+      213: 5429565908288711371
+    second: 05_celestial_palace_asset_collection_49
+  - first:
+      213: -6398584913017417231
+    second: 05_celestial_palace_asset_collection_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1001
+        width: 170
+        height: 657
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ed36af6a8b15570800000000000000
+      internalID: 8453741002856062568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_1
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1001
+        width: 170
+        height: 657
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fc007a2f1fa9400800000000000000
+      internalID: 331843547051380621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_2
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 1362
+        width: 308
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9d5633f3bbc46f0800000000000000
+      internalID: -698977962029622829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_3
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1363
+        width: 340
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1b5ad12df4b4ea0800000000000000
+      internalID: -5887524323997666911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_4
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 1371
+        width: 219
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2f7becbaf2a92a0800000000000000
+      internalID: -6730014278197710097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_5
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 1382
+        width: 75
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854c1d71b375b6d40800000000000000
+      internalID: 5578648474742801496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_6
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 1399
+        width: 276
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02aaf3b965e0537d0800000000000000
+      internalID: -2939427416654763488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 685
+        width: 149
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0749780b13a3030800000000000000
+      internalID: 3475144696728416425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 697
+        width: 261
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2261257bc6be43f0800000000000000
+      internalID: -914592689349893588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_9
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 710
+        width: 396
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee0d26c9ec3e8a00800000000000000
+      internalID: 760612361822080741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_10
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 722
+        width: 64
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bb514d86154ab10800000000000000
+      internalID: 1991806445881244453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_11
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 764
+        width: 83
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b5c2ece165a0c70800000000000000
+      internalID: 8938051100778191646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_12
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 771
+        width: 56
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b126db34d513c060800000000000000
+      internalID: 6972440649380798896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_13
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 775
+        width: 71
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717dd84cd35e9b570800000000000000
+      internalID: 8483063426582435607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_14
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 780
+        width: 81
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e011e322a0a709520800000000000000
+      internalID: 2706797559992422670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_15
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 781
+        width: 85
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac600026283109e0800000000000000
+      internalID: -1656981451498820435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_16
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 795
+        width: 78
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79fb74e5f5f41b90800000000000000
+      internalID: -7271917061847385734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_17
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 482
+        width: 71
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3662583d940566590800000000000000
+      internalID: -7681363836422248861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_18
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 482
+        width: 57
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520c2e17f1fc379d0800000000000000
+      internalID: -2777648811195842523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_19
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 486
+        width: 57
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cad5774fba5faa0800000000000000
+      internalID: -6127802651504694141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_20
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 489
+        width: 68
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166ffbd697f921350800000000000000
+      internalID: 5986022198609966689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_21
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 498
+        width: 165
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae19242a1a9d08ef0800000000000000
+      internalID: -107847102821658134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_22
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 499
+        width: 51
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08bb214ac473c330800000000000000
+      internalID: 3729953328418502671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_23
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 500
+        width: 201
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14bc239bc4fe58d80800000000000000
+      internalID: -8248924029655528639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_24
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 514
+        width: 643
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca8da059dfc50660800000000000000
+      internalID: 7351510499020606157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_25
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 515
+        width: 50
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69dd94125134b4450800000000000000
+      internalID: 6074022280471109014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_26
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 537
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919b1b5800f010a50800000000000000
+      internalID: 6485481433307658521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_27
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 311
+        width: 230
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6a1f3470b5427a0800000000000000
+      internalID: -6402892683451193687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_28
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 320
+        width: 227
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded8f6803942eb550800000000000000
+      internalID: 6178415952719220205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_29
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 323
+        width: 322
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac893f5025cad3a20800000000000000
+      internalID: 3043778391459469514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_30
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 324
+        width: 321
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb728ccf4abcc430800000000000000
+      internalID: 3804620637117512687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_31
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 326
+        width: 189
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4c9bbd08b29eb10800000000000000
+      internalID: 2011186541039830260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_32
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 328
+        width: 161
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0335fc7bd6d374280800000000000000
+      internalID: -9059204583987915984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_33
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 334
+        width: 134
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb80e1c2d6a68d60800000000000000
+      internalID: 7892178821139434446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_34
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 160
+        width: 257
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6700d960030eb6f0800000000000000
+      internalID: -667092394494130325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_35
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 163
+        width: 166
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d93f1bf55b5b3e50800000000000000
+      internalID: 6790121288034630103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_36
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 166
+        width: 199
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8919ead556373d0800000000000000
+      internalID: -3210110656349890380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_37
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 168
+        width: 130
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b12a2fac1752ae0800000000000000
+      internalID: -1574727378228077680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_38
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 169
+        width: 71
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bf530d83d5817f0800000000000000
+      internalID: -641660448307545230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_39
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 171
+        width: 100
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702ad5f297c4e36a0800000000000000
+      internalID: -6467647931488034297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_40
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 171
+        width: 94
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55207afdcedcf3850800000000000000
+      internalID: 6359027616118669909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_41
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 178
+        width: 198
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca5d01abdcacce20800000000000000
+      internalID: 3372260280293481165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_42
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 178
+        width: 141
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94460be9a77898d0800000000000000
+      internalID: -2839387993380862822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_43
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 199
+        width: 71
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a745c2dedfa3c510800000000000000
+      internalID: 1568290466808809376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_44
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 131
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e5f4dbb18983750800000000000000
+      internalID: 6284940524903161387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_45
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 129
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dede1c4bd2147f9b0800000000000000
+      internalID: -5046493192883409427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_46
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 41
+        width: 182
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81bbf488d43f373b0800000000000000
+      internalID: -5515797604273767656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_47
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 45
+        width: 117
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a44b66f47e1e1360800000000000000
+      internalID: 7142179546755450021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_48
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 48
+        width: 155
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aeb04c45bcd734e0800000000000000
+      internalID: -2001888838116393309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_49
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 51
+        width: 152
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcaae103d61b95b40800000000000000
+      internalID: 5429565908288711371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_celestial_palace_asset_collection_50
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 53
+        width: 124
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f15c6a3ce8a337a0800000000000000
+      internalID: -6398584913017417231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      05_celestial_palace_asset_collection_0: 8453741002856062568
+      05_celestial_palace_asset_collection_1: 331843547051380621
+      05_celestial_palace_asset_collection_10: 1991806445881244453
+      05_celestial_palace_asset_collection_11: 8938051100778191646
+      05_celestial_palace_asset_collection_12: 6972440649380798896
+      05_celestial_palace_asset_collection_13: 8483063426582435607
+      05_celestial_palace_asset_collection_14: 2706797559992422670
+      05_celestial_palace_asset_collection_15: -1656981451498820435
+      05_celestial_palace_asset_collection_16: -7271917061847385734
+      05_celestial_palace_asset_collection_17: -7681363836422248861
+      05_celestial_palace_asset_collection_18: -2777648811195842523
+      05_celestial_palace_asset_collection_19: -6127802651504694141
+      05_celestial_palace_asset_collection_2: -698977962029622829
+      05_celestial_palace_asset_collection_20: 5986022198609966689
+      05_celestial_palace_asset_collection_21: -107847102821658134
+      05_celestial_palace_asset_collection_22: 3729953328418502671
+      05_celestial_palace_asset_collection_23: -8248924029655528639
+      05_celestial_palace_asset_collection_24: 7351510499020606157
+      05_celestial_palace_asset_collection_25: 6074022280471109014
+      05_celestial_palace_asset_collection_26: 6485481433307658521
+      05_celestial_palace_asset_collection_27: -6402892683451193687
+      05_celestial_palace_asset_collection_28: 6178415952719220205
+      05_celestial_palace_asset_collection_29: 3043778391459469514
+      05_celestial_palace_asset_collection_3: -5887524323997666911
+      05_celestial_palace_asset_collection_30: 3804620637117512687
+      05_celestial_palace_asset_collection_31: 2011186541039830260
+      05_celestial_palace_asset_collection_32: -9059204583987915984
+      05_celestial_palace_asset_collection_33: 7892178821139434446
+      05_celestial_palace_asset_collection_34: -667092394494130325
+      05_celestial_palace_asset_collection_35: 6790121288034630103
+      05_celestial_palace_asset_collection_36: -3210110656349890380
+      05_celestial_palace_asset_collection_37: -1574727378228077680
+      05_celestial_palace_asset_collection_38: -641660448307545230
+      05_celestial_palace_asset_collection_39: -6467647931488034297
+      05_celestial_palace_asset_collection_4: -6730014278197710097
+      05_celestial_palace_asset_collection_40: 6359027616118669909
+      05_celestial_palace_asset_collection_41: 3372260280293481165
+      05_celestial_palace_asset_collection_42: -2839387993380862822
+      05_celestial_palace_asset_collection_43: 1568290466808809376
+      05_celestial_palace_asset_collection_44: 6284940524903161387
+      05_celestial_palace_asset_collection_45: -5046493192883409427
+      05_celestial_palace_asset_collection_46: -5515797604273767656
+      05_celestial_palace_asset_collection_47: 7142179546755450021
+      05_celestial_palace_asset_collection_48: -2001888838116393309
+      05_celestial_palace_asset_collection_49: 5429565908288711371
+      05_celestial_palace_asset_collection_5: 5578648474742801496
+      05_celestial_palace_asset_collection_50: -6398584913017417231
+      05_celestial_palace_asset_collection_6: -2939427416654763488
+      05_celestial_palace_asset_collection_7: 3475144696728416425
+      05_celestial_palace_asset_collection_8: -914592689349893588
+      05_celestial_palace_asset_collection_9: 760612361822080741
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

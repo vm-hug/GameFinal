@@ -1,0 +1,614 @@
+fileFormatVersion: 2
+guid: c03f42978b06d4a17bbee18d2b4ae624
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -185532657873651721
+    second: Thunder_skill_0
+  - first:
+      213: -5727823744121913674
+    second: Thunder_skill_1
+  - first:
+      213: 1447067546306043678
+    second: Thunder_skill_2
+  - first:
+      213: 1788230620025965259
+    second: Thunder_skill_3
+  - first:
+      213: 6832577762066475556
+    second: Thunder_skill_4
+  - first:
+      213: 506730272318443309
+    second: Thunder_skill_5
+  - first:
+      213: 5691540985325948310
+    second: Thunder_skill_6
+  - first:
+      213: -7813155246933337367
+    second: Thunder_skill_7
+  - first:
+      213: -3043275769225966587
+    second: Thunder_skill_8
+  - first:
+      213: -801141732903054454
+    second: Thunder_skill_9
+  - first:
+      213: 7163259937997993125
+    second: Thunder_skill_10
+  - first:
+      213: -8544705258435952241
+    second: Thunder_skill_11
+  - first:
+      213: 8494086120072417091
+    second: Thunder_skill_12
+  - first:
+      213: 7966518412581427720
+    second: Thunder_skill_13
+  - first:
+      213: -1701996959298165268
+    second: Thunder_skill_14
+  - first:
+      213: -8395726032982639267
+    second: Thunder_skill_15
+  - first:
+      213: 6209824008159085573
+    second: Thunder_skill_16
+  - first:
+      213: 3062832991719080314
+    second: Thunder_skill_17
+  - first:
+      213: 6836215529826097213
+    second: Thunder_skill_18
+  - first:
+      213: 7806820530646005481
+    second: Thunder_skill_19
+  - first:
+      213: -7756886532625944207
+    second: Thunder_skill_20
+  - first:
+      213: 8578201387219800193
+    second: Thunder_skill_21
+  - first:
+      213: -4348034055721313039
+    second: Thunder_skill_22
+  - first:
+      213: 9048412639881657183
+    second: Thunder_skill_23
+  - first:
+      213: 2740923315178985126
+    second: Thunder_skill_24
+  - first:
+      213: 6167041533925091335
+    second: Thunder_skill_25
+  - first:
+      213: -3245286772593194302
+    second: Thunder_skill_26
+  - first:
+      213: 6165673177326736977
+    second: Thunder_skill_27
+  - first:
+      213: -8193332984382750549
+    second: Thunder_skill_28
+  - first:
+      213: 740038458787421274
+    second: Thunder_skill_29
+  - first:
+      213: 8047434157663379368
+    second: Thunder_skill_30
+  - first:
+      213: 7779666256639832653
+    second: Thunder_skill_31
+  - first:
+      213: -3247275482928108503
+    second: Thunder_skill_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Thunder_skill_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36bf0890117364a37beb7fbc1c05dcd7
+      internalID: -185532657873651721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30aae344a311402a89450498f86e44d
+      internalID: -5727823744121913674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9857df6161d146f199acf029b6a1cb9
+      internalID: 1447067546306043678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d34a0cf0f153436ea86b5c680ba8d24
+      internalID: 1788230620025965259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd95efb6963c4eb6ad967640829e3b6
+      internalID: 6832577762066475556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a50c476ba21ad4fb3b2d361188498a37
+      internalID: 506730272318443309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_6
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed92b65a7a9049b493fbb2d2d8fea3c
+      internalID: 5691540985325948310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_7
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0ddb8900f32e4f3abbf7426f60c80a7
+      internalID: -7813155246933337367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f2a88de9e7ba48d9a1ba7929343164c
+      internalID: -3043275769225966587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50e0c0570c0c14e99be04c9913462823
+      internalID: -801141732903054454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e1dac23a16c84490a76f7ebb22e5e94
+      internalID: 7163259937997993125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31a27f3057695473e93b9a711640b348
+      internalID: -8544705258435952241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1208e34e9444477a3f9c0324125c8c
+      internalID: 8494086120072417091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4d156a6992f844e2a2c3a2a12821cb9
+      internalID: 7966518412581427720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee9a64ae619c941c1b66c76e28d3a427
+      internalID: -1701996959298165268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Thunder_skill_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50ddfa1e893a44ce2bf045b1862114cd
+      internalID: -8395726032982639267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 974926950a39c47f59302b5076485543
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Thunder_skill_0: -185532657873651721
+      Thunder_skill_1: -5727823744121913674
+      Thunder_skill_10: 7163259937997993125
+      Thunder_skill_11: -8544705258435952241
+      Thunder_skill_12: 8494086120072417091
+      Thunder_skill_13: 7966518412581427720
+      Thunder_skill_14: -1701996959298165268
+      Thunder_skill_15: -8395726032982639267
+      Thunder_skill_16: 6209824008159085573
+      Thunder_skill_17: 3062832991719080314
+      Thunder_skill_18: 6836215529826097213
+      Thunder_skill_19: 7806820530646005481
+      Thunder_skill_2: 1447067546306043678
+      Thunder_skill_20: -7756886532625944207
+      Thunder_skill_21: 8578201387219800193
+      Thunder_skill_22: -4348034055721313039
+      Thunder_skill_23: 9048412639881657183
+      Thunder_skill_24: 2740923315178985126
+      Thunder_skill_25: 6167041533925091335
+      Thunder_skill_26: -3245286772593194302
+      Thunder_skill_27: 6165673177326736977
+      Thunder_skill_28: -8193332984382750549
+      Thunder_skill_29: 740038458787421274
+      Thunder_skill_3: 1788230620025965259
+      Thunder_skill_30: 8047434157663379368
+      Thunder_skill_31: 7779666256639832653
+      Thunder_skill_32: -3247275482928108503
+      Thunder_skill_4: 6832577762066475556
+      Thunder_skill_5: 506730272318443309
+      Thunder_skill_6: 5691540985325948310
+      Thunder_skill_7: -7813155246933337367
+      Thunder_skill_8: -3043275769225966587
+      Thunder_skill_9: -801141732903054454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,777 @@
+fileFormatVersion: 2
+guid: cc091b951b00a44abaee546b602cc4a8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3714799947318357086
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_0"
+  - first:
+      213: 3263716755404298339
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_1"
+  - first:
+      213: -1498377065512929548
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_2"
+  - first:
+      213: -737509896004402536
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_3"
+  - first:
+      213: -3224348339796462822
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_4"
+  - first:
+      213: -6243880057145853144
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_5"
+  - first:
+      213: -5929840932863885013
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_6"
+  - first:
+      213: -5943353234319372954
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_7"
+  - first:
+      213: 5648284928170988644
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_8"
+  - first:
+      213: 669511795465693989
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_9"
+  - first:
+      213: -285576195845797781
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_10"
+  - first:
+      213: 6062525861255238232
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_11"
+  - first:
+      213: 5405905336051479645
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_12"
+  - first:
+      213: -8717475546361921680
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_13"
+  - first:
+      213: 173929109743981937
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_14"
+  - first:
+      213: -2033268818667888020
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_15"
+  - first:
+      213: -3825360652534775957
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_16"
+  - first:
+      213: -5076162180717139636
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_17"
+  - first:
+      213: 7980328124793158748
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_18"
+  - first:
+      213: 5011696098811644719
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_19"
+  - first:
+      213: 7535543787563015447
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_20"
+  - first:
+      213: -746255962468553669
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_21"
+  - first:
+      213: -8999432895477350071
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_22"
+  - first:
+      213: -8902939040804628458
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_23"
+  - first:
+      213: -3483611463677823467
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_24"
+  - first:
+      213: -8618806387372450572
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_25"
+  - first:
+      213: 4607965651187770257
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_26"
+  - first:
+      213: -8098327814165947448
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_27"
+  - first:
+      213: 2777952776693540606
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_28"
+  - first:
+      213: 1605608485293548522
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_29"
+  - first:
+      213: 2858866128056830216
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_30"
+  - first:
+      213: 8682432841417035420
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_31"
+  - first:
+      213: -8800023308466941124
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_32"
+  - first:
+      213: -5496012820746292418
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_33"
+  - first:
+      213: 7683512188320690111
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_34"
+  - first:
+      213: 4119693891715831617
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_35"
+  - first:
+      213: -6484387263904816732
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_36"
+  - first:
+      213: -6575453548420246841
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_37"
+  - first:
+      213: -5570934370325187766
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_38"
+  - first:
+      213: -672841726381118223
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_39"
+  - first:
+      213: 8645623211476676237
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_40"
+  - first:
+      213: -8072535882264548967
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_41"
+  - first:
+      213: 5424163154593061115
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_42"
+  - first:
+      213: -1871231331196764726
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_43"
+  - first:
+      213: 4352346125753143327
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_44"
+  - first:
+      213: 7336274073979926772
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_45"
+  - first:
+      213: 8729973963139285669
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_46"
+  - first:
+      213: 8050908250628413437
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_47"
+  - first:
+      213: -539457387809074593
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_48"
+  - first:
+      213: 7233759726367426662
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_49"
+  - first:
+      213: 5160415396542942372
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_50"
+  - first:
+      213: 4994538782991746629
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_51"
+  - first:
+      213: 7461359326570270723
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_52"
+  - first:
+      213: -3008719414200163091
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_53"
+  - first:
+      213: 6810511161118775146
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_54"
+  - first:
+      213: -8248173072357113681
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_55"
+  - first:
+      213: -3102315111960914402
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_56"
+  - first:
+      213: 7215499097522499260
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_57"
+  - first:
+      213: 6927618511359262675
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_58"
+  - first:
+      213: 2620601870812588769
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_59"
+  - first:
+      213: -2705727157453535048
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_60"
+  - first:
+      213: 8387993213251882816
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_61"
+  - first:
+      213: -3120189077415581020
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_62"
+  - first:
+      213: 4010539893166725653
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_63"
+  - first:
+      213: -5736028616748732392
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_64"
+  - first:
+      213: 4510312743099448155
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_65"
+  - first:
+      213: 8683804023145817184
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_66"
+  - first:
+      213: -5351830601702095862
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_67"
+  - first:
+      213: 8551011382601322786
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_68"
+  - first:
+      213: -9108440485415274456
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_69"
+  - first:
+      213: 4028234407175893501
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_70"
+  - first:
+      213: 885058171533332706
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_71"
+  - first:
+      213: -3217243341667263033
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_72"
+  - first:
+      213: 1177961523761666190
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_73"
+  - first:
+      213: 2040841778100512626
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_74"
+  - first:
+      213: -2074439972455829641
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_75"
+  - first:
+      213: 1283762166169415066
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_76"
+  - first:
+      213: -4676251042010336531
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_77"
+  - first:
+      213: -3987494459062919630
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_78"
+  - first:
+      213: 5063405059757840612
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_79"
+  - first:
+      213: -5505950620413590171
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_80"
+  - first:
+      213: 2568250107995892676
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_81"
+  - first:
+      213: 1543813570638150533
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_82"
+  - first:
+      213: -1353268609603439084
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_83"
+  - first:
+      213: 1566136387044310297
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_84"
+  - first:
+      213: -4761664829703088431
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_85"
+  - first:
+      213: 2752897204823241271
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_86"
+  - first:
+      213: -2333197264699270661
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_87"
+  - first:
+      213: -3497374525707867517
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_88"
+  - first:
+      213: 7129273463698318760
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_89"
+  - first:
+      213: 7952069499233860098
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_90"
+  - first:
+      213: -8731456130109711688
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_91"
+  - first:
+      213: -8129878754432075758
+    second: "Hoa\u0323t a\u0309nh ro\u0302\u0300ng ba\u0306ng pha le\u0302_92"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: banglong_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97567f025673a4c389f25e6160759a0e
+      internalID: -1059027842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c7ef4436c41e437785cfe51ed2580b1
+      internalID: 74320573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e86381f983044f087a5b5993c52251
+      internalID: 1920720780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 941
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad58319f78c142ad907d4b0e8d54990
+      internalID: 1897673020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90a5e46cea024f3984ad820fb31cbec
+      internalID: 681130320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 627
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d0e2c55a6ee94c528e9530528b30b0e
+      internalID: 803479259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_6
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b90106d819b5492986f72dd355412c5
+      internalID: -1635309733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c9150a005124ea086cb6ebfbb40353
+      internalID: 1289505349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ed039cdf2610443481367cde16a2daa
+      internalID: 1534414637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 314
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10137900421c645e598419658ccea831
+      internalID: 467103560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 314
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28bab3557d7c44bb190f8bdcb428bd82
+      internalID: -1652944685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_11
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 314
+        width: 314
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42634b30219e84dd9b23930a9c32db49
+      internalID: -1727641854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1d5b141e668141b2bdda0e4826d0efa
+      internalID: -2075463282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 0
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a51ead6914dc49cb96cf73c00b5de7a
+      internalID: 2077279184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_14
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 313
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c164af93d5c9a44a6bebcf068a47582c
+      internalID: -1783878937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: banglong_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 0
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24929151d5be64759b26b4294beb8c3b
+      internalID: 189419854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: acb97b7f532f746ea8f91612e4447791
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      banglong_0: -1059027842
+      banglong_1: 74320573
+      banglong_10: -1652944685
+      banglong_11: -1727641854
+      banglong_12: -2075463282
+      banglong_13: 2077279184
+      banglong_14: -1783878937
+      banglong_15: 189419854
+      banglong_2: 1920720780
+      banglong_3: 1897673020
+      banglong_4: 681130320
+      banglong_5: 803479259
+      banglong_6: -1635309733
+      banglong_7: 1289505349
+      banglong_8: 1534414637
+      banglong_9: 467103560
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

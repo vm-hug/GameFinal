@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 0631b7fdb5347437cb2d3c0e97524965
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8782887975601970836
+    second: Ho_Ly_SpriteSheet_Unity_4x4_0
+  - first:
+      213: 4107165953738311657
+    second: Ho_Ly_SpriteSheet_Unity_4x4_1
+  - first:
+      213: -4842612640047469903
+    second: Ho_Ly_SpriteSheet_Unity_4x4_2
+  - first:
+      213: 5960957600632331825
+    second: Ho_Ly_SpriteSheet_Unity_4x4_3
+  - first:
+      213: 693128397433730699
+    second: Ho_Ly_SpriteSheet_Unity_4x4_4
+  - first:
+      213: 2951364401053490774
+    second: Ho_Ly_SpriteSheet_Unity_4x4_5
+  - first:
+      213: 8239307871435166877
+    second: Ho_Ly_SpriteSheet_Unity_4x4_6
+  - first:
+      213: -725454420264723553
+    second: Ho_Ly_SpriteSheet_Unity_4x4_7
+  - first:
+      213: -4394090298010125101
+    second: Ho_Ly_SpriteSheet_Unity_4x4_8
+  - first:
+      213: -3124355656745509493
+    second: Ho_Ly_SpriteSheet_Unity_4x4_9
+  - first:
+      213: 3728264091849024194
+    second: Ho_Ly_SpriteSheet_Unity_4x4_10
+  - first:
+      213: -6554936712275175886
+    second: Ho_Ly_SpriteSheet_Unity_4x4_11
+  - first:
+      213: -3788782558521945066
+    second: Ho_Ly_SpriteSheet_Unity_4x4_12
+  - first:
+      213: -5465653043688821197
+    second: Ho_Ly_SpriteSheet_Unity_4x4_13
+  - first:
+      213: 1629287319381803772
+    second: Ho_Ly_SpriteSheet_Unity_4x4_14
+  - first:
+      213: -578878468387933552
+    second: Ho_Ly_SpriteSheet_Unity_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 838
+        width: 315
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61e1308be9ec1680800000000000000
+      internalID: -8782887975601970836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 832
+        width: 317
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7862a9ca59ff830800000000000000
+      internalID: 4107165953738311657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 839
+        width: 328
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba672d06759bccb0800000000000000
+      internalID: -4842612640047469903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 845
+        width: 333
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13edad2fa5399b250800000000000000
+      internalID: 5960957600632331825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 562
+        width: 332
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86f5c8ea9c7e9900800000000000000
+      internalID: 693128397433730699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 566
+        width: 330
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ed687294a55f820800000000000000
+      internalID: 2951364401053490774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 559
+        width: 319
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9419f7fad6e75270800000000000000
+      internalID: 8239307871435166877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 559
+        width: 312
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b52636c0baee5f0800000000000000
+      internalID: -725454420264723553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 286
+        width: 306
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dcbd14a72e0503c0800000000000000
+      internalID: -4394090298010125101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 285
+        width: 313
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d93bf651f04a4d0800000000000000
+      internalID: -3124355656745509493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 286
+        width: 313
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2618730747db330800000000000000
+      internalID: 3728264091849024194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 286
+        width: 322
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236dbab2acf2805a0800000000000000
+      internalID: -6554936712275175886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 7
+        width: 315
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6149a1c365a8b6bc0800000000000000
+      internalID: -3788782558521945066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 7
+        width: 323
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e2569d3891624b0800000000000000
+      internalID: -5465653043688821197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 5
+        width: 318
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf20dc44f246c9610800000000000000
+      internalID: 1629287319381803772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ho_Ly_SpriteSheet_Unity_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 6
+        width: 325
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0927d9b991967f7f0800000000000000
+      internalID: -578878468387933552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ho_Ly_SpriteSheet_Unity_4x4_0: -8782887975601970836
+      Ho_Ly_SpriteSheet_Unity_4x4_1: 4107165953738311657
+      Ho_Ly_SpriteSheet_Unity_4x4_10: 3728264091849024194
+      Ho_Ly_SpriteSheet_Unity_4x4_11: -6554936712275175886
+      Ho_Ly_SpriteSheet_Unity_4x4_12: -3788782558521945066
+      Ho_Ly_SpriteSheet_Unity_4x4_13: -5465653043688821197
+      Ho_Ly_SpriteSheet_Unity_4x4_14: 1629287319381803772
+      Ho_Ly_SpriteSheet_Unity_4x4_15: -578878468387933552
+      Ho_Ly_SpriteSheet_Unity_4x4_2: -4842612640047469903
+      Ho_Ly_SpriteSheet_Unity_4x4_3: 5960957600632331825
+      Ho_Ly_SpriteSheet_Unity_4x4_4: 693128397433730699
+      Ho_Ly_SpriteSheet_Unity_4x4_5: 2951364401053490774
+      Ho_Ly_SpriteSheet_Unity_4x4_6: 8239307871435166877
+      Ho_Ly_SpriteSheet_Unity_4x4_7: -725454420264723553
+      Ho_Ly_SpriteSheet_Unity_4x4_8: -4394090298010125101
+      Ho_Ly_SpriteSheet_Unity_4x4_9: -3124355656745509493
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

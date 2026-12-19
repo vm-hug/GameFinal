@@ -1,0 +1,588 @@
+fileFormatVersion: 2
+guid: 17152917342f64ea39de40e0cb357708
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8829408528617157059
+    second: bachtuot_skill_0
+  - first:
+      213: 738919933361850861
+    second: bachtuot_skill_1
+  - first:
+      213: -2637905122068394470
+    second: bachtuot_skill_2
+  - first:
+      213: -4993220088525897200
+    second: bachtuot_skill_3
+  - first:
+      213: 6178566830926659659
+    second: bachtuot_skill_4
+  - first:
+      213: 1613825795268918061
+    second: bachtuot_skill_5
+  - first:
+      213: 7073735622564967905
+    second: bachtuot_skill_6
+  - first:
+      213: -5542797820817696527
+    second: bachtuot_skill_7
+  - first:
+      213: -4199246008371264352
+    second: bachtuot_skill_8
+  - first:
+      213: 2210845822332110861
+    second: bachtuot_skill_9
+  - first:
+      213: 9077695518744362987
+    second: bachtuot_skill_10
+  - first:
+      213: 3137076549983796652
+    second: bachtuot_skill_11
+  - first:
+      213: -345023450059490931
+    second: bachtuot_skill_12
+  - first:
+      213: 1418462508912019084
+    second: bachtuot_skill_13
+  - first:
+      213: -5474840049919287027
+    second: bachtuot_skill_14
+  - first:
+      213: -7329403519927640706
+    second: bachtuot_skill_15
+  - first:
+      213: -1575594432444642117
+    second: bachtuot_skill_16
+  - first:
+      213: 7652078219145345870
+    second: bachtuot_skill_17
+  - first:
+      213: -1738221423749606914
+    second: bachtuot_skill_18
+  - first:
+      213: -2505840797869545004
+    second: bachtuot_skill_19
+  - first:
+      213: 6354174748356679610
+    second: bachtuot_skill_20
+  - first:
+      213: -3278106004686304932
+    second: bachtuot_skill_21
+  - first:
+      213: 7620405759210061681
+    second: bachtuot_skill_22
+  - first:
+      213: 6490793681836894168
+    second: bachtuot_skill_23
+  - first:
+      213: 7407794897597938932
+    second: bachtuot_skill_24
+  - first:
+      213: -1619210466663298469
+    second: bachtuot_skill_25
+  - first:
+      213: -7169400145664352029
+    second: bachtuot_skill_26
+  - first:
+      213: -2230520418904500158
+    second: bachtuot_skill_27
+  - first:
+      213: 6250226586892941998
+    second: bachtuot_skill_28
+  - first:
+      213: 6977464491606319250
+    second: bachtuot_skill_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bachtuot_skill_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 623
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1b70dc64c588a70800000000000000
+      internalID: 8829408528617157059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 623
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de90d71b3cb214a00800000000000000
+      internalID: 738919933361850861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 623
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e0ee78447446bd0800000000000000
+      internalID: -2637905122068394470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 623
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012c112e8c484bab0800000000000000
+      internalID: -4993220088525897200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 415
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f81a5cbfb60413b0800000000000000
+      internalID: -5542797820817696527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_5
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 415
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4cd82010849b5c0800000000000000
+      internalID: -4199246008371264352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_6
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 415
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d080345df808eae10800000000000000
+      internalID: 2210845822332110861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_7
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 415
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befb9e58af37afd70800000000000000
+      internalID: 9077695518744362987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadfdf25082298b20800000000000000
+      internalID: 3137076549983796652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 312
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89360c000b363bf0800000000000000
+      internalID: -345023450059490931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_9
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 208
+        width: 312
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8609e2f2246fa310800000000000000
+      internalID: 1418462508912019084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01aa764bf57504b0800000000000000
+      internalID: -5474840049919287027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_14
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d173bd45ab84a90800000000000000
+      internalID: -7329403519927640706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 208
+        width: 312
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbccd08263d522ae0800000000000000
+      internalID: -1575594432444642117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 208
+        width: 312
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b79ad0994a13a60800000000000000
+      internalID: 7652078219145345870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bachtuot_skill_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0ea097d8c218c90800000000000000
+      internalID: -7169400145664352029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 15f24ed0c96334a958f0ff93966ee9d2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bachtuot_skill_0: 8829408528617157059
+      bachtuot_skill_1: 738919933361850861
+      bachtuot_skill_10: -1575594432444642117
+      bachtuot_skill_11: 7652078219145345870
+      bachtuot_skill_12: 3137076549983796652
+      bachtuot_skill_13: -5474840049919287027
+      bachtuot_skill_14: -7329403519927640706
+      bachtuot_skill_15: -7169400145664352029
+      bachtuot_skill_2: -2637905122068394470
+      bachtuot_skill_3: -4993220088525897200
+      bachtuot_skill_4: -5542797820817696527
+      bachtuot_skill_5: -4199246008371264352
+      bachtuot_skill_6: 2210845822332110861
+      bachtuot_skill_7: 9077695518744362987
+      bachtuot_skill_8: -345023450059490931
+      bachtuot_skill_9: 1418462508912019084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

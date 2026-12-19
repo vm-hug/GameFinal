@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 2cd0d499fe8ef4e48bdf05bdbdee9e9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1104931148797819934
+    second: camap_skill_0
+  - first:
+      213: -8560068901204373623
+    second: camap_skill_1
+  - first:
+      213: -7605849447777873461
+    second: camap_skill_2
+  - first:
+      213: -5221904060715499211
+    second: camap_skill_3
+  - first:
+      213: -7381057325109215148
+    second: camap_skill_4
+  - first:
+      213: 8349158408327038792
+    second: camap_skill_5
+  - first:
+      213: -6015279307788743812
+    second: camap_skill_6
+  - first:
+      213: -3568084289657311927
+    second: camap_skill_7
+  - first:
+      213: 1645191863770605062
+    second: camap_skill_8
+  - first:
+      213: 8662918830591192517
+    second: camap_skill_9
+  - first:
+      213: 4665266011675355731
+    second: camap_skill_10
+  - first:
+      213: 273449167335201977
+    second: camap_skill_11
+  - first:
+      213: 7449238339735074009
+    second: camap_skill_12
+  - first:
+      213: -7868930671454656028
+    second: camap_skill_13
+  - first:
+      213: 7869672595726877054
+    second: camap_skill_14
+  - first:
+      213: 6660025385088338058
+    second: camap_skill_15
+  - first:
+      213: -8552557101472789994
+    second: camap_skill_16
+  - first:
+      213: 3192689486237323854
+    second: camap_skill_17
+  - first:
+      213: 582461133540111679
+    second: camap_skill_18
+  - first:
+      213: -6524207930166242236
+    second: camap_skill_19
+  - first:
+      213: -413604941027026681
+    second: camap_skill_20
+  - first:
+      213: 5739395026715015964
+    second: camap_skill_21
+  - first:
+      213: 4039602327281023949
+    second: camap_skill_22
+  - first:
+      213: 1734481908547679186
+    second: camap_skill_23
+  - first:
+      213: 3869574766649619766
+    second: camap_skill_24
+  - first:
+      213: 469644375107942867
+    second: camap_skill_25
+  - first:
+      213: -582862768300633884
+    second: camap_skill_26
+  - first:
+      213: 6106626843665625449
+    second: camap_skill_27
+  - first:
+      213: 1812786914380468123
+    second: camap_skill_28
+  - first:
+      213: 6950008752542242337
+    second: camap_skill_29
+  - first:
+      213: 1025694884948828156
+    second: camap_skill_30
+  - first:
+      213: 4942840617445221256
+    second: camap_skill_31
+  - first:
+      213: -726189920851646968
+    second: camap_skill_32
+  - first:
+      213: 3004436549223488941
+    second: camap_skill_33
+  - first:
+      213: -6784185634589531305
+    second: camap_skill_34
+  - first:
+      213: -3726528864391445037
+    second: camap_skill_35
+  - first:
+      213: -7333346893791681998
+    second: camap_skill_36
+  - first:
+      213: 7505179740558064783
+    second: camap_skill_37
+  - first:
+      213: 6518746373931609126
+    second: camap_skill_38
+  - first:
+      213: -4251274858031585283
+    second: camap_skill_39
+  - first:
+      213: -2291348796257163101
+    second: camap_skill_40
+  - first:
+      213: 5579098541722825976
+    second: camap_skill_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: camap_skill_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 623
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e344ae69fe7aa0f0800000000000000
+      internalID: -1104931148797819934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 623
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1591a8938927690800000000000000
+      internalID: -7605849447777873461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 623
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53102e17ce11887b0800000000000000
+      internalID: -5221904060715499211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 623
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45002162877319990800000000000000
+      internalID: -7381057325109215148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 415
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd2e6f37ced83870800000000000000
+      internalID: 8662918830591192517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_5
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 415
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35aec9058ba5eb040800000000000000
+      internalID: 4665266011675355731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_6
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 415
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc1423a19c7bc300800000000000000
+      internalID: 273449167335201977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_7
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 415
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9e4c5ee31fbc290800000000000000
+      internalID: -7868930671454656028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 312
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f353120a051551800800000000000000
+      internalID: 582461133540111679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_9
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 208
+        width: 312
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1bfdf04e5d66af40800000000000000
+      internalID: 5739395026715015964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 208
+        width: 312
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3735c2b1e121810800000000000000
+      internalID: 1734481908547679186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 208
+        width: 312
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fcf151810582910800000000000000
+      internalID: 1812786914380468123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8062b205d1e0ce5f0800000000000000
+      internalID: -726189920851646968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d545b8edb5b84cc0800000000000000
+      internalID: -3726528864391445037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_14
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c2f0f0a4d377a50800000000000000
+      internalID: 6518746373931609126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camap_skill_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 312
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4f94a7090fc6d40800000000000000
+      internalID: 5579098541722825976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c4a93136d80a24fdc8ceccf42613dc59
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      camap_skill_0: -1104931148797819934
+      camap_skill_1: -7605849447777873461
+      camap_skill_10: 1734481908547679186
+      camap_skill_11: 1812786914380468123
+      camap_skill_12: -726189920851646968
+      camap_skill_13: -3726528864391445037
+      camap_skill_14: 6518746373931609126
+      camap_skill_15: 5579098541722825976
+      camap_skill_2: -5221904060715499211
+      camap_skill_3: -7381057325109215148
+      camap_skill_4: 8662918830591192517
+      camap_skill_5: 4665266011675355731
+      camap_skill_6: 273449167335201977
+      camap_skill_7: -7868930671454656028
+      camap_skill_8: 582461133540111679
+      camap_skill_9: 5739395026715015964
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
